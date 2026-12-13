@@ -1,6 +1,7 @@
 import fsPromises from 'fs/promises';
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 
 const LOG_PREFIX = '[LinkMedia-03]';
@@ -20,6 +21,23 @@ const mediaIndex = MEDIA_INDEX_PATH && fs.existsSync(MEDIA_INDEX_PATH)
 if (mediaIndex) console.log(`${LOG_PREFIX} Using media index: ${MEDIA_INDEX_PATH}`);
 
 const WRITE_CHANGES = true;
+
+// The app keeps every clip it has played or prefetched in Cache Storage keyed by URL, with no
+// expiry, and the server lets browsers cache audio for two days. A clip re-recorded under the
+// same filename (694 headwords on 2026-12-06, which v2 had read as English) would therefore
+// never reach a device that had it already. A short content hash in the URL changes exactly
+// when the audio does, so changed clips are fetched once and unchanged ones stay cached.
+const versionCache = new Map();
+function audioVersion(audioDir, audioFile) {
+    const fullPath = path.join(audioDir, audioFile);
+    if (!versionCache.has(fullPath)) {
+        let version = null;
+        // Not staged (CI links from a media index without the files): no hash, plain URL.
+        try { version = crypto.createHash('md5').update(fs.readFileSync(fullPath)).digest('hex').slice(0, 8); } catch { /* keep null */ }
+        versionCache.set(fullPath, version);
+    }
+    return versionCache.get(fullPath);
+}
 
 function getAudioFiles(audioDir, dictId) {
     if (mediaIndex && mediaIndex[dictId]) return mediaIndex[dictId];
@@ -60,7 +78,8 @@ function linkAudio(detailData, audioDir, urlPrefix, baseFilename, jsonPathType, 
                     const side = jsonPathType.split('.')[0]; // 'target', 'source', or 'data'
                     currentJsonPath = `${side}.etymology`;
                 }
-                const audioUrl = `${urlPrefix}/${audioFile}`;
+                const version = audioVersion(audioDir, audioFile);
+                const audioUrl = `${urlPrefix}/${audioFile}${version ? `?v=${version}` : ''}`;
                 if (!detailData.media.audio.some(a => a.url === audioUrl)) {
                     // This object now perfectly matches your schema
                     detailData.media.audio.push({

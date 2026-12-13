@@ -106,7 +106,8 @@ async function processEntry(indexEntry, dictDistPath, validator) {
                 continue;
             }
 
-            const mediaFilePath = path.join(DIST_DIR, audioEntry.url);
+            // The URL may carry a ?v=<content hash> cache-buster (step 03); the file has none.
+            const mediaFilePath = path.join(DIST_DIR, audioEntry.url.split('?')[0]);
             if (!(await checkExistence(mediaFilePath, 'Media File'))) {
                 if (!mediaAvailable) {
                     console.warn(`${LOG_PREFIX} ⚠️  WARN: Media file missing (media repo not staged): ${path.relative(MONOREPO_ROOT, mediaFilePath)}`);
