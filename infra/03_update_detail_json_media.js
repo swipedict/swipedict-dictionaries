@@ -45,14 +45,21 @@ function getAudioFiles(audioDir, dictId) {
     return fs.readdirSync(audioDir);
 }
 
+// A word owns <base>.opus, <base>-example-N.opus and <base>_etymology.opus, nothing else. A plain
+// prefix test also gave "geld" the clips of geld-abheben, geldautomat and so on, and the index takes
+// the first one: 30 German headwords played another word's recording (2026-12-18 to 2026-12-19).
+const CLIP_SUFFIX = /^(-example-\d+|_etymology)?\.opus$/;
+function belongsTo(audioFile, baseFilename) {
+    return audioFile.startsWith(baseFilename) && CLIP_SUFFIX.test(audioFile.slice(baseFilename.length));
+}
+
 function linkAudio(detailData, audioDir, urlPrefix, baseFilename, jsonPathType, lang, dictId) {
     let linksAdded = 0;
     const allFiles = getAudioFiles(audioDir, dictId);
     if (allFiles.length === 0) return 0;
 
     try {
-        const matchingFiles = allFiles
-            .filter(f => f.startsWith(baseFilename) && f.endsWith('.opus'));
+        const matchingFiles = allFiles.filter(f => belongsTo(f, baseFilename));
 
         if (matchingFiles.length > 0) {
            // console.log(`    -> Found ${matchingFiles.length} audio file(s) for "${baseFilename}"`);
