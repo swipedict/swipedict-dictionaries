@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { glob } from 'glob';
 import zlib from 'zlib';
 import { promisify } from 'util';
 
@@ -24,7 +23,9 @@ async function compressFile(filePath) {
 
 async function main() {
     console.log("--- Starting 'dist' Folder Compression ---");
-    const jsonFiles = await glob('**/*.json', { cwd: DIST_DIR, nodir: true, absolute: true });
+    const jsonFiles = (await fs.promises.readdir(DIST_DIR, { recursive: true }))
+        .filter(file => file.endsWith('.json'))
+        .map(file => path.join(DIST_DIR, file));
 
     if (jsonFiles.length === 0) {
         console.log(`${LOG_PREFIX} No .json files found to compress.`);
