@@ -79,7 +79,7 @@ async function checkExistence(p, type) {
 
 async function processEntry(indexEntry, dictDistPath, validator) {
     globalStats.entriesChecked++;
-    const detailJsonPath = path.join(dictDistPath, indexEntry.filename);
+    const detailJsonPath = path.join(dictDistPath, indexEntry.filename.split('?')[0]);
 
     if (!(await checkExistence(detailJsonPath, 'Detail JSON File'))) return;
 

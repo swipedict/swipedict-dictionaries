@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-pfluegen",
-  "parent": "ms-ro-a-arata-a1c5f896@ef14ce0ddef9e8a83797eb5e978bcdff",
+  "parent": "ms-ro-a-ara-3e5fba9e@01185850642f377a3b1b0f57aa6dbee0",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -24,25 +24,25 @@
     "pronunciation": "/ˈpflʏːɡn̩/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das deutsche Verb „pflügen“ stammt vom althochdeutschen 'pflūgan' ab, das mit dem germanischen Wort für 'umgraben' verwandt ist und auf die indogermanische Wurzel *pleu- (pflügen, graben) zurückgeht.",
-        "targetText": "Verbul german „pflügen“ provine din germana veche înaltă 'pflūgan', legat de cuvântul germanic pentru 'a săpa' și derivat din rădăcina indo-europeană *pleu- (a arăta, a săpa)."
+        "sourceText": "Abgeleitet von „Pflug“, althochdeutsch „pfluog“. Woher dieses Wort kommt, ist nicht sicher geklärt.",
+        "targetText": "Derivat din „Pflug“ („plug“), în germana de sus veche „pfluog“. Originea acestui cuvânt nu este sigură."
       },
-      "source": "Etymologische Wörterbücher, Linguistische Analysen"
+      "source": "Etymological Dictionaries, Linguistic Analysis"
     }
   },
   "target": {
     "lang": "ro",
-    "headword": "a arăta",
-    "definition": "A lucra pământul cu plugul pentru a-l pregăti pentru semănat.",
-    "pronunciation": "/a aˈrəta/",
+    "headword": "a ara",
+    "definition": "a lucra pământul cu plugul pentru a-l pregăti pentru semănat",
+    "pronunciation": "/a aˈra/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a arăta“ stammt vom lateinischen Verb 'arare' ab, das 'pflügen' oder 'ackern' bedeutet und auf das klassische Latein zurückgeht.",
-        "targetText": "Verbul românesc „a arăta” provine din verbul latin 'arare', care înseamnă 'a ara' sau 'a lucra pământul', cu origini în latina clasică."
+        "sourceText": "Das rumänische Verb „a ara“ stammt vom lateinischen „arare“ (pflügen).",
+        "targetText": "Verbul românesc „a ara“ provine din latinescul „arare“, care înseamnă „a lucra pământul cu plugul“."
       },
-      "source": "Dicționare etimologice, Analize lingvistice"
+      "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Verb der 1. Konjugation, unregelmäßig in der Bedeutung 'zeigen' (nicht hier)."
+    "additional": "Verb der 1. Konjugation: „eu ar, tu ari, el ară, noi arăm“."
   },
   "senses": [],
   "relatedWords": [
@@ -63,20 +63,15 @@
       "targetText": "a semăna"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verwildern",
-      "targetText": "a se înălbi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich pflüge das Feld im Frühling.",
-      "targetText": "Eu arăt câmpul primăvara."
+      "targetText": "Eu ar câmpul primăvara."
     },
     {
       "sourceText": "Der Bauer pflügt mit seinem Traktor.",
-      "targetText": "Țăranul ara cu tractorul său."
+      "targetText": "Țăranul ară cu tractorul său."
     },
     {
       "sourceText": "Nach dem Pflügen wird gesät.",
@@ -85,24 +80,28 @@
     {
       "sourceText": "Wir müssen das Land vor der Aussaat pflügen.",
       "targetText": "Trebuie să arăm pământul înainte de semănat."
+    },
+    {
+      "sourceText": "Das Feld ist schon gepflügt.",
+      "targetText": "Câmpul este deja arat."
+    },
+    {
+      "sourceText": "Früher pflügte man mit Ochsen.",
+      "targetText": "Înainte se ara cu boii."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche 'pflügen' und das rumänische 'a arăta' stammen beide vom Lateinischen ab, was dir hilft, die Verbindung zu erkennen."
+      "text": "Nicht verwechseln: „a ara“ heißt „pflügen“, „a arăta“ heißt „zeigen“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische 'a arăta' klingt ähnlich wie 'a ara', das lateinische Wort für pflügen. Merke dir: 'arăta' in der Landwirtschaft bedeutet 'pflügen'."
+      "text": "„Plug“ heißt auf Rumänisch der „Pflug“. Die beiden Wörter klingen fast gleich."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du 'arierst' den Boden – ähnlich wie 'a arăta' – um ihn für die Saat vorzubereiten."
-    },
-    {
-      "lang": "de",
-      "text": "Verwechsle 'a arăta' in der Bedeutung 'pflügen' nicht mit dem häufigeren 'a arăta' = 'zeigen'. Hier geht es um Landwirtschaft!"
+      "text": "Aus dem lateinischen „arare“ kommt auch das englische „arable land“ (Ackerland)."
     }
   ],
   "media": {

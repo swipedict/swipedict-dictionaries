@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-setzen",
-  "parent": "ms-ro-a-sta-e5133deb@2024e55de1ff9e101d8b65b6162c3fd2",
+  "parent": "ms-ro-a-aseza-7166bd15@f9a616d7bb24ed2f462518d6f290658c",
   "part_of_speech": "verb",
   "tags": [
     "level:a1",
@@ -14,61 +14,61 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "setzen",
-    "definition": "etwas irgendwo hinlegen oder positionieren",
-    "pronunciation": "/ˈzɪt͡sən/",
+    "definition": "jemanden oder etwas an einen Platz bringen; sich setzen: eine sitzende Haltung einnehmen",
+    "pronunciation": "/ˈzɛt͡sn̩/",
     "etymology": {
       "explanation": {
-        "sourceText": "Kommt vom mittelhochdeutschen „sitzen“, während die alteuropäische Wurzel im Indogermanischen liegt.",
-        "targetText": "Provine din germana mijlocie „sitzen“, cu rădăcini indo-europene."
+        "sourceText": "Mittelhochdeutsch „setzen“, althochdeutsch „sezzen“. Eigentlich „sitzen machen“, also zu „sitzen“ gebildet.",
+        "targetText": "Din germana de sus medie „setzen“, germana de sus veche „sezzen“. Însemna inițial „a face pe cineva să stea jos“."
       },
-      "source": "Etymological Dictionaries, AI"
+      "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Ein regelmäßiges Verb, das typischerweise eine Ruhe- oder Halteposition beschreibt."
+    "additional": "Regelmäßiges Verb: setzte, gesetzt. Meistens mit „sich“ gebraucht. Nicht zu verwechseln mit „sitzen“."
   },
   "target": {
     "lang": "ro",
-    "headword": "a sta",
-    "definition": "a așeza sau a poziționa ceva undeva",
-    "pronunciation": "/a sta/",
+    "headword": "a așeza",
+    "definition": "a pune pe cineva sau ceva într-un loc; a se așeza: a lua loc",
+    "pronunciation": "/a a.ʃeˈza/",
     "etymology": {
       "explanation": {
-        "sourceText": "Kommt vom lateinischen „stare“, was „stehen“ bedeutet – im Rumänischen repräsentiert es das Sitzen in Ruhe, während es auch im weiteren Sinne für verschiedene Positionen verwendet wird.",
-        "targetText": "Provine din latină „stare“, care înseamnă „a sta în picioare“; în română exprimă poziția de a sta sau a se așeza."
+        "sourceText": "„a așeza“ kommt vom vulgärlateinischen „assediare“, verwandt mit „sedes“ (Sitz).",
+        "targetText": "Verbul „a așeza“ provine din latina populară, din „assediare“, înrudit cu „sedes“, care înseamnă „scaun“."
       },
-      "source": "Etymological Dictionaries, Wiktionary"
+      "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a); wird oft verwendet, um die Stellung von Menschen oder Objekten zu beschreiben."
+    "additional": "Verb der 1. Konjugation: „așez, așezi, așază“. Wer sich selbst setzt, sagt „a se așeza“: „mă așez, te așezi, se așază“."
   },
   "senses": [
     {
-      "gloss": "setzen (Positionieren/Platzieren)",
+      "gloss": "sich setzen",
       "explanation": {
-        "sourceText": "Verwendet um Objekte oder Personen in eine bestimmte Position zu bringen.",
-        "targetText": "Folosit pentru a poziționa obiecte sau persoane într-un loc anume."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich setze das Buch auf den Tisch.",
-          "targetText": "Așez cartea pe masă."
-        }
-      ]
-    },
-    {
-      "gloss": "sitzen (in Ruhe sein)",
-      "explanation": {
-        "sourceText": "Wird im Kontext des Sich-Sitzens verwendet.",
-        "targetText": "Folosit pentru a descrie poziția de a sta așezat."
+        "sourceText": "Mit „sich“: Platz nehmen.",
+        "targetText": "Forma reflexivă: a lua loc."
       },
       "examples": [
         {
           "sourceText": "Ich setze mich in den Sessel.",
           "targetText": "Mă așez în fotoliu."
+        }
+      ]
+    },
+    {
+      "gloss": "jemanden oder etwas setzen",
+      "explanation": {
+        "sourceText": "Jemanden oder etwas an einen Platz bringen.",
+        "targetText": "A pune pe cineva sau ceva într-un loc."
+      },
+      "examples": [
+        {
+          "sourceText": "Die Mutter setzt das Kind auf den Stuhl.",
+          "targetText": "Mama așază copilul pe scaun."
         }
       ]
     }
@@ -93,60 +93,56 @@
   ],
   "antonyms": [
     {
-      "sourceText": "heben",
-      "targetText": "a ridica"
+      "sourceText": "aufstehen",
+      "targetText": "a se ridica"
     }
   ],
   "examples": [
     {
-      "sourceText": "Ich sitze auf dem Stuhl.",
-      "targetText": "Eu stau pe scaun."
+      "sourceText": "Ich setze mich in den Sessel.",
+      "targetText": "Mă așez în fotoliu."
     },
     {
-      "sourceText": "Sitzest du während des Meetings?",
-      "targetText": "Stai tu în timpul întâlnirii?"
+      "sourceText": "Setzen Sie sich bitte!",
+      "targetText": "Așezați-vă, vă rog!"
     },
     {
-      "sourceText": "Sie sitzt am Fenster.",
-      "targetText": "Ea stă la fereastră."
+      "sourceText": "Wohin setzt du dich?",
+      "targetText": "Unde te așezi?"
     },
     {
-      "sourceText": "Wir sitzen zusammen im Park.",
-      "targetText": "Noi stăm împreună în parc."
+      "sourceText": "Die Mutter setzt das Kind auf den Stuhl.",
+      "targetText": "Mama așază copilul pe scaun."
     },
     {
-      "sourceText": "Sitzt ihr bequem?",
-      "targetText": "Stați confortabil?"
+      "sourceText": "Wir setzen uns an den Tisch.",
+      "targetText": "Ne așezăm la masă."
     },
     {
-      "sourceText": "Sie (Pl.) sitzen ruhig.",
-      "targetText": "Ei stau liniștiți."
+      "sourceText": "Er hat sich neben mich gesetzt.",
+      "targetText": "S-a așezat lângă mine."
     },
     {
-      "sourceText": "Ich habe die ganze Zeit gesessen.",
-      "targetText": "Am stat tot timpul."
+      "sourceText": "Setz dich!",
+      "targetText": "Așază-te!"
     },
     {
-      "sourceText": "Er saß oft draußen.",
-      "targetText": "El stătea adesea afară."
-    },
-    {
-      "sourceText": "Ich werde sitzen bleiben.",
-      "targetText": "Voi rămâne așezat."
+      "sourceText": "Ich werde mich ans Fenster setzen.",
+      "targetText": "O să mă așez la fereastră."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a sta“ bedeutet „stehen“ oder „sitzen“ – merke dir die Vielseitigkeit des Wortes."
+      "text": "„a se așeza“ heißt „sich setzen“, „a sta jos“ heißt „sitzen“. Erst setzt du dich, dann sitzt du."
     },
     {
       "lang": "de",
-      "text": "Denk an die Formen „eu stau“ (ich sitze) und „tu stai“ (du sitzt), um das Verb im Alltag zu üben."
+      "text": "Sehr oft hörst du auch „Ia loc!“ oder höflich „Luați loc!“ – das heißt „Nimm Platz!“ und „Nehmen Sie Platz!“."
     },
     {
       "lang": "de",
-      "text": "Stelle dir vor, wie du dich im Büro setzt („a sta“) – so verknüpfst du das Wort mit einer alltäglichen Handlung."
+      "text": "Das „ș“ wird wie „sch“ gesprochen, betont wird das Ende: „a aschesá“, mit weichem „s“ wie in „Sonne“."
     }
   ],
   "media": {

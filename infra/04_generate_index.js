@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import zlib from 'zlib';
+import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 
 const LOG_PREFIX = '[IndexGen-04]';
@@ -83,7 +84,8 @@ function generateDictionaryOutputs(dictProps, dictDistPath) {
     const files = fs.readdirSync(dictDistPath).filter(f => f.endsWith('.json') && !f.startsWith('index-'));
 
     for (const file of files) {
-        const detailData = JSON.parse(fs.readFileSync(path.join(dictDistPath, file), 'utf-8'));
+        const detailText = fs.readFileSync(path.join(dictDistPath, file), 'utf-8');
+        const detailData = JSON.parse(detailText);
         totalAudioCount += detailData.media?.audio?.length || 0;
         const contentVersion = detailData.metadata?.contentVersion || 1;
 
@@ -110,7 +112,9 @@ function generateDictionaryOutputs(dictProps, dictDistPath) {
 
         const indexEntry = {
             id: detailData.id,
-            filename: file,
+            // The app keeps detail files for good under this name. contentVersion counts edits by hand;
+            // new or re-linked recordings change the file as well, so its hash is part of the name.
+            filename: `${file}?h=${crypto.createHash('md5').update(detailText).digest('hex').slice(0, 8)}`,
             contentVersion: contentVersion,
             part_of_speech: detailData.part_of_speech,
             tags: detailData.tags || [],
@@ -142,7 +146,7 @@ function generateDictionaryOutputs(dictProps, dictDistPath) {
         missingAudioLogs.forEach(log => console.warn(log));
     }
 
-    const firstEntry = indexEntries.length > 0 ? JSON.parse(fs.readFileSync(path.join(dictDistPath, indexEntries[0].filename), 'utf-8')) : {};
+    const firstEntry = indexEntries.length > 0 ? JSON.parse(fs.readFileSync(path.join(dictDistPath, files[0]), 'utf-8')) : {};
     
     const finalIndex = {
         metadata: {

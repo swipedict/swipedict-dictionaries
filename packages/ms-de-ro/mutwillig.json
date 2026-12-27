@@ -1,11 +1,11 @@
 {
   "id": "ms-de-ro-mutwillig",
-  "parent": "ms-ro-neglijent-f937a591@71dea62753de7a1967169cc7051b1b2f",
+  "parent": "ms-ro-intentionat-964c2ff4@314e9eef2a7986f3aa84607dffbcd141",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
     "etymology:french",
-    "topic:emotions-character",
+    "topic:concepts-abstract",
     "register:neutral",
     "property:quality"
   ],
@@ -14,103 +14,95 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "mutwillig",
-    "definition": "schalkhaft, verspielt und oft frech oder ungezogen",
+    "definition": "mit Absicht, oft aus Übermut oder Bosheit; vor allem bei Schäden",
     "pronunciation": "/ˈmuːtˌvɪlɪk/",
     "etymology": {
       "explanation": {
-        "sourceText": "„Mutwillig“ stammt vom mittelhochdeutschen „mutwilli“, zusammengesetzt aus „Mut“ (Kühnheit) und „Wille“, ursprünglich mit der Bedeutung „willkürlich“ oder „absichtlich“.",
-        "targetText": "„Mutwillig“ provine din germana mijlocie „mutwilli“, compus din „Mut“ (curaj) și „Wille“ (voință), însemnând inițial „arbitrar“ sau „intenționat“."
+        "sourceText": "Zu „Mutwille“, mittelhochdeutsch „muotwille“, zusammengesetzt aus „muot“ (Sinn, Laune) und „wille“ (Wille): eigentlich „nach eigenem Willen“.",
+        "targetText": "Derivat din „Mutwille“, în germana de sus medie „muotwille“, compus din „muot“ (fire, dispoziție) și „wille“ (voință): la origine „după bunul plac“."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Wird oft verwendet, um absichtliche Schädigungen oder Störungen zu beschreiben."
+    "additional": "Wird vor allem gebraucht, wenn jemand etwas mit Absicht beschädigt oder stört."
   },
   "target": {
     "lang": "ro",
-    "headword": "neglijent",
-    "definition": "șotios, jucăuș și adesea obraznic sau neastâmpărat",
-    "pronunciation": "/ne.ɡliˈʒent/",
+    "headword": "intenționat",
+    "definition": "cu scop sau obiectiv; nu întâmplător",
+    "pronunciation": "/in.ten.t͡si.oˈnat/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „neglijent“ kommt vom lateinischen „negligentem“, was „nachlässig“ oder „unachtsam“ bedeutet und eine sorglose Haltung beschreibt. Ins Rumänische kam das Wort über das Französische, aus „négligent“.",
-        "targetText": "Cuvântul românesc „neglijent“ derivă din latinul „negligentem“, care înseamnă „neglijent“ sau „neatent“ și descrie o atitudine neglijentă. Cuvântul a intrat în română pe filieră franceză, din „négligent”."
+        "sourceText": "Vom lateinischen „intentionatus“ abgeleitet, was „absichtlich“ oder „mit Absicht“ bedeutet. Das Wort wird häufig in juristischen Kontexten verwendet. Ins Rumänische kam das Wort über das Französische, aus „intentionné“.",
+        "targetText": "Derivat din latină „intentionatus“, care înseamnă „intenționat“ sau „cu scop“. Folosit frecvent în contexte juridice. Cuvântul a intrat în română pe filieră franceză, din „intentionné”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Es wird verwendet, um eine Person oder Handlung zu beschreiben, die nicht genügend Aufmerksamkeit schenkt."
+    "additional": "Als Adjektiv veränderlich: „intenționat, intenționată, intenționați, intenționate“. Als Adverb („mit Absicht“) bleibt es gleich."
   },
   "relatedWords": [
     {
-      "sourceText": "Dummheit",
-      "targetText": "prostie"
+      "sourceText": "Absicht",
+      "targetText": "intenție"
     },
     {
-      "sourceText": "Scherze",
-      "targetText": "glume"
+      "sourceText": "Schaden",
+      "targetText": "pagubă"
     },
     {
-      "sourceText": "Spaß",
-      "targetText": "distracție"
+      "sourceText": "Zerstörung",
+      "targetText": "distrugere"
     },
     {
-      "sourceText": "Unfug",
-      "targetText": "neastâmpărare"
+      "sourceText": "Strafe",
+      "targetText": "pedeapsă"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "ernst",
-      "targetText": "serios"
+      "sourceText": "versehentlich",
+      "targetText": "din greșeală"
     }
   ],
   "examples": [
     {
-      "sourceText": "Sein mutwilliges Verhalten hat die Situation verschärft.",
-      "targetText": "Comportamentul său neglijent a agravat situația."
+      "sourceText": "Jemand hat die Scheibe mutwillig eingeschlagen.",
+      "targetText": "Cineva a spart geamul intenționat."
     },
     {
       "sourceText": "Mutwillige Zerstörung wird bestraft.",
-      "targetText": "Distrugerea neglijentă este pedepsită."
-    },
-    {
-      "sourceText": "Seine mutwillige Haltung war kaum zu ertragen.",
-      "targetText": "Atitudinea sa neglijentă era greu de suportat."
+      "targetText": "Distrugerea intenționată este pedepsită."
     },
     {
       "sourceText": "Es war nicht mutwillig, sondern ein Unfall.",
-      "targetText": "Nu a fost o neglijență, ci un accident."
+      "targetText": "Nu a fost ceva intenționat, ci un accident."
     },
     {
-      "sourceText": "Er agierte mutwillig und verletzte seine Freunde.",
-      "targetText": "A acționat neglijent și și-a rănit prietenii."
+      "sourceText": "Er hat die Regeln mutwillig gebrochen.",
+      "targetText": "A încălcat intenționat regulile."
     },
     {
-      "sourceText": "Die mutwillige Vollstreckung der Strafe war unrechtmäßig.",
-      "targetText": "Execuția neglijentă a pedepsei a fost ilegală."
+      "sourceText": "Er handelte mutwillig und wusste, was er tat.",
+      "targetText": "A acționat intenționat și știa ce face."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Neglijent“ klingt wie „neglect“ (vernachlässigen) – verbinde das Wort mit Nachlässigkeit und Unachtsamkeit."
+      "text": "In „intenționat“ steckt „intenție“ (Absicht), wie in „Intention“."
     },
     {
       "lang": "de",
-      "text": "Denke an das Bild eines „zügellosen Kindes“, das mutwillig Unfug macht – so merkst du dir „neglijent“ als unachtsam und frech."
+      "text": "Das Gegenteil brauchst du im Alltag öfter: „din greșeală“ heißt „aus Versehen“."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass das „gn“ in „neglijent“ wie in „schnell“ betont wird – das hilft beim Aussprechen und Erinnern."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, jemand spielt Mundharmonika und wird mutwillig gestört – so bleibt das Wort im Gedächtnis."
+      "text": "Wer die böse Absicht betonen will, sagt „cu rea intenție“ – wörtlich „mit schlechter Absicht“."
     }
   ],
   "media": {
