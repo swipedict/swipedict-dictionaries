@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-buchstabieren",
-  "parent": "ms-ro-a-imparti-92d8c3a8@4f56d1912d75d628880976e7ad4745a2",
+  "parent": "ms-ro-a-spune-pe-litere-a012f976@0761fc6795579586ce581a723c0b0bdf",
   "part_of_speech": "verb",
   "tags": [
     "level:a1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -24,51 +24,38 @@
     "pronunciation": "/ˌbʊxˈʃtaːbiːʁən/",
     "etymology": {
       "explanation": {
-        "sourceText": "Vom mittelhochdeutschen „buochstabieren“, zusammengesetzt aus „buoch“ (Buch) und „stab“ (Stab, Zeichen).",
-        "targetText": "Provine din germana mijlocie „buochstabieren“, format din „buoch“ (carte) și „stab“ (băț, semn)."
+        "sourceText": "Zu „Buchstabe“ gebildet, mittelhochdeutsch „buochstap“, althochdeutsch „buohstab“.",
+        "targetText": "Format de la „Buchstabe“ („literă“), în germana de sus medie „buochstap“, în germana de sus veche „buohstab“."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Wird oft in Bildung und Alltag verwendet, um Wörter buchstabieren zu erklären."
+    "additional": "Regelmäßiges Verb. Wird vor allem gebraucht, wenn jemand Namen, Adressen oder schwierige Wörter genau aufschreiben soll."
   },
   "target": {
     "lang": "ro",
-    "headword": "a împărți",
-    "definition": "a da seama de fiecare literă a unui cuvânt",
-    "pronunciation": "/a ɨm.pərˈtsi/",
+    "headword": "a spune pe litere",
+    "definition": "a rosti pe rând fiecare literă a unui cuvânt",
+    "pronunciation": "/a ˈspu.ne pe ˈli.te.re/",
     "etymology": {
       "explanation": {
-        "sourceText": "Vom lateinischen „partire“ abgeleitet, was „teilen“ bedeutet; beschreibt das Zerlegen in Teile, hier Buchstaben.",
-        "targetText": "Provine din latinescul „partire“, care înseamnă „a împărți“, folosit pentru a descrie divizarea unui cuvânt în litere."
+        "sourceText": "Feste Wendung aus „a spune“ (sagen), von lateinisch „exponere“, und „literă“ (Buchstabe), von lateinisch „littera“. Wörtlich: „nach Buchstaben sagen“.",
+        "targetText": "Expresie formată din „a spune“, din latinescul „exponere“, și „literă“, din latinescul „littera“."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb der 4. Konjugation (-i). Wird verwendet, um das Buchstabieren von Wörtern oder Namen zu beschreiben."
+    "additional": "Feste Wendung. Nur „a spune“ wird gebeugt, „pe litere“ bleibt immer gleich: „spun pe litere“, „spui pe litere“, „am spus pe litere“."
   },
   "senses": [
     {
-      "gloss": "Buchstabieren",
+      "gloss": "Buchstabe für Buchstabe sagen",
       "explanation": {
-        "sourceText": "Das Angeben der einzelnen Buchstaben eines Wortes.",
-        "targetText": "Indicarea fiecărei litere dintr-un cuvânt."
+        "sourceText": "Die Buchstaben eines Wortes einzeln nacheinander nennen.",
+        "targetText": "A numi pe rând literele unui cuvânt."
       },
       "examples": [
         {
-          "sourceText": "Ich buchstabiere 'Hund'.",
-          "targetText": "Eu împart 'câine'."
-        }
-      ]
-    },
-    {
-      "gloss": "buchstabieren für das Alphabet",
-      "explanation": {
-        "sourceText": "Das Lernen oder Sprechen der Buchstaben des Alphabets.",
-        "targetText": "Învățarea sau rostirea literelor alfabetului."
-      },
-      "examples": [
-        {
-          "sourceText": "Kannst du das Alphabet buchstabieren?",
-          "targetText": "Poți să împărți alfabetul?"
+          "sourceText": "Ich buchstabiere: A, N, A.",
+          "targetText": "Spun pe litere: A, N, A."
         }
       ]
     }
@@ -79,114 +66,69 @@
       "targetText": "literă"
     },
     {
-      "sourceText": "Lesen",
-      "targetText": "a citi"
-    },
-    {
-      "sourceText": "Sprechen",
-      "targetText": "a vorbi"
+      "sourceText": "Alphabet",
+      "targetText": "alfabet"
     },
     {
       "sourceText": "Wort",
       "targetText": "cuvânt"
-    }
-  ],
-  "antonyms": [
+    },
     {
-      "sourceText": "vereinfachen",
-      "targetText": "simplifica"
+      "sourceText": "Name",
+      "targetText": "nume"
+    },
+    {
+      "sourceText": "schreiben",
+      "targetText": "a scrie"
     }
   ],
+  "antonyms": [],
   "examples": [
     {
-      "sourceText": "Ich buchstabiere meinen Namen.",
-      "targetText": "Eu împart numele meu."
+      "sourceText": "Kannst du deinen Namen buchstabieren?",
+      "targetText": "Poți să-ți spui numele pe litere?"
     },
     {
-      "sourceText": "Buchstabierst du den Satz bitte?",
-      "targetText": "Împărțiți, vă rog, propoziția?"
+      "sourceText": "Buchstabieren Sie das bitte!",
+      "targetText": "Spuneți pe litere, vă rog!"
     },
     {
-      "sourceText": "Er buchstabiert seinen Nachnamen.",
-      "targetText": "El împarte numele de familie."
+      "sourceText": "Ich buchstabiere meinen Nachnamen.",
+      "targetText": "Îmi spun numele de familie pe litere."
+    },
+    {
+      "sourceText": "Wie buchstabiert man dieses Wort?",
+      "targetText": "Cum se spune pe litere acest cuvânt?"
+    },
+    {
+      "sourceText": "Er hat die Adresse am Telefon buchstabiert.",
+      "targetText": "El a spus adresa pe litere la telefon."
     },
     {
       "sourceText": "Wir buchstabieren das Wort zusammen.",
-      "targetText": "Noi împărțim cuvântul împreună."
+      "targetText": "Spunem cuvântul pe litere împreună."
     },
     {
-      "sourceText": "Buchstabiert ihr die Adresse?",
-      "targetText": "Împărțiți adresa?"
+      "sourceText": "Ich werde dir die E-Mail-Adresse buchstabieren.",
+      "targetText": "O să-ți spun adresa de e-mail pe litere."
     },
     {
-      "sourceText": "Sie buchstabieren alles genau.",
-      "targetText": "Ei împart totul exact."
-    },
-    {
-      "sourceText": "Ich habe den Namen buchstabiert.",
-      "targetText": "Am împărțit numele."
-    },
-    {
-      "sourceText": "Sie haben die Wörter buchstabiert.",
-      "targetText": "Au împărțit cuvintele."
-    },
-    {
-      "sourceText": "Er buchstabierte immer die schwierigen Wörter.",
-      "targetText": "El împărțea întotdeauna cuvintele dificile."
-    },
-    {
-      "sourceText": "Ich hatte den Namen bereits buchstabiert.",
-      "targetText": "Împărțisem deja numele."
-    },
-    {
-      "sourceText": "Ich werde das Wort buchstabieren.",
-      "targetText": "Voi împărți cuvântul."
-    },
-    {
-      "sourceText": "Sie wird den Satz buchstabieren.",
-      "targetText": "Ea o să împartă propoziția."
-    },
-    {
-      "sourceText": "Ich würde es euch buchstabieren.",
-      "targetText": "V-aș împărți."
-    },
-    {
-      "sourceText": "Es ist erforderlich, dass du buchstabierst.",
-      "targetText": "Este necesar să împărți."
-    },
-    {
-      "sourceText": "Buchstabier deinen Namen!",
-      "targetText": "Împarte numele tău!"
-    },
-    {
-      "sourceText": "Buchstabieren Sie bitte die Wörter!",
-      "targetText": "Împărțiți, vă rog, cuvintele!"
-    },
-    {
-      "sourceText": "Das buchstabierte Wort klingt schön.",
-      "targetText": "Cuvântul împărțit sună frumos."
-    },
-    {
-      "sourceText": "Die Wörter sind schon buchstabiert.",
-      "targetText": "Cuvintele sunt deja împărțite."
-    },
-    {
-      "sourceText": "Indem er den Namen buchstabiert, lernt er viel.",
-      "targetText": "Împărțind numele, învață multe."
+      "sourceText": "Die Kinder lernen, Wörter zu buchstabieren.",
+      "targetText": "Copiii învață să spună cuvintele pe litere."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„a împărți“ bedeutet auch „teilen“ – stelle dir vor, wie du ein Wort in Buchstaben teilst."
+      "text": "„literă“ heißt „Buchstabe“. „a spune pe litere“ ist also wörtlich „nach Buchstaben sagen“."
     },
     {
       "lang": "de",
-      "text": "Scherze mit Freunden: „Kannst du deinen Namen buchstabieren?“ – so lernst du spielerisch."
+      "text": "Am Telefon nimmt man in Rumänien gern Vornamen zu Hilfe: „A de la Ana, B de la Barbu“ – wie „A wie Anton, B wie Berta“."
     },
     {
       "lang": "de",
-      "text": "Übe die Verwendung von Präpositionen und Akkusativobjekten, da sie beim Buchstabieren im Rumänischen wichtig sind."
+      "text": "Du hörst auch „a silabisi“. Das heißt genau genommen „Silbe für Silbe lesen oder sprechen“."
     }
   ],
   "media": {

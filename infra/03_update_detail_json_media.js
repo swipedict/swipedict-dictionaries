@@ -10,6 +10,7 @@ const __dirname = path.dirname(__filename);
 
 const DICTIONARIES_ROOT = path.resolve(__dirname, '..');
 const DIST_DIR = path.join(DICTIONARIES_ROOT, 'dist');
+const PACKAGES_DIR = path.join(DICTIONARIES_ROOT, 'packages');
 const MEDIA_DIR = path.join(DIST_DIR, 'media');
 
 // Optional: point MEDIA_INDEX at a JSON file mapping dictId -> [filenames]
@@ -53,7 +54,23 @@ function belongsTo(audioFile, baseFilename) {
     return audioFile.startsWith(baseFilename) && CLIP_SUFFIX.test(audioFile.slice(baseFilename.length));
 }
 
-function linkAudio(detailData, audioDir, urlPrefix, baseFilename, jsonPathType, lang, dictId) {
+// Example clips are numbered after the entry they were recorded for. Two German words that share a
+// Romanian one ("Dose" and "Kiste": cutie) each have their own sentences, so for a parent's clip the
+// number says nothing: 1,055 examples of 242 words played another sentence (until 2026-12-27). What
+// was said decides: letters and digits must agree, punctuation may differ.
+const spoken = text => (text ?? '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+function readParentExamples(packageId, baseFilename) {
+    try {
+        return JSON.parse(fs.readFileSync(path.join(PACKAGES_DIR, packageId, `${baseFilename}.json`), 'utf-8')).examples ?? [];
+    } catch (error) {
+        console.error(`  -> ❌ ERROR reading parent ${packageId}/${baseFilename}:`, error.message);
+        return [];
+    }
+}
+
+/** parentExamples: only for a parent's clips, the sentences these were recorded from. */
+function linkAudio(detailData, audioDir, urlPrefix, baseFilename, jsonPathType, lang, dictId, parentExamples = null) {
     let linksAdded = 0;
     const allFiles = getAudioFiles(audioDir, dictId);
     if (allFiles.length === 0) return 0;
@@ -76,7 +93,11 @@ function linkAudio(detailData, audioDir, urlPrefix, baseFilename, jsonPathType, 
             for (const audioFile of matchingFiles) {
                 let currentJsonPath = jsonPathType;
                 if (audioFile.includes('-example-')) {
-                    const exampleIndex = parseInt(audioFile.split('-example-')[1], 10) - 1;
+                    let exampleIndex = parseInt(audioFile.split('-example-')[1], 10) - 1;
+                    if (parentExamples) {
+                        const said = spoken(parentExamples[exampleIndex]?.text);
+                        exampleIndex = said ? (detailData.examples ?? []).findIndex(e => spoken(e[exampleTextField]) === said) : -1;
+                    }
                     const example = detailData.examples?.[exampleIndex];
                     if (example && example[exampleTextField]) {
                         currentJsonPath = `examples.${exampleIndex}.${exampleTextField}`;
@@ -134,7 +155,7 @@ async function processDictionary(dictDistPath) {
                     const parentBaseFilename = parentIdParts.slice(2).join('-');
                     const parentAudioDir = path.join(MEDIA_DIR, parentPackageId, 'audio');
                     const parentUrlPrefix = `/media/${parentPackageId}/audio`;
-                    totalLinksForFile += linkAudio(detailData, parentAudioDir, parentUrlPrefix, parentBaseFilename, 'target.headword', detailData.targetLanguage, parentPackageId);
+                    totalLinksForFile += linkAudio(detailData, parentAudioDir, parentUrlPrefix, parentBaseFilename, 'target.headword', detailData.targetLanguage, parentPackageId, readParentExamples(parentPackageId, parentBaseFilename));
                 }
             }
             
