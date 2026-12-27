@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-bezweifeln",
-  "parent": "ms-ro-a-indoieli-6f9e64b5@4dcedf887803d4321bb97e213d16e4b7",
+  "parent": "ms-ro-a-se-indoi-7291e357@3bfc9f9e2edd74148b85d60eda926e2e",
   "part_of_speech": "verb",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:concepts-abstract",
     "register:neutral",
     "property:state"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,17 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a îndoieli",
-    "definition": "A avea dubii sau a nu fi sigur dacă ceva este adevărat sau corect.",
-    "pronunciation": "/a ɨnˈdo.i/",
+    "headword": "a se îndoi",
+    "definition": "a nu fi sigur că ceva este adevărat sau corect; a avea dubii",
+    "pronunciation": "/a se ɨn.doˈi/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a îndoieli“ stammt vom Substantiv 'îndoială' ab, das vom lateinischen 'indubitare' (nicht zweifeln) abgeleitet ist, wobei die Bedeutung sich zu 'Zweifel haben' wandelte.",
-        "targetText": "Verbul românesc „a îndoieli” derivă din substantivul 'îndoială', care provine din latină 'indubitare' (a nu îndoi), dar sensul s-a schimbat spre 'a avea îndoieli'."
+        "sourceText": "Das Verb ist im Rumänischen selbst entstanden, aus „în“ (in) und „doi“ (zwei): Wer zweifelt, steht zwischen zwei Meinungen. Auch im deutschen „Zweifel“ steckt die Zwei.",
+        "targetText": "Verbul „a se îndoi“ s-a format în română din „în“ și „doi“: cine se îndoiește stă între două păreri."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Unregelmäßiges Verb, häufig in der Umgangssprache."
+    "additional": "Rückbezüglich, mit „de“ oder „că“: „mă îndoiesc, te îndoiești, se îndoiește, ne îndoim“. Ohne „se“ bedeutet „a îndoi“ biegen oder falten."
   },
   "senses": [],
   "relatedWords": [
@@ -72,7 +72,7 @@
   "examples": [
     {
       "sourceText": "Ich bezweifle, dass er die Wahrheit sagt.",
-      "targetText": "Eu mă îndoiesc că spune adevărul."
+      "targetText": "Mă îndoiesc că spune adevărul."
     },
     {
       "sourceText": "Sie bezweifelt seine Fähigkeiten.",
@@ -80,29 +80,33 @@
     },
     {
       "sourceText": "Wir bezweifeln den Erfolg des Projekts.",
-      "targetText": "Noi ne îndoim de succesul proiectului."
+      "targetText": "Ne îndoim de succesul proiectului."
     },
     {
       "sourceText": "Bezweifle nicht deine eigenen Fähigkeiten!",
-      "targetText": "Nu-ți îndoi abilitățile!"
+      "targetText": "Nu te îndoi de propriile abilități!"
+    },
+    {
+      "sourceText": "Das bezweifle ich.",
+      "targetText": "Mă îndoiesc de asta."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche 'be-' als Vorsilbe zeigt oft eine Handlung an, ähnlich wie 'a' im Rumänischen vor Verben."
+      "text": "In „a se îndoi“ steckt „doi“ (zwei), im deutschen „Zweifel“ die Zwei: Wer zweifelt, steht zwischen zwei Meinungen."
     },
     {
       "lang": "de",
-      "text": "Das rumänische Verb 'a îndoieli' klingt ähnlich wie 'indoi' (biegen). Denk daran, dass Zweifel etwas ist, das deine Überzeugung 'biegt'."
+      "text": "Im Rumänischen zweifelt man „an“ etwas: „Mă îndoiesc de asta“ heißt „Das bezweifle ich“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du 'biegt' deine Meinung, wenn du etwas 'bezweifelst' bzw. 'a îndoieli'."
+      "text": "Achte auf die Ich-Form: „mă îndoiesc“ heißt „ich zweifle“, „eu îndoi“ heißt „ich biege“ oder „ich falte“."
     },
     {
       "lang": "de",
-      "text": "Verbinde 'bezweifeln' mit 'îndoială' (Zweifel) – beide drücken Unsicherheit aus."
+      "text": "Das Hauptwort dazu ist „îndoială“ (Zweifel). „Fără îndoială“ heißt „ohne Zweifel“."
     }
   ],
   "media": {

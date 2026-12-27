@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-nieseln",
-  "parent": "ms-ro-a-marunti-da15dcb1@9d41697665edb661873af009c8a6e6cf",
+  "parent": "ms-ro-a-burnita-0050e821@ff558f9bd86e3bcb008ce8a41093884c",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:nature-environment",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,17 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a mărunti",
-    "definition": "A ploua foarte fin, cu picături mici și dese, adesea numit ploaie măruntă sau burniță.",
-    "pronunciation": "/a mərunˈti/",
+    "headword": "a burnița",
+    "definition": "a ploua mărunt și des",
+    "pronunciation": "/a bur.niˈt͡sa/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a mărunti“ leitet sich vom Adjektiv 'mărunt', das aus dem lateinischen 'minutus' stammt und 'klein' oder 'fein' bedeutet, ab und beschreibt etwas, das in kleinen, feinen Teilen auftritt.",
-        "targetText": "Verbul românesc „a mărunti” derivă din adjectivul 'mărunt', care provine din latinul 'minutus', însemnând 'mic' sau 'fin', și descrie ceva care apare în părți mici și fine."
+        "sourceText": "Das Verb ist vom Hauptwort „burniță“ (feiner, dichter Regen) abgeleitet, und dieses von „bură“ (Nieselregen).",
+        "targetText": "Verbul „a burnița“ este derivat din substantivul „burniță“, care înseamnă „ploaie măruntă și deasă“ și provine din „bură“."
       },
-      "source": "Dicționare etimologice, Analiză lingvistică"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Verb regulat, folosit frecvent pentru a descrie ploaia fină."
+    "additional": "Unpersönliches Verb der 1. Konjugation: „burnițează“ (es nieselt), „a burnițat“ (es hat genieselt). Ebenso gebräuchlich ist „plouă mărunt“ (es regnet fein)."
   },
   "senses": [],
   "relatedWords": [
@@ -55,7 +55,7 @@
       "targetText": "ploaie"
     },
     {
-      "sourceText": "Regnen",
+      "sourceText": "regnen",
       "targetText": "a ploua"
     },
     {
@@ -72,37 +72,33 @@
   "examples": [
     {
       "sourceText": "Es nieselt leicht am Morgen.",
-      "targetText": "Plouă mărunt dimineața."
+      "targetText": "Dimineața burnițează ușor."
     },
     {
       "sourceText": "Heute nieselt es den ganzen Tag.",
-      "targetText": "Astăzi plouă mărunt toată ziua."
+      "targetText": "Astăzi burnițează toată ziua."
     },
     {
       "sourceText": "Wenn es nieselt, braucht man keinen Regenschirm.",
-      "targetText": "Când plouă mărunt, nu ai nevoie de umbrelă."
+      "targetText": "Când burnițează, nu ai nevoie de umbrelă."
     },
     {
-      "sourceText": "Der feine Regen nieselt sanft auf die Felder.",
-      "targetText": "Ploaia fină măruntește ușor peste câmpuri."
+      "sourceText": "Es hat angefangen zu nieseln.",
+      "targetText": "A început să burnițeze."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'mărunti' klingt ähnlich wie 'mini' und bedeutet 'klein', was gut zur Bedeutung von feinem Regen passt."
+      "text": "Das Hauptwort dazu ist „burniță“ (Nieselregen). Wer eines der beiden Wörter kennt, kennt auch das andere."
     },
     {
       "lang": "de",
-      "text": "Merke dir: 'a mărunti' kommt von 'mărunt' (klein), also etwas, das in kleinen Teilen passiert – genau wie Nieselregen."
+      "text": "Du brauchst fast nur zwei Formen: „burnițează“ (es nieselt) und „a burnițat“ (es hat genieselt)."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, wie feine Regentropfen 'miniaturhaft' auf dein Fenster mărunti (klein) fallen – so merkst du dir 'a mărunti'."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde das deutsche 'nieseln' mit dem Bild von winzigen Regentropfen, die 'mărunti' (klein) sind – beide beschreiben feinen Regen."
+      "text": "Fällt dir „burnițează“ nicht ein, sag „plouă mărunt“ (es regnet fein). Das bedeutet dasselbe."
     }
   ],
   "media": {
