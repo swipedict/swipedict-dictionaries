@@ -4,7 +4,7 @@
   "part_of_speech": "verb",
   "tags": [
     "level:a1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:actions-verbs",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,12 +34,12 @@
   "target": {
     "lang": "ro",
     "headword": "a numi",
-    "definition": "a desemna oder a indica pe cineva sau ceva",
+    "definition": "a da un nume cuiva sau unui lucru; a desemna pe cineva sau ceva",
     "pronunciation": "/a nuˈmi/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a numi“ stammt vom lateinischen „nominare“, was „benennen“ bedeutet.",
-        "targetText": "Verbul românesc „a numi“ provine din latină „nominare“, care înseamnă „a numi“."
+        "sourceText": "„a numi“ ist von „nume“ (Name) abgeleitet, vom lateinischen „nomen“.",
+        "targetText": "„A numi” este format de la „nume”, din latinescul „nomen”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -75,19 +75,19 @@
       "targetText": "Te numesc prietenul meu."
     },
     {
-      "sourceText": "Nennst du die Stadt beim Namen?",
-      "targetText": "Îi numești orașul pe nume?"
+      "sourceText": "Wie nennst du deine Katze?",
+      "targetText": "Cum îți numești pisica?"
     },
     {
       "sourceText": "Der Lehrer nennt das Thema.",
       "targetText": "Profesorul numește tema."
     },
     {
-      "sourceText": "Wir nennen das Kind beim Namen.",
-      "targetText": "Noi numim copilul pe nume."
+      "sourceText": "Wir nennen das Kind Andrei.",
+      "targetText": "Noi îl numim pe copil Andrei."
     },
     {
-      "sourceText": "Nennt ihr die wichtigsten Punkte?",
+      "sourceText": "Nennst du die wichtigsten Punkte?",
       "targetText": "Numești cele mai importante puncte?"
     },
     {
@@ -99,26 +99,26 @@
       "targetText": "Am numit cartea așa."
     },
     {
-      "sourceText": "Ich werde das Unternehmen neu nennen.",
-      "targetText": "Îi voi numi compania în mod nou."
+      "sourceText": "Ich werde die Firma anders nennen.",
+      "targetText": "Voi numi firma altfel."
     },
     {
-      "sourceText": "Nenne es beim Namen!",
-      "targetText": "Numeste-l pe nume!"
+      "sourceText": "Nenne drei Beispiele!",
+      "targetText": "Numește trei exemple!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Nennen“ und „a numi“ sind Kognaten – die Bedeutung ist fast identisch, das hilft beim Lernen!"
+      "text": "„a numi“ kommt von „nume“ (Name) – so wie „nennen“ zu „Name“ gehört."
     },
     {
       "lang": "de",
-      "text": "Achte auf die Präsens-Endungen, sie sind wichtig für die richtige Verwendung von „a numi“."
+      "text": "Präsens: eu numesc, tu numești, el numește, noi numim."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass „a numi“ oft ein direktes Objekt verlangt, ähnlich wie im Deutschen: „Te numesc *pe tine*“."
+      "text": "Mit „se“ wird daraus „heißen“: „Mă numesc Ana“ = „Ich heiße Ana“."
     }
   ],
   "media": {

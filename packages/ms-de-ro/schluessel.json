@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -57,7 +57,7 @@
       "examples": [
         {
           "sourceText": "Ich habe den Schlüssel zur Tür verloren.",
-          "targetText": "Am pierdut cheia pentru ușă."
+          "targetText": "Am pierdut cheia de la ușă."
         },
         {
           "sourceText": "Der Schlüssel steckt im Schloss.",
@@ -73,8 +73,8 @@
       },
       "examples": [
         {
-          "sourceText": "Schlüssel machen den Unterschied zwischen Zugang und Sicherheit.",
-          "targetText": "Cheile fac diferența între acces și securitate."
+          "sourceText": "Ohne Schlüssel kommst du nicht ins Haus.",
+          "targetText": "Fără cheie nu intri în casă."
         }
       ]
     }
@@ -102,7 +102,7 @@
   "examples": [
     {
       "sourceText": "Ich habe den Schlüssel zur Tür verloren.",
-      "targetText": "Am pierdut cheia pentru ușă."
+      "targetText": "Am pierdut cheia de la ușă."
     },
     {
       "sourceText": "Der Schlüssel steckt im Schloss.",
@@ -113,8 +113,8 @@
       "targetText": "Ai cheia mașinii tale?"
     },
     {
-      "sourceText": "Schlüssel machen den Unterschied zwischen Zugang und Sicherheit.",
-      "targetText": "Cheile fac diferența între acces și securitate."
+      "sourceText": "Ohne Schlüssel kommst du nicht ins Haus.",
+      "targetText": "Fără cheie nu intri în casă."
     },
     {
       "sourceText": "Ich brauche einen neuen Schlüssel für mein Schloss.",
@@ -128,19 +128,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an den Schlüssel als Symbol für das Öffnen und Schließen, das hilft beim Verständnis."
+      "text": "„che“ spricht man wie „ke“: „cheie“ klingt etwa wie KE-je."
     },
     {
       "lang": "de",
-      "text": "Die Verbindung zwischen „cheie“ und „key“ hilft dir, das Wort leicht zu merken."
+      "text": "„cheie“ kommt von lat. „clavis“ – wie auch „Klavier“ (nach den Tasten)."
     },
     {
       "lang": "de",
-      "text": "Stelle dir vor, wenn du „cheie“ sagst, dass du eine „Key“ brauchst, um eine Tür zu öffnen."
-    },
-    {
-      "lang": "de",
-      "text": "Verknüpfe „cheie“ mit „Chef“, denn ein Chef hat auch die Schlüssel zur Führung!"
+      "text": "„o cheie, două chei“ – so geht die Mehrzahl."
     }
   ],
   "media": {

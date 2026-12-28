@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
-    "etymology:latin",
+    "etymology:slavic",
     "topic:work-education",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -40,8 +40,8 @@
     "pronunciation": "/ˈʃkoa.lə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „școală“ stammt ebenfalls vom lateinischen „schola“ ab und bezieht sich auf eine Bildungseinrichtung oder Schule.",
-        "targetText": "Cuvântul românesc „școală“ provine tot din latină, din „schola“, și desemnează o instituție de învățământ."
+        "sourceText": "„școală“ kam über das Slawische ins Rumänische; zugrunde liegt lateinisch „schola“.",
+        "targetText": "„Școală” a intrat în română prin limbile slave; la bază este latinescul „schola”."
       },
       "source": "Etymological Dictionaries, Wiktionary"
     },
@@ -49,15 +49,15 @@
   },
   "senses": [
     {
-      "gloss": "Elementarschule",
+      "gloss": "Grundschule",
       "explanation": {
         "sourceText": "'Schule' bezieht sich oft auf die Grundschule.",
         "targetText": "„Școală“ se referă adesea la școala primară."
       },
       "examples": [
         {
-          "sourceText": "Die Elementarschule ist der Beginn der Bildung.",
-          "targetText": "Școala elementară este începutul educației."
+          "sourceText": "Die Grundschule ist der Beginn der Bildung.",
+          "targetText": "Școala primară este începutul educației."
         }
       ]
     },
@@ -75,19 +75,6 @@
         {
           "sourceText": "Die Lehrer in unserer Schule sind sehr nett.",
           "targetText": "Profesorii de la școala noastră sunt foarte drăguți."
-        }
-      ]
-    },
-    {
-      "gloss": "Schulklasse",
-      "explanation": {
-        "sourceText": "'Schule' kann sich auch auf eine Schulklasse beziehen.",
-        "targetText": "„Școală“ poate desemna și o clasă școlară."
-      },
-      "examples": [
-        {
-          "sourceText": "Meine Klasse macht einen Ausflug.",
-          "targetText": "Clasa mea face o excursie."
         }
       ]
     }
@@ -149,15 +136,11 @@
     },
     {
       "lang": "de",
-      "text": "Denke daran, dass Schule Bildung fördert und dass „școală“ eine zentrale Rolle im Lernen spielt."
+      "text": "Mehrzahl „școli“: „o școală, două școli“."
     },
     {
       "lang": "de",
       "text": "Merke dir, dass „școală“ vom lateinischen „schola“ stammt – so kannst du die Verbindung zur Bildung besser behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir eine „Scholarly“ Institution vor, um die Bedeutung von „școală“ als Lernort zu verankern."
     }
   ],
   "media": {

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,12 +33,12 @@
   "target": {
     "lang": "ro",
     "headword": "cum",
-    "definition": "Adverb, das eine Art und Weise oder einen Vergleich ausdrückt.",
+    "definition": "adverb care arată sau întreabă felul în care se face ceva",
     "pronunciation": "/kum/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „cum“ stammt vom lateinischen 'quom' ab, das als Frage- und Vergleichsadverb verwendet wurde.",
-        "targetText": "Cuvântul românesc „cum” derivă din latină, din 'quom', folosit ca adverb de întrebare și comparație."
+        "sourceText": "„cum“ kommt vom lateinischen „quomodo“ (auf welche Weise).",
+        "targetText": "„Cum” provine din latinescul „quomodo” (în ce fel)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -66,7 +66,7 @@
   "examples": [
     {
       "sourceText": "Wie geht es dir?",
-      "targetText": "Cum ești?"
+      "targetText": "Cum îți merge?"
     },
     {
       "sourceText": "Er arbeitet, wie ich es gesagt habe.",
@@ -84,19 +84,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das lateinische 'quom' wurde zu 'cum' im Rumänischen – so kannst du dir die Herkunft merken."
+      "text": "Verwandt mit italienisch „come“ und spanisch „como“, alle aus lat. quomodo."
     },
     {
       "lang": "de",
-      "text": "Das rumänische 'cum' klingt wie das deutsche Wort 'Komm' – stell dir vor, jemand sagt 'Komm so!' und du merkst dir 'cum' als 'wie'."
+      "text": "„Cum te cheamă?“ heißt „Wie heißt du?“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du fragst 'Wie?' und sagst auf Rumänisch 'Cum?'. Beide Wörter sind Schlüsselwörter für Fragen und Vergleiche."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'wie' mit 'cum' durch den Klang: beide sind kurz und beginnen mit einem Konsonanten, beide drücken Art und Weise aus."
+      "text": "„Cum?“ allein heißt auch „Wie bitte?“."
     }
   ],
   "media": {

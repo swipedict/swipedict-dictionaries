@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -55,7 +55,7 @@
       "examples": [
         {
           "sourceText": "Ich mache meine Aufgaben.",
-          "targetText": "Fac sarcinile mele."
+          "targetText": "Îmi fac sarcinile."
         }
       ]
     },
@@ -80,8 +80,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich mache meine Finanzen.",
-          "targetText": "Îmi fac finanțele."
+          "sourceText": "Ich mache meine Buchhaltung.",
+          "targetText": "Îmi fac contabilitatea."
         }
       ]
     }
@@ -112,12 +112,12 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich mache das Essen.",
+      "sourceText": "Ich mache das Abendessen.",
       "targetText": "Eu fac cina."
     },
     {
       "sourceText": "Machst du deine Hausaufgaben?",
-      "targetText": "Faci temele tale?"
+      "targetText": "Îți faci temele?"
     },
     {
       "sourceText": "Er macht ein Lied.",
@@ -133,23 +133,23 @@
     },
     {
       "sourceText": "Sie machen ihre Gärten schön.",
-      "targetText": "Ei fac grădinile lor frumoase."
+      "targetText": "Ei își fac grădinile frumoase."
     },
     {
       "sourceText": "Ich habe ein Bild gemacht.",
       "targetText": "Am făcut o poză."
     },
     {
-      "sourceText": "Sie machten das gleiche jeden Tag.",
-      "targetText": "Ei făceau la fel în fiecare zi."
+      "sourceText": "Sie machten jeden Tag das Gleiche.",
+      "targetText": "Ei făceau același lucru în fiecare zi."
     },
     {
-      "sourceText": "Ich werde das Problem lösen.",
-      "targetText": "Voi rezolva problema."
+      "sourceText": "Ich werde morgen einen Kuchen machen.",
+      "targetText": "Voi face mâine o prăjitură."
     },
     {
       "sourceText": "Ich würde es gerne machen, wenn ich Zeit hätte.",
-      "targetText": "Aș vrea să o fac dacă aș avea timp."
+      "targetText": "Aș face-o cu plăcere dacă aș avea timp."
     },
     {
       "sourceText": "Mach deinen Job!",
@@ -163,15 +163,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Machen“ und „a face“ sind Kognaten – beide stammen vom lateinischen „facere“ und bedeuten „tun“ oder „machen“."
+      "text": "Formen: „eu fac, tu faci, el face“; „am făcut“ heißt „ich habe gemacht“."
     },
     {
       "lang": "de",
-      "text": "Denke daran, dass „a face“ oft ohne direktes Objekt steht, z.B. „Fac“ (Ich mache)."
+      "text": "„Ce faci?“ (wörtlich „Was machst du?“) ist die übliche Frage „Wie geht's?“."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass „a face“ in vielen rumänischen Ausdrücken verwendet wird – das macht es sehr vielseitig."
+      "text": "„a face“ kommt von lat. „facere“, wie italienisch „fare“ und französisch „faire“; denk an „Fazit“."
     }
   ],
   "media": {

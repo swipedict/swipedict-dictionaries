@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -71,44 +71,44 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich frage dich eine wichtige Sache.",
-      "targetText": "Te întreb o chestiune importantă."
+      "sourceText": "Ich frage dich etwas Wichtiges.",
+      "targetText": "Te întreb ceva important."
     },
     {
-      "sourceText": "Fragst du mich nach dem Weg?",
+      "sourceText": "Fragst du, ob ich den Weg kenne?",
       "targetText": "Întrebi dacă știu drumul?"
     },
     {
       "sourceText": "Der Schüler fragt den Lehrer.",
-      "targetText": "Elevul întreabă profesorul."
+      "targetText": "Elevul îl întreabă pe profesor."
     },
     {
       "sourceText": "Wir fragen alle nach deiner Meinung.",
-      "targetText": "Noi întrebăm pe toată lumea despre părerea ta."
+      "targetText": "Noi toți te întrebăm ce părere ai."
     },
     {
       "sourceText": "Fragt ihr nach dem Rezept?",
       "targetText": "Întrebați de rețetă?"
     },
     {
-      "sourceText": "Sie fragen die Anwesenden.",
-      "targetText": "Ei întreabă participanții."
+      "sourceText": "Sie fragen die Teilnehmer.",
+      "targetText": "Ei îi întreabă pe participanți."
     },
     {
       "sourceText": "Ich habe ihn gefragt.",
       "targetText": "L-am întrebat."
     },
     {
-      "sourceText": "Er fragte den Experten damals.",
-      "targetText": "El întreba expertul pe atunci."
+      "sourceText": "Er fragte den Experten.",
+      "targetText": "El l-a întrebat pe expert."
     },
     {
       "sourceText": "Ich werde dich später fragen.",
       "targetText": "Te voi întreba mai târziu."
     },
     {
-      "sourceText": "Ich würde dich fragen, wenn ich wüsste.",
-      "targetText": "Te-aș întreba, dacă aș ști."
+      "sourceText": "Ich würde dich fragen, wenn ich könnte.",
+      "targetText": "Te-aș întreba dacă aș putea."
     },
     {
       "sourceText": "Frag mich nicht!",
@@ -118,11 +118,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Fragen“ und „a întreba“ sind Kognaten – beide stammen vom lateinischen Wortstamm „inter-“, was das Lernen erleichtert."
+      "text": "Verwandt mit dem „Interrogativpronomen“ (Fragewort): beide von lateinisch „interrogare“."
     },
     {
       "lang": "de",
-      "text": "Lerne häufige Fragen und benutze sie im Alltag, um das Verb „a întreba“ besser zu verinnerlichen."
+      "text": "Die gefragte Person steht mit „pe“: „Îl întreb pe Ion.“ (Ich frage Ion.)"
     },
     {
       "lang": "de",

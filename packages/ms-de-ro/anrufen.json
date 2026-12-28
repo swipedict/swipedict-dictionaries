@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,7 +54,7 @@
       },
       "examples": [
         {
-          "sourceText": "Ich habe ein wichtiges Gespräch am Telefon.",
+          "sourceText": "Ich hatte ein wichtiges Gespräch am Telefon.",
           "targetText": "Am avut o discuție importantă la telefon."
         }
       ]
@@ -68,7 +68,7 @@
       "examples": [
         {
           "sourceText": "Ich werde meine Eltern anrufen.",
-          "targetText": "Voi suna părinții mei."
+          "targetText": "Îi voi suna pe părinții mei."
         }
       ]
     }
@@ -118,11 +118,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Anrufen“ und „a suna“ sind leicht zu merken, da beide mit dem Klang eines Anrufs verbunden sind."
-    },
-    {
-      "lang": "de",
-      "text": "Das ‚a‘ am Anfang von ‚a suna‘ erinnert an das deutsche ‚an‘ in ‚anrufen‘ – beide zeigen eine gerichtete Handlung."
+      "text": "„a suna“ heißt auch „klingeln, klingen“: „Sună telefonul“ (Das Telefon klingelt). Verwandt mit „Sonate“."
     },
     {
       "lang": "de",

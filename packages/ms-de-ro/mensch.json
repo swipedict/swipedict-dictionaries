@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -70,7 +70,7 @@
       "examples": [
         {
           "sourceText": "Die Menschheit ist vielfältig.",
-          "targetText": "Umanitatea este diversă."
+          "targetText": "Omenirea este diversă."
         }
       ]
     },
@@ -83,7 +83,7 @@
       "examples": [
         {
           "sourceText": "Ein Mensch hilft einem anderen.",
-          "targetText": "Un om ajută un altul."
+          "targetText": "Un om îl ajută pe altul."
         }
       ]
     }
@@ -141,15 +141,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denk an „Menschlichkeit“ als zentrale Idee, die mit „om“ verbunden ist."
+      "text": "Unregelmäßige Mehrzahl: „un om, doi oameni“; „omul“ heißt „der Mensch“."
     },
     {
       "lang": "de",
-      "text": "Merke dir: Ein „om“ kann ein großes Herz haben – das macht ihn menschlich."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, dass jeder Mensch („om“) einzigartig wie eine Blume im Garten ist."
+      "text": "„om de zăpadă“ (wörtlich „Schneemensch“) ist der Schneemann."
     },
     {
       "lang": "de",

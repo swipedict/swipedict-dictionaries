@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -81,7 +81,7 @@
       "examples": [
         {
           "sourceText": "Es geht mir gut.",
-          "targetText": "Mie îmi merge bine."
+          "targetText": "Îmi merge bine."
         }
       ]
     }
@@ -156,22 +156,18 @@
       "targetText": "Mergi acum!"
     },
     {
-      "sourceText": "Die gehende Person ist mein Freund.",
+      "sourceText": "Die Person, die geht, ist mein Freund.",
       "targetText": "Persoana care merge este prietenul meu."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„a merge“ klingt ähnlich wie „gehen“ – stelle dir vor, wie du mit den Beinen „mergi“ (gehst)."
+      "text": "„merge“ heißt auch „es geht, es funktioniert“: „Merge!“ = Das geht!"
     },
     {
       "lang": "de",
       "text": "Merke dir „Mergi!“ als Aufforderung „Geh!“ und „Mergeți!“ als höfliche Mehrzahlform."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „a merge“ mit Bewegung: „Ich gehe einkaufen“ = „Merg la cumpărături“."
     }
   ],
   "media": {

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "AI",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,21 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich kauen das Brot.",
+          "sourceText": "Ich kaue das Brot.",
           "targetText": "Eu mestec pâinea."
-        }
-      ]
-    },
-    {
-      "gloss": "Nachdenken über etwas",
-      "explanation": {
-        "sourceText": "Kann auch übertragen verwendet werden, um das Nachdenken zu beschreiben.",
-        "targetText": "Poate fi folosit și figurat pentru a descrie gândirea sau reflectarea."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich kauen über die Lösung nach.",
-          "targetText": "Eu mestec soluția în minte."
         }
       ]
     }
@@ -99,7 +86,7 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich kauen das Brot.",
+      "sourceText": "Ich kaue das Brot.",
       "targetText": "Eu mestec pâinea."
     },
     {
@@ -122,11 +109,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A mesteca“ klingt anders als „kauen“, aber stell dir vor, dass das „m“ für „Magen“ steht, der froh ist, wenn du kaust."
+      "text": "„a mesteca“ kommt von lat. „masticare“ – englisch „to masticate“ heißt auch kauen."
     },
     {
       "lang": "de",
-      "text": "Übe einfache Sätze wie „Eu mestec“, um das Verb im Alltag zu verankern."
+      "text": "„gumă de mestecat“ = Kaugummi."
     }
   ],
   "media": {

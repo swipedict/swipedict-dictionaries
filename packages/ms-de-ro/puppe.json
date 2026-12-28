@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -48,19 +48,6 @@
     "additional": "Im Rumänien ist die Puppe ein beliebtes Spielzeug für Mädchen."
   },
   "senses": [
-    {
-      "gloss": "Potsdamer Puppe",
-      "explanation": {
-        "sourceText": "Dies ist eine spezielle Art von Puppe aus Deutschland.",
-        "targetText": "Aceasta este un tip special de păpușă din Germania."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Potsdamer Puppe ist eine bekannte Tradition.",
-          "targetText": "Păpușa Potsdam este o tradiție cunoscută."
-        }
-      ]
-    },
     {
       "gloss": "Puppe",
       "explanation": {
@@ -101,8 +88,8 @@
   ],
   "examples": [
     {
-      "sourceText": "Das Kind spielt mit ihrer Puppe.",
-      "targetText": "Copilul se joacă cu păpușa ei."
+      "sourceText": "Das Mädchen spielt mit ihrer Puppe.",
+      "targetText": "Fetița se joacă cu păpușa ei."
     },
     {
       "sourceText": "Die Puppe trägt ein rotes Kleid.",
@@ -121,26 +108,22 @@
       "targetText": "Copiii își iubesc păpușile."
     },
     {
-      "sourceText": "Man kann Puppen aus verschiedenen Materialien finden.",
-      "targetText": "Păpușile pot fi găsite din diverse materiale."
+      "sourceText": "Es gibt Puppen aus verschiedenen Materialien.",
+      "targetText": "Există păpuși din diverse materiale."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das „ș“ in „păpușă“ klingt wie das „sch“ in „Puppe“ – das hilft dir, die Aussprache zu merken."
+      "text": "Die Mitte „pu“ erinnert an „Puppe“: pă-PU-șă, mit „ș“ wie „sch“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische Wort „păpușă“ klingt sehr ähnlich wie das deutsche „Puppe“ – beide bedeuten das gleiche Spielzeug."
+      "text": "„o păpușă, două păpuși“ – so bildest du die Mehrzahl."
     },
     {
       "lang": "de",
-      "text": "Stelle dir eine Puppe vor, die du als Kind hattest – so bleibt „păpușă“ leicht im Gedächtnis."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „păpușă“ mit dem Bild einer beweglichen Puppe – so merkst du dir die Bedeutung gut."
+      "text": "„teatru de păpuși“ = Puppentheater."
     }
   ],
   "media": {

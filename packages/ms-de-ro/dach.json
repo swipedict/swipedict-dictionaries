@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -56,7 +56,7 @@
       },
       "examples": [
         {
-          "sourceText": "Das Dach ist undicht.",
+          "sourceText": "Das Dach ist kaputt.",
           "targetText": "Acoperișul este defect."
         }
       ]
@@ -114,7 +114,7 @@
   ],
   "examples": [
     {
-      "sourceText": "Das Dach ist undicht.",
+      "sourceText": "Das Dach ist kaputt.",
       "targetText": "Acoperișul este defect."
     },
     {
@@ -134,14 +134,14 @@
       "targetText": "Acoperișul are un coș."
     },
     {
-      "sourceText": "Die Farbe des Daches muss neu gestrichen werden.",
-      "targetText": "Culoarea acoperișului trebuie să fie vopsită din nou."
+      "sourceText": "Das Dach muss neu gestrichen werden.",
+      "targetText": "Acoperișul trebuie vopsit din nou."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Acoperiș“ klingt wie „abdecken“ – stell dir vor, wie das Dach alles über dem Haus abdeckt und schützt!"
+      "text": "„acoperiș“ kommt von „a acoperi“ (bedecken) – verwandt mit französisch „couvrir“ und englisch „cover“."
     },
     {
       "lang": "de",
@@ -149,11 +149,7 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir: „Acoperiș“ kommt von „cooperire“ – also das gemeinsame Bedecken, genau wie ein Dach."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere ein Haus mit einem großen „Acoperiș“ – das Dach, das alles sicher hält!"
+      "text": "Sächlich: „un acoperiș, două acoperișuri“. „ș“ klingt wie „sch“."
     }
   ],
   "media": {
