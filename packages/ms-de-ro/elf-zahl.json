@@ -1,0 +1,102 @@
+{
+  "id": "ms-de-ro-elf-zahl",
+  "parent": "ms-ro-unsprezece-5836be26@ca752d9f4dd82441625ed3df7c5556cb",
+  "part_of_speech": "numeral",
+  "tags": [
+    "level:a1",
+    "etymology:latin",
+    "topic:time-numbers",
+    "register:neutral",
+    "property:concrete"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "elf",
+    "definition": "Die Zahl 11, die nach zehn kommt und vor zwölf steht.",
+    "pronunciation": "/ɛlf/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche Wort „elf“ kommt vom althochdeutschen „einlif“, wörtlich „eins übrig“ (über zehn hinaus).",
+        "targetText": "Cuvântul german „elf” provine din vechea germană înaltă, de la „einlif”, literal „unu rămas” (peste zece)."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "unsprezece",
+    "definition": "Numărul 11, care urmează după zece și înainte de doisprezece.",
+    "pronunciation": "/un.spreˈze.t͡ʃe/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„unsprezece“ ist aus „un“ (eins), „spre“ (hier: über) und „zece“ (zehn) gebildet, also eins über zehn.",
+        "targetText": "„Unsprezece” este format din „un”, „spre” și „zece”, adică unu peste zece."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "zehn",
+      "targetText": "zece"
+    },
+    {
+      "sourceText": "zwölf",
+      "targetText": "doisprezece"
+    },
+    {
+      "sourceText": "eins",
+      "targetText": "unu"
+    },
+    {
+      "sourceText": "zwanzig",
+      "targetText": "douăzeci"
+    }
+  ],
+  "antonyms": [],
+  "examples": [
+    {
+      "sourceText": "Eine Fußballmannschaft hat elf Spieler.",
+      "targetText": "O echipă de fotbal are unsprezece jucători."
+    },
+    {
+      "sourceText": "Der Film beginnt um elf Uhr.",
+      "targetText": "Filmul începe la ora unsprezece."
+    },
+    {
+      "sourceText": "Meine Tochter ist elf Jahre alt.",
+      "targetText": "Fiica mea are unsprezece ani."
+    },
+    {
+      "sourceText": "Elf ist eine ungerade Zahl.",
+      "targetText": "Unsprezece este un număr impar."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "Aufbau: „un“ (eins) + „spre“ (hier: über) + „zece“ (zehn), also „eins über zehn“. So geht es weiter bis 19."
+    },
+    {
+      "lang": "de",
+      "text": "Anders als bei 1, 2 und 12 bleibt die Form immer gleich: „unsprezece ani“ (Jahre), „unsprezece zile“ (Tage)."
+    },
+    {
+      "lang": "de",
+      "text": "Im Alltag kurz „unșpe“."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}
