@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-jemanden-ausfuehren",
-  "parent": "ms-ro-a-plimba-pe-cineva-83d494f5@1affd076411eb55f3c03b191ecc96f75",
+  "parent": "ms-ro-a-scoate-pe-cineva-in-oras-fa9f6f92@efe32c9475528f15ed98f811efb62881",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,17 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a plimba pe cineva",
-    "definition": "A merge cu cineva la o plimbare sau a-l însoți undeva, adesea ca activitate socială.",
-    "pronunciation": "/a ˈplimba pe ˈtʃineva/",
+    "headword": "a scoate pe cineva în oraș",
+    "definition": "a invita pe cineva la restaurant sau la un spectacol",
+    "pronunciation": "/a ˈsko̯a.te pe t͡ʃi.neˈva ɨn oˈraʃ/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb 'a plimba' stammt vom lateinischen 'plumbicare' ab, das mit 'führen' oder 'leiten' in Verbindung steht und die Bedeutung 'spazieren gehen' oder 'führen' hat.",
-        "targetText": "Verbul românesc „a plimba” provine din latină, din verbul 'plumbicare', legat de ideea de 'a conduce' sau 'a ghida', cu sensul de 'a merge la plimbare'."
+        "sourceText": "„a scoate“ kommt vom lateinischen „excutere“ (herausschütteln).",
+        "targetText": "Verbul „a scoate“ provine din latinescul „excutere“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Kombination mit 'pe cineva' für das Objekt, um die Begleitung auszudrücken."
+    "additional": "Wörtlich „jemanden in die Stadt herausholen“. Den Hund ausführen heißt „a plimba câinele“."
   },
   "senses": [],
   "relatedWords": [
@@ -72,37 +72,21 @@
   "examples": [
     {
       "sourceText": "Ich werde dich heute Abend ausführen.",
-      "targetText": "Te voi plimba în seara asta."
+      "targetText": "Te scot în oraș diseară."
     },
     {
-      "sourceText": "Er führt seine Großmutter jeden Sonntag aus.",
-      "targetText": "El își plimbă bunica în fiecare duminică."
+      "sourceText": "Er führt seine Freundin zum Essen aus.",
+      "targetText": "El își scoate prietena în oraș la masă."
     },
     {
-      "sourceText": "Wir gehen den Hund ausführen.",
-      "targetText": "Mergem să plimbăm câinele."
-    },
-    {
-      "sourceText": "Sie hat ihn zum Essen ausgeführt.",
-      "targetText": "Ea l-a plimbat la masă."
+      "sourceText": "Wann führst du mich aus?",
+      "targetText": "Când mă scoți în oraș?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'a plimba' klingt ähnlich wie 'plimbă', was 'Spaziergang' bedeutet – so merkst du dir, dass es ums Spazierengehen geht."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir die Konstruktion: 'a plimba pe cineva' – das 'pe' zeigt das direkte Objekt an, ähnlich wie im Deutschen das 'jemanden' im Akkusativ."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du 'führst' jemanden 'aus' dem Haus – also 'ausführen' – und auf Rumänisch 'a plimba pe cineva' heißt das wörtlich 'jemanden spazieren führen'."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'ausführen' mit 'führen' und 'plimba' mit 'führen' im Lateinischen Ursprung, um die Bedeutung als 'jemanden begleiten/spazieren gehen' zu verankern."
+      "text": "„Ieșim în oraș?“ heißt „Gehen wir aus?“."
     }
   ],
   "media": {

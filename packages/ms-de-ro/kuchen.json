@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-kuchen",
-  "parent": "ms-ro-tort-ccf3ca9b@247b30fa1070a6c44b1ca8e7baf70e10",
+  "parent": "ms-ro-prajitura-55d1e55a@026721b2fbd8a8802581db271b0cee1d",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
-    "etymology:germanic",
+    "etymology:internal",
     "topic:food-drink",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,50 +34,23 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "tort",
-    "genus": "neuter",
-    "definition": "o mâncare dulce, care este preparată din aluat și de obicei cu zahăr, fructe sau ciocolată",
-    "pronunciation": "/tort/",
+    "headword": "prăjitură",
+    "genus": "feminine",
+    "definition": "desert copt din făină, zahăr și ouă",
+    "pronunciation": "/prə.ʒiˈtu.rə/",
     "etymology": {
       "explanation": {
-        "sourceText": "„tort“ ist aus dem Deutschen „Torte“ entlehnt.",
-        "targetText": "Substantivul „tort” este împrumutat din germană, din „Torte”."
+        "sourceText": "„prăjitură“ ist im Rumänischen entstanden, aus „a prăji“ (braten, rösten).",
+        "targetText": "Cuvântul „prăjitură“ s-a format în română din „a prăji“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Im Rumänischen wird „tort“ oft mit Geburtstagsfeiern assoziiert."
+    "additional": "Mehrzahl „prăjituri“. Eine Torte heißt „tort“."
   },
-  "senses": [
-    {
-      "gloss": "Schichtkuchen",
-      "explanation": {
-        "sourceText": "Ein Kuchen, der aus mehreren Schichten besteht.",
-        "targetText": "Un tort format din mai multe straturi."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich liebe Schichtkuchen.",
-          "targetText": "Îmi place tortul cu straturi."
-        }
-      ]
-    },
-    {
-      "gloss": "Tortenstück",
-      "explanation": {
-        "sourceText": "Ein Stück eines Kuchens oder einer Torte.",
-        "targetText": "O felie dintr-un tort."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich nehme ein Stück Torte.",
-          "targetText": "Ia o felie de tort."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Backen",
+      "sourceText": "backen",
       "targetText": "a coace"
     },
     {
@@ -93,46 +66,25 @@
       "targetText": "zahăr"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Salz",
-      "targetText": "sare"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Der Kuchen sieht köstlich aus.",
-      "targetText": "Tortul arată delicios."
+      "targetText": "Prăjitura arată delicios."
     },
     {
       "sourceText": "Hast du den Kuchen gebacken?",
-      "targetText": "Ai făcut tortul?"
+      "targetText": "Tu ai făcut prăjitura?"
     },
     {
       "sourceText": "Wir essen Kuchen bei der Party.",
-      "targetText": "Mâncăm tort la petrecere."
-    },
-    {
-      "sourceText": "Der Kuchen schmeckt nach Schokolade.",
-      "targetText": "Tortul are gust de ciocolată."
-    },
-    {
-      "sourceText": "Ich habe ein Stück Kuchen für dich.",
-      "targetText": "Am făcut o felie de tort pentru tine."
-    },
-    {
-      "sourceText": "Der Kuchen ist frisch gebacken.",
-      "targetText": "Tortul este proaspăt copt."
+      "targetText": "Mâncăm prăjitură la petrecere."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Merke dir „tort“ durch die Ähnlichkeit zu „Torte“ – beide bedeuten Kuchen und klingen fast gleich."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du backst eine Torte und sagst dabei laut „tort“ – so verknüpfst du Wort und Bedeutung."
+      "text": "In der Konditorei („cofetărie“) gibt es „prăjituri“ (Kuchen) und „torturi“ (Torten)."
     }
   ],
   "media": {

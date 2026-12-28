@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-jaehzornig",
-  "parent": "ms-ro-iritat-2373db58@6ffaa638991c23f4c9ee611a8aeda4ba",
+  "parent": "ms-ro-irascibil-49ccf76b@04d5af8b97328236dd26431301f9533a",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "jähzornig",
-    "definition": "eine plötzliche, oft ungegründete Wut oder Zorn; reizbar und schnell aufbrausend",
+    "definition": "schnell und heftig in Wut geratend",
     "pronunciation": "/ˈjɛːʦɔʁnɪç/",
     "etymology": {
       "explanation": {
@@ -33,47 +33,20 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "iritat",
+    "headword": "irascibil",
     "genus": "masculine",
-    "definition": "o furie bruscă, adesea nejustificată; iritabil și ușor de declanșat",
-    "pronunciation": "/i.riˈtat/",
+    "definition": "care se înfurie repede",
+    "pronunciation": "/i.rasˈt͡ʃi.bil/",
     "etymology": {
       "explanation": {
-        "sourceText": "Termenul românesc „iritat“ provine din latinul „irritatus“, participiul trecut al verbului „irritare“, care înseamnă „a irita“ sau „a enerva“. Ins Rumänische kam das Wort über das Französische, aus „irrité“.",
-        "targetText": "Cuvântul românesc „iritat“ provine din latină, din „irritatus“, participiul trecut al verbului „irritare“, care înseamnă „a irita“ sau „a enerva“. Cuvântul a intrat în română pe filieră franceză, din „irrité”."
+        "sourceText": "„irascibil“ kommt vom französischen „irascible“.",
+        "targetText": "Cuvântul „irascibil“ provine din francezul „irascible“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": ""
+    "additional": "Weiblich „irascibilă“, Mehrzahl „irascibili, irascibile“."
   },
-  "senses": [
-    {
-      "gloss": "reizbar",
-      "explanation": {
-        "sourceText": "Beschreibt eine Person, die leicht ärgerlich wird.",
-        "targetText": "Descrie o persoană care se enervează ușor."
-      },
-      "examples": [
-        {
-          "sourceText": "Er ist sehr reizbar heute.",
-          "targetText": "El este foarte iritat astăzi."
-        }
-      ]
-    },
-    {
-      "gloss": "wütend",
-      "explanation": {
-        "sourceText": "Wie im Deutschen: für starke emotionale Ausbrüche.",
-        "targetText": "Ca în germană: pentru izbucniri puternice de emoții."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich bin sehr wütend auf ihn.",
-          "targetText": "Sunt foarte iritat de el."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "aggressiv",
@@ -100,46 +73,22 @@
   ],
   "examples": [
     {
-      "sourceText": "Er ist jähzornig und kann schnell aus der Haut fahren.",
-      "targetText": "El este iritat și poate exploda repede."
+      "sourceText": "Er ist jähzornig.",
+      "targetText": "El este irascibil."
     },
     {
       "sourceText": "Jähzornige Menschen haben oft Schwierigkeiten in Beziehungen.",
-      "targetText": "Oamenii iritați au adesea dificultăți în relații."
+      "targetText": "Oamenii irascibili au adesea dificultăți în relații."
     },
     {
-      "sourceText": "Ihre jähzornige Reaktion kam für alle überraschend.",
-      "targetText": "Reacția sa iritată a surprins pe toată lumea."
-    },
-    {
-      "sourceText": "Wenn du jähzornig bist, ist es ratsam, tief durchzuatmen.",
-      "targetText": "Când ești iritat, este recomandat să respiri adânc."
-    },
-    {
-      "sourceText": "Sein jähzorniges Verhalten hat ihn viele Freunde gekostet.",
-      "targetText": "Comportamentul său iritat i-a costat mulți prieteni."
-    },
-    {
-      "sourceText": "Jähzornige Menschen sollten lernen, ihre Emotionen zu kontrollieren.",
-      "targetText": "Oamenii iritați ar trebui să învețe să-și controleze emoțiile."
+      "sourceText": "Mein Chef wird immer jähzorniger.",
+      "targetText": "Șeful meu devine tot mai irascibil."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Jähzornig“ klingt wie „ja“ + „Zorn“ – stell dir vor, wie du plötzlich „ja“ sagst und dann wütend wirst."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische „iritat“ klingt wie „irritiert“ auf Deutsch – beide bedeuten gereizt oder wütend."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „Zorn“ mit „iritat“: Wenn du zornig bist, bist du schnell „iritat“."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere einen Vulkan, der plötzlich ausbricht – so merkst du dir die plötzliche Wut bei „jähzornig“."
+      "text": "Das englische „irascible“ hat denselben Ursprung und dieselbe Bedeutung."
     }
   ],
   "media": {

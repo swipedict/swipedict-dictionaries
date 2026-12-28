@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-heim",
-  "parent": "ms-ro-acasa-9fed2b95@e61b4975c11678f14454b85069681dd9",
+  "parent": "ms-ro-camin-65c7db30@800f4f6c4c2f275395d553fff8ddc4e3",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:slavic",
     "topic:home-living",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "acasă",
-    "genus": "masculine",
-    "definition": "Locul unde cineva locuiește și se simte în siguranță; propria locuință sau casă.",
-    "pronunciation": "/aˈka.sə/",
+    "headword": "cămin",
+    "genus": "neuter",
+    "definition": "casa în care cineva se simte bine și în siguranță",
+    "pronunciation": "/kəˈmin/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „acasă“ stammt vom lateinischen Adverb 'accasā', einer Zusammensetzung aus 'ad' (zu) und 'casa' (Hütte, Haus), was den Ort des Wohnens bezeichnet.",
-        "targetText": "Cuvântul românesc „acasă” provine din adverbul latin 'accasā', format din 'ad' (către) și 'casa' (căsuță, casă), desemnând locul unde cineva locuiește."
+        "sourceText": "„cămin“ kommt vom altslawischen „kamina“ (Ofen).",
+        "targetText": "Cuvântul „cămin“ provine din slavul vechi „kamina“, care înseamnă „sobă“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "„Acasă“ heißt „zu Hause“ oder „nach Hause“. „Cămin“ ist auch das Wohnheim."
   },
   "senses": [],
   "relatedWords": [
@@ -72,38 +73,22 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich gehe nach Hause.",
-      "targetText": "Mă duc acasă."
+      "sourceText": "Das ist mein Heim.",
+      "targetText": "Acesta este căminul meu."
     },
     {
       "sourceText": "Das Heim ist ein Ort der Geborgenheit.",
-      "targetText": "Acasă este un loc al siguranței."
+      "targetText": "Căminul este un loc al siguranței."
     },
     {
-      "sourceText": "Viele Menschen fühlen sich in ihrem Heim wohl.",
-      "targetText": "Mulți oameni se simt bine în casa lor."
-    },
-    {
-      "sourceText": "Er hat sein ganzes Leben im selben Heim verbracht.",
-      "targetText": "Și-a petrecut toată viața în aceeași casă."
+      "sourceText": "Sie haben ein gemütliches Heim.",
+      "targetText": "Ei au un cămin confortabil."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort „Heim“ und das rumänische „acasă“ teilen beide die Bedeutung eines sicheren Ortes, obwohl sie unterschiedliche Wurzeln haben – das hilft, die Bedeutung zu verankern."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „acasă“ klingt wie „a casa“ – stell dir vor, du „gehst zu deinem Haus“ (casa) und fühlst dich sofort „a casa“ (zu Hause)."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass „acasă“ vom lateinischen 'ad casa' kommt – also ‚zu dem Haus‘, genau wie „Heim“ ein Ort des Wohnens ist."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du sagst auf Deutsch „Ich bin zu Hause“ und auf Rumänisch „Sunt acasă“ – beide drücken denselben Ort der Geborgenheit aus."
+      "text": "„Cămin“ klingt wie „Kamin“: Das Heim ist dort, wo der Ofen warm ist."
     }
   ],
   "media": {

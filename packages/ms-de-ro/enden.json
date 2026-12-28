@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-enden",
-  "parent": "ms-ro-a-termina-d8eaf2f7@38c4fc29b6b10fb860f7e23356019239",
+  "parent": "ms-ro-a-se-termina-9b4234cc@99d38f86ebf8bd2596da3e3d38ab2e30",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a termina",
-    "definition": "a ajunge la sfârșit; a încheia",
-    "pronunciation": "/a terˈmi.na/",
+    "headword": "a se termina",
+    "definition": "a ajunge la sfârșit",
+    "pronunciation": "/a se ter.miˈna/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a termina“ stammt vom lateinischen „terminare“ ab, was „beenden“ bedeutet. Es bezieht sich auf das Setzen eines Endpunkts in einem Prozess. Ins Rumänische kam das Wort über das Französische, aus „terminer“.",
-        "targetText": "Verbul românesc „a termina“ derivă din latinescul „terminare“, care înseamnă „a încheia“, indicând stabilirea unui punct final într-un proces. Cuvântul a intrat în română pe filieră franceză, din „terminer”."
+        "sourceText": "„a termina“ kommt vom französischen „terminer“.",
+        "targetText": "Verbul „a termina“ provine din francezul „terminer“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Verwendung in vielen Kontexten, von alltäglichen Aufgaben bis hin zu komplexen Projekten."
+    "additional": "Mit „se“ endet etwas von selbst: „filmul se termină“. Ohne „se“ beendet jemand etwas: „termin munca“."
   },
   "relatedWords": [
     {
@@ -71,66 +71,31 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich ende meine Arbeit um fünf Uhr.",
-      "targetText": "Termin munca mea la cinci."
+      "sourceText": "Der Film endet um zehn Uhr.",
+      "targetText": "Filmul se termină la ora zece."
     },
     {
-      "sourceText": "Endest du oft spät?",
-      "targetText": "Termini adesea târziu?"
+      "sourceText": "Die Straße endet hier.",
+      "targetText": "Strada se termină aici."
     },
     {
-      "sourceText": "Er endet seine Rede.",
-      "targetText": "El își termină discursul."
+      "sourceText": "Wann endet der Kurs?",
+      "targetText": "Când se termină cursul?"
     },
     {
-      "sourceText": "Wir enden die Sitzung um eins.",
-      "targetText": "Terminăm ședința la una."
-    },
-    {
-      "sourceText": "Endet ihr das Projekt?",
-      "targetText": "Terminați proiectul?"
-    },
-    {
-      "sourceText": "Sie beenden das Treffen.",
-      "targetText": "Ei termină întâlnirea."
-    },
-    {
-      "sourceText": "Ich habe meine Studie erfolgreich beendet.",
-      "targetText": "Am terminat cu succes studiul meu."
-    },
-    {
-      "sourceText": "Er endete die Diskussion.",
-      "targetText": "El termina discuția."
-    },
-    {
-      "sourceText": "Ich werde es heute beenden.",
-      "targetText": "Voi termina astăzi."
-    },
-    {
-      "sourceText": "Ich würde es beenden müssen, wenn ich Zeit hätte.",
-      "targetText": "Ar trebui să îl termin, dacă aș avea timp."
-    },
-    {
-      "sourceText": "Beende deine Arbeit!",
-      "targetText": "Termină-ți munca!"
+      "sourceText": "Das Spiel endete unentschieden.",
+      "targetText": "Meciul s-a terminat la egalitate."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Achte auf die Präsens-Endungen im Rumänischen, z.B. „termini“ (du beendest), die dir helfen, das Verb zu erkennen."
-    },
-    {
-      "lang": "de",
-      "text": "Das deutsche „enden“ und das rumänische „a termina“ bedeuten beide ‚beenden‘. Denk an „terminator“ im Deutschen, der etwas beendet – so merkst du dir „termina“ leicht."
-    },
-    {
-      "lang": "de",
-      "text": "Übe einfache Sätze wie „Eu termin“ (Ich beende), um das Verb in Alltagssituationen zu verinnerlichen."
+      "text": "„Gata, s-a terminat!“ heißt „Schluss, es ist vorbei!“."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

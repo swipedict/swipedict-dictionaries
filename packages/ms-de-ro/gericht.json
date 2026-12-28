@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-gericht",
-  "parent": "ms-ro-curte-65af3f35@7fe0868ccf660889a8731db19921a6ec",
+  "parent": "ms-ro-tribunal-0f2ba669@71717f3fc06fc140c0d0bb2d5242a5df",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:french",
     "topic:people-society",
     "register:neutral",
     "property:concrete"
@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Gericht",
     "genus": "neuter",
-    "definition": "Eine Institution, die Recht spricht, oder eine zubereitete Speise.",
+    "definition": "Eine Institution, die Recht spricht.",
     "pronunciation": "/ɡəˈrɪçt/",
     "etymology": {
       "explanation": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "curte",
-    "genus": "feminine",
-    "definition": "Instituția care administrează justiția; de asemenea, poate însemna o mâncare pregătită.",
-    "pronunciation": "/ˈkur.te/",
+    "headword": "tribunal",
+    "genus": "neuter",
+    "definition": "instituție care judecă procese",
+    "pronunciation": "/tri.buˈnal/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „curte“ stammt vom lateinischen 'cohors, cohortis' ab, ursprünglich ein militärischer Begriff, der sich auf einen Hof oder eine Umzäunung bezog und später die Bedeutung einer Gerichtsstätte annahm.",
-        "targetText": "Cuvântul românesc „curte” provine din latină, de la 'cohors, cohortis', inițial un termen militar pentru un spațiu închis, care ulterior a căpătat sensul de loc al judecății."
+        "sourceText": "„tribunal“ kommt vom französischen „tribunal“.",
+        "targetText": "Cuvântul „tribunal“ provine din francezul „tribunal“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „tribunale“. Ein Gericht zum Essen heißt „fel de mâncare“."
   },
   "senses": [],
   "relatedWords": [
@@ -56,8 +57,8 @@
       "targetText": "drept"
     },
     {
-      "sourceText": "Speise",
-      "targetText": "mâncare"
+      "sourceText": "Richter",
+      "targetText": "judecător"
     },
     {
       "sourceText": "Urteil",
@@ -68,37 +69,21 @@
   "examples": [
     {
       "sourceText": "Das Gericht hat den Angeklagten freigesprochen.",
-      "targetText": "Curtea a achitat inculpatul."
+      "targetText": "Tribunalul l-a achitat pe inculpat."
     },
     {
-      "sourceText": "Das Gericht war köstlich und gut gewürzt.",
-      "targetText": "Mâncarea a fost delicioasă și bine condimentată."
+      "sourceText": "Er muss vor Gericht erscheinen.",
+      "targetText": "El trebuie să se prezinte la tribunal."
     },
     {
-      "sourceText": "Im Gerichtssaal herrschte eine angespannte Atmosphäre.",
-      "targetText": "În sala de judecată domnea o atmosferă tensionată."
-    },
-    {
-      "sourceText": "Das Gericht tagt täglich außer sonntags.",
-      "targetText": "Curtea ține ședințe zilnic, cu excepția duminicii."
+      "sourceText": "Das Gericht entscheidet morgen.",
+      "targetText": "Tribunalul decide mâine."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort „curte“ klingt ähnlich wie das deutsche Wort „Court“ im Englischen, was auch Gericht bedeutet – so kannst du dir die Bedeutung leichter merken."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „curte“ hat eine militärische Herkunft (cohors), was dir hilft, die historische Bedeutung als abgegrenzter Ort zu verstehen."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass „Gericht“ im Deutschen auch Essen bedeuten kann, aber im Rumänischen heißt das Gericht als Institution „curte“ – für Essen benutzt man andere Wörter."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie ein König in seiner 'curte' Recht spricht – so verbindet sich der Ort mit Gericht und Justiz."
+      "text": "„Tribunal“ gibt es auch im Deutschen, mit derselben Bedeutung."
     }
   ],
   "media": {

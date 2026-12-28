@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-reisefuehrer-person",
-  "parent": "ms-ro-ghid-turistic-2dbaf884@b3df72bf9f52e0bd09973b3031a61e41",
+  "parent": "ms-ro-ghid-turistic-ac8ed81c@dd8f25619cd7e7ed279d983ff2cb2309",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,8 +34,8 @@
   "target": {
     "lang": "ro",
     "headword": "ghid turistic",
-    "genus": "neuter",
-    "definition": "O persoană care însoțește turiștii sau călătorii și le oferă informații despre obiective turistice, istorie și cultură.",
+    "genus": "masculine",
+    "definition": "persoană care însoțește turiștii și le prezintă locurile vizitate",
     "pronunciation": "/ɡhid tuˈristik/",
     "etymology": {
       "explanation": {
@@ -43,7 +43,8 @@
         "targetText": "Cuvântul românesc „ghid“ provine din latinescul 'guidare', preluat prin italiană, însemnând 'a conduce'. „Turistic“ derivă din francezul 'touristique', legat de 'tour' (tur, plimbare)."
       },
       "source": "Dicționare etimologice, studii lingvistice"
-    }
+    },
+    "additional": "Weiblich „ghidă turistică“, Mehrzahl „ghizi turistici“."
   },
   "senses": [],
   "relatedWords": [

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-immergruen",
-  "parent": "ms-ro-intotdeauna-verde-04d99dc0@de40fc9bdb82e737e558da73fa7b3da1",
+  "parent": "ms-ro-vesnic-verde-bd7a1b9d@baca87495d02dc06a39400b63d7165ec",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
-    "etymology:internal",
+    "etymology:slavic",
     "topic:nature-environment",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "întotdeauna verde",
-    "definition": "o plantă care rămâne verde și în timpul iernii",
-    "pronunciation": "/ɨntotdeaˈuna ˈverde/",
+    "headword": "veșnic verde",
+    "definition": "care își păstrează frunzele verzi tot anul",
+    "pronunciation": "/ˈveʃ.nik ˈver.de/",
     "etymology": {
       "explanation": {
-        "sourceText": "Die rumänische Übersetzung „întotdeauna verde“ ist eine direkte Entsprechung des deutschen Begriffs und bedeutet „immer grün“.",
-        "targetText": "Expresia românească „întotdeauna verde“ este o traducere literală a termenului german, indicând o plantă care rămâne verde tot timpul anului."
+        "sourceText": "„veșnic“ kommt vom altslawischen „vĕčinŭ“ (ewig).",
+        "targetText": "Cuvântul „veșnic“ provine din slavul vechi „vĕčinŭ“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Könnte genutzt werden, um die Beständigkeit von etwas zu betonen."
+    "additional": "Wörtlich „ewig grün“. Mehrzahl „veșnic verzi“."
   },
   "relatedWords": [
     {
@@ -71,50 +71,27 @@
   ],
   "examples": [
     {
-      "sourceText": "Die immergrünen Pflanzen benötigen wenig Pflege.",
-      "targetText": "Plantele întotdeauna verzi necesită puțină îngrijire."
+      "sourceText": "Die Pflanze ist immergrün.",
+      "targetText": "Planta este veșnic verde."
     },
     {
-      "sourceText": "Ein immergrüner Garten hat das ganze Jahr über Farbe.",
-      "targetText": "O grădină întotdeauna verde are culoare pe tot parcursul anului."
+      "sourceText": "Die immergrünen Pflanzen benötigen wenig Pflege.",
+      "targetText": "Plantele veșnic verzi necesită puțină îngrijire."
     },
     {
       "sourceText": "Viele Nadelbäume sind immergrün.",
-      "targetText": "Multe specii de conifere sunt întotdeauna verzi."
-    },
-    {
-      "sourceText": "Immergrüne Pflanzen sind ideal für schattige Plätze.",
-      "targetText": "Plantele întotdeauna verzi sunt ideale pentru locuri umbrite."
-    },
-    {
-      "sourceText": "Im Winter sind immergrüne Bäume besonders schön.",
-      "targetText": "Iarna, copacii întotdeauna verzi sunt deosebit de frumoși."
-    },
-    {
-      "sourceText": "Die Ausstellung zeigte viele immergrüne Pflanzen.",
-      "targetText": "Expoziția a arătat multe plante întotdeauna verzi."
+      "targetText": "Multe conifere sunt veșnic verzi."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „immergrün“ setzt sich aus „immer“ und „grün“ zusammen – im Rumänischen heißt es „întotdeauna verde“ und bedeutet dasselbe."
-    },
-    {
-      "lang": "de",
-      "text": "Die Verbindung von „immer“ und „grün“ hilft dir, die dauerhafte Farbe zu assoziieren."
-    },
-    {
-      "lang": "de",
-      "text": "Eine lustige Eselsbrücke: Denk an deinen grünen Smoothie, den du das ganze Jahr trinkst – immergrün!"
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir einen Baum vor, der auch im Winter grün bleibt – so merkst du dir die Bedeutung von „întotdeauna verde“."
+      "text": "„Verde“ heißt „grün“, „veșnic“ heißt „ewig“."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

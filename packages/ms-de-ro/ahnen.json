@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-ahnen",
-  "parent": "ms-ro-a-baga-de-seama-053e86db@dd854ff69d39252fd4d536f9dad74152",
+  "parent": "ms-ro-a-banui-d6c29ea2@74c946b931bbbaedc87cf79bada16ad9",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:internal",
+    "etymology:hungarian",
     "topic:concepts-abstract",
     "register:neutral",
     "property:state"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a băga de seamă",
-    "definition": "a avea o idee sau o bănuială despre ceva",
-    "pronunciation": "/a bɨˈɡa de ˈse̯amə/",
+    "headword": "a bănui",
+    "definition": "a presupune sau a presimți ceva",
+    "pronunciation": "/a bə.nuˈi/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der Ausdruck kombiniert das rumänische Verb 'a băga' (hineinstecken) mit 'seamă' (Achtung, Beachtung), entlehnt aus dem slawischen 'sjemja'. Es bedeutet wörtlich 'beachten' oder 'bemerken'.",
-        "targetText": "Expresia combină verbul românesc „a băga” (a introduce) cu substantivul „seamă” (atenție), cu origini slave, semnificând a observa sau a avea o bănuială."
+        "sourceText": "„a bănui“ kommt vom ungarischen „bánni“ (bereuen).",
+        "targetText": "Verbul „a bănui“ provine din maghiarul „bánni“, care înseamnă „a regreta“."
       },
-      "source": "AI, Wiktionary"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Verwendet, um Intuition oder das Gefühl eines zukünftigen Ereignisses auszudrücken. Oft in hypothetischen Sätzen benutzt."
+    "additional": "Konjugation: „bănuiesc, bănuiești, bănuiește“. Die Ahnung heißt „bănuială“."
   },
   "relatedWords": [
     {
@@ -52,21 +52,17 @@
     },
     {
       "sourceText": "Vermutung",
-      "targetText": "bănuit"
+      "targetText": "bănuială"
     },
     {
-      "sourceText": "Vorstellung",
-      "targetText": "reprezentare"
-    },
-    {
-      "sourceText": "Wissen",
-      "targetText": "a ști"
+      "sourceText": "vermuten",
+      "targetText": "a presupune"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "vergessen",
-      "targetText": "neglija"
+      "sourceText": "wissen",
+      "targetText": "a ști"
     }
   ],
   "examples": [
@@ -75,30 +71,27 @@
       "targetText": "Bănuiesc că se întâmplă ceva special."
     },
     {
-      "sourceText": "Ich habe bereits geahnt, dass es so kommen würde.",
-      "targetText": "Am băgat de seamă că așa va fi."
+      "sourceText": "Ich habe geahnt, dass es so kommt.",
+      "targetText": "Am bănuit că așa va fi."
     },
     {
-      "sourceText": "Ahne, was als nächstes kommt!",
-      "targetText": "Bănuiește ce va urma!"
+      "sourceText": "Er ahnt nichts.",
+      "targetText": "El nu bănuiește nimic."
+    },
+    {
+      "sourceText": "Ahnst du, wer das war?",
+      "targetText": "Bănuiești cine a fost?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "'Ahnen' klingt wie 'an' + 'ahnen' – denk an das 'Anfühlen' von etwas, ähnlich wie 'a băga de seamă' bedeutet, etwas zu bemerken."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische 'seamă' klingt wie 'Säumer' – stell dir vor, du wartest aufmerksam, um etwas zu ahnen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du 'bäugst' (băga) deine Gedanken in deinen Kopf hinein, um eine Ahnung zu bekommen – so merkst du dir 'a băga de seamă'!"
+      "text": "„Bănuiesc că …“ heißt „Ich ahne, dass …“ und passt auch für „Ich vermute, dass …“."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

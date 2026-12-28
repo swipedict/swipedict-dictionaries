@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-aussehen",
-  "parent": "ms-ro-a-parea-292ca02a@92d0cdcd62f6c3fc2191c748b26f0892",
+  "parent": "ms-ro-a-arata-30aa5320@b2b355109eee742d15ee2a98d72be4c7",
   "part_of_speech": "verb",
   "tags": [
     "level:a1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -29,26 +29,26 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Häufig verwendet, um Aussehen oder Eindrücke zu beschreiben."
+    "additional": "Unregelmäßig: „ich sehe aus, du siehst aus, ich habe ausgesehen“."
   },
   "target": {
     "lang": "ro",
-    "headword": "a părea",
-    "definition": "a transmite o anumită impresie în legătură cu aspectul exterior",
-    "pronunciation": "/a pəˈre.a/",
+    "headword": "a arăta",
+    "definition": "a avea o anumită înfățișare",
+    "pronunciation": "/a a.rəˈta/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a părea“ stammt vom lateinischen „parere“ ab, das „erscheinen“ oder „sich zeigen“ bedeutet und den Eindruck beschreibt, den etwas macht.",
-        "targetText": "Verbul românesc „a părea“ derivă din latină, din „parere“, care înseamnă „a apărea“ sau „a se arăta“."
+        "sourceText": "„a arăta“ kommt vom volkslateinischen „arrectare“.",
+        "targetText": "Verbul „a arăta“ provine din latina populară, de la „arrectare“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Verwendung in verschiedenen Kontexten, z.B. um Aussehen oder Stimmung zu beschreiben."
+    "additional": "Dasselbe Verb heißt auch „zeigen“. Konjugation: „arăt, arăți, arată“."
   },
   "relatedWords": [
     {
       "sourceText": "Erscheinung",
-      "targetText": "apariție"
+      "targetText": "înfățișare"
     },
     {
       "sourceText": "Frisur",
@@ -63,70 +63,34 @@
       "targetText": "îmbrăcăminte"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verbergen",
-      "targetText": "ascunde"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
-      "sourceText": "Ich sehe gut aus heute.",
-      "targetText": "Eu arăt bine astăzi."
+      "sourceText": "Ich sehe heute gut aus.",
+      "targetText": "Arăt bine astăzi."
     },
     {
-      "sourceText": "Siehst du müde aus?",
-      "targetText": "Parești obosit?"
+      "sourceText": "Du siehst müde aus.",
+      "targetText": "Arăți obosit."
     },
     {
       "sourceText": "Er sieht glücklich aus.",
-      "targetText": "El pare fericit."
+      "targetText": "El arată fericit."
     },
     {
-      "sourceText": "Wir sehen gut aus in diesen Anzügen.",
-      "targetText": "Noi arătăm bine în costumele acestea."
-    },
-    {
-      "sourceText": "Seht ihr die Farben schön aus?",
-      "targetText": "Vedeți culorile frumos?"
-    },
-    {
-      "sourceText": "Sie (Pl.) sehen effektiv aus!",
-      "targetText": "Ei arată eficient!"
-    },
-    {
-      "sourceText": "Ich habe gut ausgesehen.",
-      "targetText": "Am arătat bine."
-    },
-    {
-      "sourceText": "Sie sahen jeden Tag müde aus.",
-      "targetText": "Ei păreau obosiți în fiecare zi."
-    },
-    {
-      "sourceText": "Du wirst besser aussehen nach dem Urlaub!",
-      "targetText": "Vei arăta mai bine după vacanță!"
-    },
-    {
-      "sourceText": "Sieh besser aus!",
-      "targetText": "Arată-te mai bine!"
+      "sourceText": "Wie sieht das Haus aus?",
+      "targetText": "Cum arată casa?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a părea“ klingt wie „pare“ (ähnlich), was dir hilft, es mit dem Aussehen und dem Eindruck zu verbinden."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass „a părea“ oft für äußere Eindrücke verwendet wird, z.B. „Pare mai înalt“ (Er sieht größer aus)."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, wie du jemanden fragst: „Parești obosit?“ – so verknüpfst du die Frageform mit dem Verb."
+      "text": "„Arăți bine!“ heißt „Du siehst gut aus!“, ein Kompliment, das immer passt."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

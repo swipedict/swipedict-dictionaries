@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-unueberlegt",
-  "parent": "ms-ro-necalculat-def337c2@c3d3364baca88fc75ef6c0a9e4878aec",
+  "parent": "ms-ro-necugetat-da57a919@af432522221954b2c0b0e37d67c29604",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,18 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "necalculat",
+    "headword": "necugetat",
     "genus": "masculine",
-    "definition": "fără a gândi și fără o considerație atentă",
-    "pronunciation": "/ne.kaʊ̯.luˈlat/",
+    "definition": "făcut fără să te gândești înainte",
+    "pronunciation": "/ne.ku.d͡ʒeˈtat/",
     "etymology": {
       "explanation": {
-        "sourceText": "„Necalculat“ provine din latină „non calculatus“, adică „necalculat“, indicând o acțiune făcută fără planificare sau gândire.",
-        "targetText": "Adjectivul „necalculat“ derivă din expresia latină „non calculatus“, semnificând ceva făcut fără o planificare atentă."
+        "sourceText": "„necugetat“ ist im Rumänischen entstanden, aus „a cugeta“ (nachdenken).",
+        "targetText": "Cuvântul „necugetat“ s-a format în română din „a cugeta“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Das Wort weist auf die Risiken eines wahrhaften Unbekümmertseins hin."
+    "additional": "Weiblich „necugetată“, Mehrzahl „necugetați, necugetate“."
   },
   "relatedWords": [
     {
@@ -52,7 +52,7 @@
       "targetText": "decizie"
     },
     {
-      "sourceText": "Nachdenken",
+      "sourceText": "nachdenken",
       "targetText": "a reflecta"
     },
     {
@@ -60,38 +60,39 @@
       "targetText": "planificare"
     },
     {
-      "sourceText": "Zögern",
+      "sourceText": "zögern",
       "targetText": "a ezita"
     }
   ],
   "antonyms": [
     {
       "sourceText": "überlegt",
-      "targetText": "prudent"
+      "targetText": "chibzuit"
     }
   ],
   "examples": [
     {
+      "sourceText": "Das war unüberlegt.",
+      "targetText": "A fost necugetat."
+    },
+    {
       "sourceText": "Seine unüberlegten Entscheidungen führten zu Problemen.",
-      "targetText": "Deciziile sale necalculate au dus la probleme."
+      "targetText": "Deciziile sale necugetate au dus la probleme."
     },
     {
       "sourceText": "Es ist besser, überlegt zu handeln als unüberlegt.",
-      "targetText": "Este mai bine să acționezi calculat decât necalculat."
+      "targetText": "Este mai bine să acționezi chibzuit decât necugetat."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Unüberlegt“ bedeutet ohne Nachdenken – denke an „necalculat“ als „nicht berechnet“ oder „nicht geplant“."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir: Wenn jemand unüberlegt handelt, macht er etwas „necalculat“ – ohne Plan."
+      "text": "Das „ne-“ am Anfang heißt „un-“, „a cugeta“ heißt „nachdenken“."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

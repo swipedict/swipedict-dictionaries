@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-kollege",
-  "parent": "ms-ro-colleg-dfa12d2d@6e0bbf0dc6e81a6ec62b34b35629099c",
+  "parent": "ms-ro-coleg-96f3fbf3@36fb9e8595f30d86eab9427293855fd5",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:french",
     "topic:work-education",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -26,7 +26,7 @@
     "etymology": {
       "explanation": {
         "sourceText": "Das Wort „Kollege“ stammt von dem lateinischen „collega“, was „Mitglied eines Kollegiums“ bedeutet. Es setzt sich aus dem Präfix „col-“, was so viel wie „gemeinsam“ bedeutet, und „legare“, was „eine Bindung eingehen“ bedeutet, zusammen.",
-        "targetText": "Das deutsche Wort „Kollege“ stammt vom lateinischen „collega“ ab, zusammengesetzt aus „col-“ (zusammen) und „legare“ (beauftragen)."
+        "targetText": "Cuvântul german „Kollege“ provine din latinescul „collega“, format din „col-“ („împreună“) și „legare“ („a însărcina“)."
       },
       "source": "Etymologisches Wörterbuch des Deutschen"
     },
@@ -34,18 +34,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "colleg",
+    "headword": "coleg",
     "genus": "masculine",
     "definition": "o persoană cu care lucrezi",
     "pronunciation": "/koˈleɡ/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „colleg“ wird direkt aus dem Lateinischen „collega“ abgeleitet, was „Mitglied eines Kollegiums“ bedeutet.",
-        "targetText": "Cuvântul românesc „colleg“ provine din latină „collega“, însemnând „coleg“ sau „partener de muncă“."
+        "sourceText": "„coleg“ kommt vom französischen „collègue“.",
+        "targetText": "Cuvântul „coleg“ provine din francezul „collègue“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Im Rumänischen bezieht sich das Wort oft auf Berufs- und Studienkollegen."
+    "additional": "Weiblich „colegă“, Mehrzahl „colegi, colege“."
   },
   "senses": [
     {
@@ -132,19 +132,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denk an das englische „colleague“ – ähnlich ausgesprochen und bedeutet dasselbe."
-    },
-    {
-      "lang": "de",
-      "text": "Frag Freunde, wie viele „kollege“ sie haben und was sie zusammen machen – so lernst du das Wort praktisch."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir „colleg“ wie „kolleg“ – beide bedeuten jemanden, mit dem du „kollektiv“ arbeitest."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, ein Kollege ist ein „kollektiv mit einem Bein (leg)“ – so kommst du voran!"
+      "text": "„Coleg“ ist auch der Mitschüler: „coleg de clasă“."
     }
   ],
   "media": {

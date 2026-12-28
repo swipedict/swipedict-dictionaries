@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-einstellen",
-  "parent": "ms-ro-a-seta-f5dbb9dd@d34902efaa7065813cd5f030d60ee4fe",
+  "parent": "ms-ro-a-seta-a97f3540@0c18d526bb54005312b9b6d0ba12171e",
   "part_of_speech": "verb",
   "tags": [
     "level:b2",
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "einstellen",
-    "definition": "jemanden in einem Unternehmen anstellen oder einsetzen",
+    "definition": "ein Gerät oder Programm auf einen gewünschten Wert bringen",
     "pronunciation": "/ˈaɪ̯nʃtɛlən/",
     "etymology": {
       "explanation": {
@@ -29,12 +29,12 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Häufig verwendet in technischen, administrativen oder alltäglichen Kontexten, um etwas zu positionieren oder anzupassen."
+    "additional": "Regelmäßiges Verb: „ich stelle ein, ich habe eingestellt“. Jemanden einstellen, also ihm Arbeit geben, heißt „a angaja“."
   },
   "target": {
     "lang": "ro",
     "headword": "a seta",
-    "definition": "a face o angajare într-o companie sau a folosi pe cineva",
+    "definition": "a aduce un aparat sau un program la valoarea dorită",
     "pronunciation": "/a seˈta/",
     "etymology": {
       "explanation": {
@@ -75,28 +75,23 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "Aufgabe",
-      "targetText": "sarcină"
+      "sourceText": "Einstellung",
+      "targetText": "setare"
     },
     {
-      "sourceText": "Mitarbeiter",
-      "targetText": "angajat"
+      "sourceText": "Gerät",
+      "targetText": "dispozitiv"
     },
     {
-      "sourceText": "Stelle",
-      "targetText": "loc de muncă"
+      "sourceText": "Lautstärke",
+      "targetText": "volum"
     },
     {
-      "sourceText": "Unternehmen",
-      "targetText": "companie"
+      "sourceText": "Wert",
+      "targetText": "valoare"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "entlassen",
-      "targetText": "a concedia"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich stelle die Lautstärke ein.",

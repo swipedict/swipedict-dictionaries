@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-notaufnahme",
-  "parent": "ms-ro-camera-de-urgenta-bd9cd062@2f3fc396035aaa6ead170acc50ffa72b",
+  "parent": "ms-ro-camera-de-garda-8a5e810e@a9997f714c12b7da1ae53369512099e6",
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:french",
     "topic:body-health",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "camera de urgență",
+    "headword": "cameră de gardă",
     "genus": "feminine",
-    "definition": "O secție a spitalului unde pacienții cu urgențe medicale sunt tratați imediat.",
-    "pronunciation": "/kaˈme.ra de uˈrʒen.t͡sa/",
+    "definition": "secție de spital pentru cazuri urgente",
+    "pronunciation": "/ˈka.me.rə de ˈɡar.də/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „camera de urgență“ besteht aus „camera“ (Raum, Zimmer) und „urgență“ (Notfall), wobei „urgență“ vom lateinischen 'urgentia' stammt, was Dringlichkeit bedeutet.",
-        "targetText": "Expresia românească „camera de urgență“ este formată din „camera“ (încăpere) și „urgență“ (situație de urgență), iar „urgență“ provine din latină, din cuvântul 'urgentia', care înseamnă grabă sau necesitate."
+        "sourceText": "„gardă“ kommt vom französischen „garde“.",
+        "targetText": "Cuvântul „gardă“ provine din francezul „garde“."
       },
-      "source": "Dicționar etimologic român"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "An größeren Krankenhäusern heißt sie „UPU“, kurz für „unitate de primiri urgențe“."
   },
   "senses": [],
   "relatedWords": [
@@ -67,38 +68,22 @@
   "antonyms": [],
   "examples": [
     {
+      "sourceText": "Wo ist die Notaufnahme?",
+      "targetText": "Unde este camera de gardă?"
+    },
+    {
       "sourceText": "Die Notaufnahme ist rund um die Uhr geöffnet.",
-      "targetText": "Camera de urgență este deschisă non-stop."
+      "targetText": "Camera de gardă este deschisă non-stop."
     },
     {
       "sourceText": "Er wurde sofort in die Notaufnahme gebracht.",
-      "targetText": "A fost dus imediat în camera de urgență."
-    },
-    {
-      "sourceText": "In der Notaufnahme arbeiten viele Ärzte und Pflegekräfte.",
-      "targetText": "În camera de urgență lucrează mulți medici și asistente."
-    },
-    {
-      "sourceText": "Die Notaufnahme behandelt Patienten mit schweren Verletzungen.",
-      "targetText": "Camera de urgență tratează pacienți cu răni grave."
+      "targetText": "A fost dus imediat la camera de gardă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'camera' bedeutet Zimmer, und 'urgență' klingt ähnlich wie das deutsche Wort 'Urgent', was dir hilft, die Bedeutung 'Notaufnahme' als 'Notzimmer' zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Denk an die Notaufnahme als den 'Ort der schnellen Aufnahme' – 'camera de urgență' ist also das Zimmer für dringende Fälle."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie in der 'Notaufnahme' Patienten 'aufgenommen' werden, wenn es 'Not' ist – also eine schnelle Aufnahme bei dringenden Fällen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'urgență' mit dem lateinischen Ursprung 'urgentia', das Dringlichkeit bedeutet – so merkst du dir, dass es um schnelle Hilfe geht."
+      "text": "Den Notruf erreichst du in Rumänien wie in Deutschland unter 112."
     }
   ],
   "media": {

@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-kuendigen",
-  "parent": "ms-ro-a-renunta-dc805908@be47203cc47fca60bea6a9b8617aefcc",
+  "parent": "ms-ro-a-rezilia-2e8fdc18@9f252ccadb2f09742c75d7bc80294f65",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,46 +33,19 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a renunța",
-    "definition": "a încheia un contract sau o angajare",
-    "pronunciation": "/a re.nunˈtsa/",
+    "headword": "a rezilia",
+    "definition": "a pune capăt unui contract",
+    "pronunciation": "/a re.zi.liˈa/",
     "etymology": {
       "explanation": {
-        "sourceText": "Vom lateinischen „renuntiare“ abstammend, bedeutet es „abmelden“ oder „aufkündigen“ und wird in formalen Kontexten verwendet. Ins Rumänische kam das Wort über das Französische, aus „renoncer“.",
-        "targetText": "Vom lateinischen „renuntiare“ abstammend, bedeutet es „abmelden“ oder „aufkündigen“ und wird in formalen Kontexten verwendet. Cuvântul a intrat în română pe filieră franceză, din „renoncer”."
+        "sourceText": "„a rezilia“ kommt vom französischen „résilier“.",
+        "targetText": "Verbul „a rezilia“ provine din francezul „résilier“."
       },
-      "source": "Etymological Dictionaries, Wiktionary"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb. Wird häufig verwendet, um Verträge, Abonnements oder andere Vereinbarungen zu kündigen."
+    "additional": "Konjugation: „reziliez, reziliezi, reziliază“. Die eigene Stelle kündigen heißt „a-și da demisia“, jemandem kündigen „a concedia“."
   },
-  "senses": [
-    {
-      "gloss": "Kündigen (Stelle beenden)",
-      "explanation": {
-        "sourceText": "Anwendung für das Beenden einer Anstellung.",
-        "targetText": "Folosire pentru încheierea unei angajări."
-      },
-      "examples": [
-        {
-          "sourceText": "Er kündigte seinen Job.",
-          "targetText": "El renunță la locul său de muncă."
-        }
-      ]
-    },
-    {
-      "gloss": "Kündigen (Vertrag beenden)",
-      "explanation": {
-        "sourceText": "Verwendung für die Beendigung eines Vertrages.",
-        "targetText": "Utilizare pentru încheierea unui contract."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich kündige mein Abonnement.",
-          "targetText": "Renunț la abonamentul meu."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Arbeit",
@@ -93,60 +66,32 @@
   ],
   "antonyms": [
     {
-      "sourceText": "annehmen",
-      "targetText": "a accepta"
+      "sourceText": "abschließen",
+      "targetText": "a încheia"
     }
   ],
   "examples": [
     {
-      "sourceText": "Ich kündige mein Abonnement.",
-      "targetText": "Renunț la abonamentul meu."
+      "sourceText": "Ich kündige den Vertrag.",
+      "targetText": "Reziliez contractul."
     },
     {
-      "sourceText": "Kündigst du deinen Vertrag?",
-      "targetText": "Renunți la contractul tău?"
+      "sourceText": "Haben Sie den Mietvertrag gekündigt?",
+      "targetText": "Ați reziliat contractul de închiriere?"
     },
     {
-      "sourceText": "Er kündigt seine Mitgliedschaft.",
-      "targetText": "El renunță la apartenență."
+      "sourceText": "Ich möchte mein Abonnement kündigen.",
+      "targetText": "Vreau să îmi reziliez abonamentul."
     },
     {
-      "sourceText": "Wir kündigen die Vereinbarung.",
-      "targetText": "Renunțăm la acord."
-    },
-    {
-      "sourceText": "Kündigt ihr das Abonnement?",
-      "targetText": "Renunțați la abonament?"
-    },
-    {
-      "sourceText": "Sie kündigen den Vertrag heute.",
-      "targetText": "Ei renunță la contract astăzi."
-    },
-    {
-      "sourceText": "Ich habe mein Abo gekündigt.",
-      "targetText": "Am renunțat la abonamentul meu."
-    },
-    {
-      "sourceText": "Er kündigte seinen Job.",
-      "targetText": "El renunța la locul său de muncă."
-    },
-    {
-      "sourceText": "Ich werde kündigen.",
-      "targetText": "Voi renunța."
-    },
-    {
-      "sourceText": "Kündige deinen Vertrag!",
-      "targetText": "Renunță la contractul tău!"
+      "sourceText": "Er hat seine Stelle gekündigt.",
+      "targetText": "El și-a dat demisia."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Merke dir „a renunța“ als formales Wort für „kündigen“ – es klingt wie „renounce“ im Englischen, was „verzichten“ bedeutet."
-    },
-    {
-      "lang": "de",
-      "text": "Übe Sätze wie „Renunț la abonament“ – so verinnerlichst du die Bedeutung im Vertragskontext."
+      "text": "„Reziliere“ ist die Kündigung eines Vertrags, „demisie“ die Kündigung der eigenen Stelle."
     }
   ],
   "media": {

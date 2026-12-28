@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-pfiffig",
-  "parent": "ms-ro-sipruit-e69e0cf2@fbbe821177a7cf84dbf870040f0239ad",
+  "parent": "ms-ro-istet-89b309b4@f4770260e248b9fb90edd3f439fe547d",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:hungarian",
+    "etymology:slavic",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,112 +33,61 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "sipruit",
-    "definition": "înteligent, isteț sau șiret",
-    "pronunciation": "/ʃiˈpru.it/",
+    "headword": "isteț",
+    "definition": "deștept și plin de idei",
+    "pronunciation": "/isˈtet͡s/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „sipruit“ stammt vom ungarischen „síp“ (Pfiff) und wurde ins Rumänische übernommen, um Cleverness auszudrücken.",
-        "targetText": "Cuvântul românesc „sipruit“ provine din maghiara „síp“ (fluierat) și a fost preluat pentru a descrie istețimea."
+        "sourceText": "„isteț“ kommt vom altslawischen „istĭcĭ“.",
+        "targetText": "Cuvântul „isteț“ provine din slavul vechi „istĭcĭ“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Im Rumänischen beschreibt „sipruit“ jemanden, der schnell denkt und schlagfertig ist."
+    "additional": "Weiblich „isteață“, Mehrzahl „isteți, istețe“."
   },
-  "senses": [
-    {
-      "gloss": "Pfiffig (Intelligent)",
-      "explanation": {
-        "sourceText": "Bezeichnet jemanden, der schnell und clever denkt.",
-        "targetText": "Se referă la cineva care gândește rapid și isteț."
-      },
-      "examples": [
-        {
-          "sourceText": "Der pfiffige Junge hat die Lösung gefunden.",
-          "targetText": "Băiatul sipruit a găsit soluția."
-        }
-      ]
-    },
-    {
-      "gloss": "Pfiffig (Listig)",
-      "explanation": {
-        "sourceText": "Kann auch eine schlaue, manchmal auch manipulative Art beschreiben.",
-        "targetText": "Poate descrie și o manieră șireată, uneori manipulativă."
-      },
-      "examples": [
-        {
-          "sourceText": "Er ist pfiffig in seinen Geschäften.",
-          "targetText": "El este sipruit în afaceri."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Clever",
-      "targetText": "inteligent"
-    },
-    {
-      "sourceText": "Gewitzt",
-      "targetText": "viclean"
+      "sourceText": "clever",
+      "targetText": "deștept"
     },
     {
       "sourceText": "Idee",
       "targetText": "idee"
     },
     {
-      "sourceText": "Schlau",
-      "targetText": "isteț"
+      "sourceText": "klug",
+      "targetText": "inteligent"
+    },
+    {
+      "sourceText": "schlau",
+      "targetText": "șmecher"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "blöd",
-      "targetText": "neagă"
+      "sourceText": "dumm",
+      "targetText": "prost"
     }
   ],
   "examples": [
     {
       "sourceText": "Der pfiffige Junge löste das Rätsel schnell.",
-      "targetText": "Băiatul sipruit a rezolvat rapid enigma."
+      "targetText": "Băiatul isteț a rezolvat rapid enigma."
+    },
+    {
+      "sourceText": "Das ist eine pfiffige Idee.",
+      "targetText": "Este o idee isteață."
     },
     {
       "sourceText": "Sie gibt immer pfiffige Antworten auf Fragen.",
-      "targetText": "Ea dă mereu răspunsuri sipruite la întrebări."
-    },
-    {
-      "sourceText": "Es ist pfiffig, solche Strategien anzuwenden.",
-      "targetText": "Este sipruit să aplici astfel de strategii."
-    },
-    {
-      "sourceText": "Die pfiffigen Ideen der Designer sind ein Hit.",
-      "targetText": "Ideile sipruite ale designerilor sunt un succes."
-    },
-    {
-      "sourceText": "Er hat immer eine pfiffige Lösung parat.",
-      "targetText": "El are mereu o soluție sipruită la dispoziție."
-    },
-    {
-      "sourceText": "Sie ist sehr pfiffig im Umgang mit schwierigen Menschen.",
-      "targetText": "Ea este foarte sipruită în interacțiunea cu oamenii dificili."
+      "targetText": "Ea dă mereu răspunsuri istețe la întrebări."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denk an den Klang „síp“ (Pfiff) als Zeichen für schnelle, schlaue Gedanken – so bleibt „sipruit“ im Kopf."
-    },
-    {
-      "lang": "de",
-      "text": "Eine lustige Eselsbrücke: Ein „sipruit“ Fuchs pfeift seine cleveren Pläne aus!"
-    },
-    {
-      "lang": "de",
-      "text": "Um „sipruit“ zu merken, stell dir einen schlauen Fuchs vor, der mit einem Pfiff (síp) eine clevere Idee ankündigt."
-    },
-    {
-      "lang": "de",
-      "text": "Verknüpfe „sipruit“ mit dem deutschen „pfiffig“ – beide beschreiben clevere, schlaue Menschen."
+      "text": "„Istețime“ ist die Pfiffigkeit."
     }
   ],
   "media": {

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-frostig",
-  "parent": "ms-ro-inghetat-a347788f@a473a78ab15f8e538633732dcc39236b",
+  "parent": "ms-ro-geros-cead95f6@ec7d76800300533707be77228ded02f2",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:nature-environment",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "frostig",
-    "definition": "Beschreibt eine kalte, frostähnliche Temperatur oder eine distanzierte, kühle Atmosphäre oder Haltung.",
+    "definition": "Sehr kalt, mit Temperaturen unter null.",
     "pronunciation": "/ˈfʁɔstɪç/",
     "etymology": {
       "explanation": {
@@ -32,16 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "înghețat",
-    "definition": "Descrie o temperatură foarte rece, asemănătoare cu înghețul, sau o atmosferă rece și distantă.",
-    "pronunciation": "/ɨnɡeˈt͡sat/",
+    "headword": "geros",
+    "definition": "foarte friguros",
+    "pronunciation": "/d͡ʒeˈros/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adjektiv „înghețat“ stammt vom Verb 'a îngheța' ab, das aus dem lateinischen 'in-' (Präfix) und 'gelare' (einfrieren) zusammengesetzt ist, wobei 'gelare' selbst aus dem lateinischen 'gelu' für 'Frost' stammt.",
-        "targetText": "Adjectivul românesc „înghețat” derivă din verbul 'a îngheța', format din prefixul latin 'in-' și verbul latin 'gelare' (a îngheța), acesta din urmă provenind din 'gelu', care înseamnă 'ger' sau 'îngheț'."
+        "sourceText": "„geros“ ist im Rumänischen entstanden, aus „ger“ (Frost).",
+        "targetText": "Cuvântul „geros“ s-a format în română din „ger“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Weiblich „geroasă“. Ein frostiger, abweisender Mensch ist „rece“."
   },
   "senses": [],
   "relatedWords": [
@@ -70,38 +71,22 @@
   ],
   "examples": [
     {
-      "sourceText": "Der frostige Morgen überraschte alle mit einer dünnen Eisschicht.",
-      "targetText": "Dimineața înghețată a surprins pe toată lumea cu un strat subțire de gheață."
+      "sourceText": "Es ist ein frostiger Morgen.",
+      "targetText": "Este o dimineață geroasă."
     },
     {
-      "sourceText": "Seine frostige Haltung machte es schwer, mit ihm zu sprechen.",
-      "targetText": "Atitudinea lui înghețată făcea dificil să vorbești cu el."
+      "sourceText": "Der Winter war lang und frostig.",
+      "targetText": "Iarna a fost lungă și geroasă."
     },
     {
-      "sourceText": "Im frostigen Winter sind warme Kleidung und Heizung wichtig.",
-      "targetText": "În iarna înghețată, hainele groase și încălzirea sunt importante."
-    },
-    {
-      "sourceText": "Die frostige Luft ließ die Pflanzen welken.",
-      "targetText": "Aerul înghețat a făcut plantele să se ofilească."
+      "sourceText": "Draußen ist es frostig.",
+      "targetText": "Afară este geros."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das lateinische ‚gelare‘ in ‚înghețat‘ klingt ähnlich wie ‚gel‘, das im Deutschen für etwas Festes steht – so kannst du dir die Kälte und Erstarrung merken."
-    },
-    {
-      "lang": "de",
-      "text": "Das Präfix „în-“ im Rumänischen bedeutet oft ‚hinein‘ oder ‚in‘, hier zeigt es den Zustand des Gefrorenseins an – ähnlich wie im deutschen ‚eingefroren‘."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „înghețat“ erinnert an das deutsche Wort „Eis“ und das englische „ice“, beide mit Kälte verbunden – stell dir vor, wie etwas komplett „eingefroren“ ist."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „înghețat“ mit dem Bild von gefrorenen Seen im Winter – alles ist kalt und starr, genau wie die Bedeutung von „frostig“."
+      "text": "„Ger“ ist der Frost, „geros“ heißt „frostig“."
     }
   ],
   "media": {

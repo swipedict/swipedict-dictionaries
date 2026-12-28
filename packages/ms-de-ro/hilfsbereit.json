@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-hilfsbereit",
-  "parent": "ms-ro-amabil-2b3abc15@cf78063e20ae0478e3663819ff51407a",
+  "parent": "ms-ro-saritor-0da3d767@5759b3282772cb5a9d6df217a0401896",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
-    "etymology:french",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,16 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "amabil",
-    "definition": "Dispus să ajute pe alții, prietenos și binevoitor.",
-    "pronunciation": "/aˈmabil/",
+    "headword": "săritor",
+    "definition": "care ajută imediat când e nevoie",
+    "pronunciation": "/sə.riˈtor/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adjektiv „amabil“ stammt vom lateinischen Wort 'amabilis' ab, das 'liebenswert' oder 'liebenswürdig' bedeutet und auf das Verb 'amare' (lieben) zurückgeht. Ins Rumänische kam das Wort über das Französische, aus „aimable“.",
-        "targetText": "Adjectivul românesc „amabil” provine din cuvântul latin 'amabilis', care înseamnă 'demn de a fi iubit' sau 'plăcut', derivat din verbul 'amare' (a iubi). Cuvântul a intrat în română pe filieră franceză, din „aimable”."
+        "sourceText": "„săritor“ ist im Rumänischen entstanden, aus „a sări“ (springen).",
+        "targetText": "Cuvântul „săritor“ s-a format în română din „a sări“."
       },
-      "source": "Dicționare etimologice, studii lingvistice"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Weiblich „săritoare“, Mehrzahl „săritori, săritoare“."
   },
   "senses": [],
   "relatedWords": [
@@ -74,38 +75,22 @@
   ],
   "examples": [
     {
-      "sourceText": "Sie ist immer hilfsbereit, wenn jemand Hilfe braucht.",
-      "targetText": "Ea este întotdeauna amabilă când cineva are nevoie de ajutor."
+      "sourceText": "Er ist immer hilfsbereit.",
+      "targetText": "El este mereu săritor."
     },
     {
       "sourceText": "Ein hilfsbereiter Nachbar hat mir beim Umzug geholfen.",
-      "targetText": "Un vecin amabil m-a ajutat la mutare."
+      "targetText": "Un vecin săritor m-a ajutat la mutare."
     },
     {
       "sourceText": "Hilfsbereite Menschen machen das Leben leichter.",
-      "targetText": "Oamenii amabili fac viața mai ușoară."
-    },
-    {
-      "sourceText": "Sei hilfsbereit und freundlich zu deinen Kollegen.",
-      "targetText": "Fii amabil și prietenos cu colegii tăi."
+      "targetText": "Oamenii săritori fac viața mai ușoară."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche ‚hilfsbereit‘ bedeutet, bereit zu helfen. Im Rumänischen ist ‚amabil‘ zwar allgemeiner freundlich, aber oft auch hilfsbereit – beide drücken Wohlwollen aus."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „amabil“ klingt ähnlich wie das deutsche Wort „amabel“, das man sich als ‚am Abend‘ freundlich vorstellen kann – abends ist man oft höflich und hilfsbereit."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, jemand ist so freundlich, dass er dir ‚am Abend‘ hilft – so merkst du dir ‚amabil‘ als hilfsbereit."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „amabil“ mit dem lateinischen ‚amare‘ (lieben): Wer liebt, ist freundlich und hilfsbereit."
+      "text": "„Săritor“ kommt von „a sări“ (springen): Ein hilfsbereiter Mensch springt sofort herbei."
     }
   ],
   "media": {

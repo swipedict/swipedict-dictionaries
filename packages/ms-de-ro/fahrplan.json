@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-fahrplan",
-  "parent": "ms-ro-orariu-de-circulatie-8f9ff03b@8a66162e183bb85edbb7f1cad352bbb7",
+  "parent": "ms-ro-orar-58b2fd0b@894a764f33dd46253856c8b9d6a9f2f3",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:french",
     "topic:transport-movement",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "orariu de circulație",
+    "headword": "orar",
     "genus": "neuter",
-    "definition": "Un program care indică orele de plecare și sosire ale mijloacelor de transport.",
-    "pronunciation": "/oˈra.ri.u de t͡ʃir.ku.laˈt͡si.e/",
+    "definition": "listă cu orele de plecare și de sosire",
+    "pronunciation": "/oˈrar/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „orariu” stammt vom lateinischen 'horarium' ab, was 'Zeitplan' bedeutet, während 'circulație' vom lateinischen 'circulatio' kommt und 'Bewegung' oder 'Verkehr' bezeichnet.",
-        "targetText": "Expresia românească „orariu” provine din latină, 'horarium', însemnând 'program de timp', iar 'circulație' vine tot din latină, 'circulatio', semnificând 'mișcare' sau 'trafic'."
+        "sourceText": "„orar“ kommt vom französischen „horaire“.",
+        "targetText": "Cuvântul „orar“ provine din francezul „horaire“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Der Fahrplan der Bahn heißt „mersul trenurilor“. „Orar“ ist auch der Stundenplan."
   },
   "senses": [],
   "relatedWords": [
@@ -68,37 +69,21 @@
   "examples": [
     {
       "sourceText": "Der Fahrplan zeigt die Abfahrtszeiten der Züge an.",
-      "targetText": "Orariul de circulație arată orele de plecare ale trenurilor."
+      "targetText": "Orarul arată orele de plecare ale trenurilor."
     },
     {
-      "sourceText": "Bitte überprüfen Sie den Fahrplan vor der Reise.",
-      "targetText": "Vă rugăm să verificați orariul de circulație înainte de călătorie."
+      "sourceText": "Hast du den Fahrplan?",
+      "targetText": "Ai orarul?"
     },
     {
       "sourceText": "Der Fahrplan wurde wegen Bauarbeiten geändert.",
-      "targetText": "Orariul de circulație a fost modificat din cauza lucrărilor de construcție."
-    },
-    {
-      "sourceText": "Der Fahrplan ist online verfügbar.",
-      "targetText": "Orariul de circulație este disponibil online."
+      "targetText": "Orarul a fost modificat din cauza lucrărilor de construcție."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'orariu' klingt ähnlich wie das englische 'hour' (Stunde), was dir hilft, es mit Zeitplänen zu verbinden."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'circulație' erinnert an 'Zirkulation' im Deutschen, was Bewegung bedeutet – hier die Bewegung von Fahrzeugen."
-    },
-    {
-      "lang": "de",
-      "text": "Denke an 'Fahr' wie 'fahren' (fahren) und 'Plan' wie ein Plan oder Programm – zusammen ergibt das 'Fahrplan', also ein Fahr-Programm."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du planst eine Reise und brauchst einen 'Orar' (Zeitplan), um pünktlich zu sein – so merkst du dir 'orariu de circulație'."
+      "text": "In „orar“ steckt „oră“ (Stunde): ein Plan nach Uhrzeiten."
     }
   ],
   "media": {

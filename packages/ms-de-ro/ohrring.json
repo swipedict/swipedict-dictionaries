@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-ohrring",
-  "parent": "ms-ro-cercei-c9337f1a@d0f89907bba696b00ebd287942f250c5",
+  "parent": "ms-ro-cercel-5d28d8a3@c57f8ec10b648f19da83d518a4e7978a",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "cercei",
+    "headword": "cercel",
     "genus": "masculine",
     "definition": "Un obiect de podoabă purtat la ureche, de obicei sub forma unui mic inel sau a unui știft.",
-    "pronunciation": "/tʃerˈtʃej/",
+    "pronunciation": "/t͡ʃerˈt͡ʃel/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „cercei“ stammt vom lateinischen 'circus' ab, das ursprünglich 'Ring' oder 'Kreis' bedeutete, was auf die runde Form des Schmucks hinweist.",
-        "targetText": "Cuvântul românesc „cercei” provine din latină, de la 'circus', care însemna inițial 'inel' sau 'cerc', referindu-se la forma rotundă a podoabei."
+        "sourceText": "„cercel“ kommt vom lateinischen „circellus“ (kleiner Ring).",
+        "targetText": "Cuvântul „cercel“ provine din latinescul „circellus“, care înseamnă „inel mic“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „cercei“."
   },
   "senses": [],
   "relatedWords": [
@@ -72,7 +73,7 @@
     },
     {
       "sourceText": "Der Ohrring ist rund und glänzend.",
-      "targetText": "Cerceiul este rotund și strălucitor."
+      "targetText": "Cercelul este rotund și strălucitor."
     },
     {
       "sourceText": "Ich habe mir neue Ohrringe gekauft.",
@@ -86,19 +87,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort „Ohrring“ enthält „Ring“, genau wie das rumänische „cercei“ von 'circus' (Ring) abstammt – beide betonen die runde Form."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „cercei“ klingt wie „Zer-TSCH-EI“ – stell dir vor, ein Ei zerbricht in einem Kreis, so rund wie ein Ohrring."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass „cercei“ vom lateinischen 'circus' kommt, was Kreis bedeutet – Ohrringe sind ja auch meist rund."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du trägst einen „Zer-TSCH-EI“ (cercei) am Ohr, der so zerbrechlich und schön ist wie ein Ei."
+      "text": "Ein Paar Ohrringe sind „cercei“. In „cercel“ steckt „cerc“ (Kreis)."
     }
   ],
   "media": {

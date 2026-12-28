@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-leichtsinnig",
-  "parent": "ms-ro-neglijent-f937a591@71dea62753de7a1967169cc7051b1b2f",
+  "parent": "ms-ro-nechibzuit-fa24067d@e665ac9950f7dd7f5e20321f7163d7ae",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,46 +33,32 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "neglijent",
+    "headword": "nechibzuit",
     "genus": "masculine",
-    "definition": "cineva care acționează fără a gândi la consecințe, într-un mod iresponsabil sau nepăsător",
-    "pronunciation": "/ne.ɡliˈʒent/",
+    "definition": "care acționează fără să se gândească la urmări",
+    "pronunciation": "/ne.kib.zuˈit/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „neglijent“ stammt vom lateinischen „negligentem“, was „nachlässig“ bedeutet und beschreibt ein unaufmerksames Verhalten. Ins Rumänische kam das Wort über das Französische, aus „négligent“.",
-        "targetText": "Cuvântul românesc „neglijent“ provine din latină, de la „negligentem“, care înseamnă „neglijent“, descriind un comportament neglijent. Cuvântul a intrat în română pe filieră franceză, din „négligent”."
+        "sourceText": "„nechibzuit“ ist im Rumänischen entstanden, aus „chibzuit“ (überlegt).",
+        "targetText": "Cuvântul „nechibzuit“ s-a format în română din „chibzuit“."
       },
-      "source": "Etymological Dictionaries, AI"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Neglijența este adesea cauza multor accidente."
+    "additional": "Weiblich „nechibzuită“, Mehrzahl „nechibzuiți, nechibzuite“."
   },
-  "senses": [
-    {
-      "gloss": "Leichtsinnigkeit",
-      "explanation": {
-        "sourceText": "'Neglijență' bedeutet auch 'Leichtsinnigkeit' auf Rumänisch.",
-        "targetText": "„Neglijență“ înseamnă și „ușurință“ sau „neglijență“ în română."
-      },
-      "examples": [
-        {
-          "sourceText": "Leichtsinnigkeit kann zu ernsthaften Problemen führen.",
-          "targetText": "Neglijența poate duce la probleme grave."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Risiko",
       "targetText": "risc"
     },
     {
-      "sourceText": "Sorgfalt",
-      "targetText": "atenție"
+      "sourceText": "sorglos",
+      "targetText": "nepăsător"
     },
     {
       "sourceText": "Überlegung",
-      "targetText": "considerație"
+      "targetText": "chibzuință"
     },
     {
       "sourceText": "Vorsicht",
@@ -87,46 +73,22 @@
   ],
   "examples": [
     {
+      "sourceText": "Das war leichtsinnig von dir.",
+      "targetText": "A fost nechibzuit din partea ta."
+    },
+    {
+      "sourceText": "Er ist jung und leichtsinnig.",
+      "targetText": "El este tânăr și nechibzuit."
+    },
+    {
       "sourceText": "Leichtsinnige Entscheidungen können zu bedauerlichen Folgen führen.",
-      "targetText": "Deciziile neglijente pot duce la consecințe regretabile."
-    },
-    {
-      "sourceText": "Es ist leichtsinnig, keine Vorsichtsmaßnahmen zu ergreifen.",
-      "targetText": "Este neglijent să nu iei măsuri de precauție."
-    },
-    {
-      "sourceText": "Er handelt oft leichtsinnig und denkt nicht nach.",
-      "targetText": "Acesta acționează adesea neglijent și nu se gândește."
-    },
-    {
-      "sourceText": "Leichtsinnige Fahrer verursachen oft Unfälle.",
-      "targetText": "Șoferii neglijenți provoacă adesea accidente."
-    },
-    {
-      "sourceText": "Es wird als leichtsinnig angesehen, bei Regen ohne Schirm hinauszugehen.",
-      "targetText": "Este considerat neglijent să ieși fără umbrela atunci când plouă."
-    },
-    {
-      "sourceText": "Leichtsinnig sein kann schwerwiegende Folgen nach sich ziehen.",
-      "targetText": "A fi neglijent poate avea consecințe grave."
+      "targetText": "Deciziile nechibzuite pot duce la consecințe regretabile."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an „neglijent“ wie an „Negligé“ – etwas, das man leichtsinnig trägt, um die Bedeutung zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir: „neglijent“ klingt wie „nicht gut lesen“ – also unaufmerksam oder leichtsinnig handeln."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, „neglijența“ ist wie eine Warnung, immer vorsichtig zu sein, das hilft beim Erinnern."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere eine Person, die in einem Meer von „Neglijenta“ schwimmt – so bleibt das Wort haften."
+      "text": "Das „ne-“ am Anfang heißt „un-“: „chibzuit“ ist überlegt, „nechibzuit“ unüberlegt."
     }
   ],
   "media": {

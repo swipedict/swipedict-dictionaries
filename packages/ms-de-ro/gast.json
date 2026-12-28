@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-gast",
-  "parent": "ms-ro-oaspet-53a673fd@2c55383124082b42c26da64476be1e00",
+  "parent": "ms-ro-oaspete-e2e4c798@03684dc79e8a28a7a7bb8af306eb6b04",
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "oaspeț",
+    "headword": "oaspete",
     "genus": "masculine",
-    "definition": "Persoană care este invitată sau care stă temporar într-un loc.",
-    "pronunciation": "/oasˈpet͡s/",
+    "definition": "persoană care vine în vizită",
+    "pronunciation": "/ˈo̯as.pe.te/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „oaspeț“ stammt vom lateinischen 'hospes, hospitis' ab, das ‚Gast‘ oder ‚Gastgeber‘ bedeutet und über das Altrumänische in die moderne Sprache gelangte.",
-        "targetText": "Cuvântul românesc „oaspeț” provine din latină 'hospes, hospitis', care însemna „oaspeț” sau „gazdă” și a intrat în limba română prin latina populară."
+        "sourceText": "„oaspete“ kommt vom lateinischen „hospes“ (Gast).",
+        "targetText": "Cuvântul „oaspete“ provine din latinescul „hospes“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „oaspeți“. Im Alltag sagt man oft „musafir“."
   },
   "senses": [],
   "relatedWords": [
@@ -56,12 +57,12 @@
       "targetText": "invitație"
     },
     {
-      "sourceText": "Gastgeber",
-      "targetText": "gazdă"
+      "sourceText": "Gastfreundschaft",
+      "targetText": "ospitalitate"
     },
     {
       "sourceText": "Übernachtung",
-      "targetText": "pensie"
+      "targetText": "cazare"
     }
   ],
   "antonyms": [
@@ -73,7 +74,7 @@
   "examples": [
     {
       "sourceText": "Der Gast kam pünktlich zur Party.",
-      "targetText": "Oaspețul a venit punctual la petrecere."
+      "targetText": "Oaspetele a venit punctual la petrecere."
     },
     {
       "sourceText": "Wir haben viele Gäste eingeladen.",
@@ -81,29 +82,13 @@
     },
     {
       "sourceText": "Der Gast fühlt sich hier wohl.",
-      "targetText": "Oaspețul se simte bine aici."
-    },
-    {
-      "sourceText": "Als Gast sollte man höflich sein.",
-      "targetText": "Ca oaspeț, trebuie să fii politicos."
+      "targetText": "Oaspetele se simte bine aici."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das „-peț“ am Ende erinnert an „pet“ (Haustier), was dir helfen kann, den Gast als jemanden zu sehen, der umsorgt wird."
-    },
-    {
-      "lang": "de",
-      "text": "Das „oa“ am Anfang von „oaspeț“ klingt ungewöhnlich, aber denk an „Oase“, ein Ort, an dem Gäste willkommen sind."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „oaspeț“ klingt wie „Oase“ plus „pet“, stell dir vor, ein Gast ist wie ein kleines Haustier in einer Oase – willkommen und umsorgt."
-    },
-    {
-      "lang": "de",
-      "text": "Erinnere dich an das lateinische Wort 'hospes', das sowohl Gast als auch Gastgeber bedeutet – so hat „oaspeț“ eine doppelte Bedeutung."
+      "text": "„Ospitalitate“ (Gastfreundschaft) gehört zur selben Wortfamilie wie „oaspete“."
     }
   ],
   "media": {

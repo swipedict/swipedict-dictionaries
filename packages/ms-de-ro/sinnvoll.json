@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-sinnvoll",
-  "parent": "ms-ro-sensibil-efb98437@aba4b1bb4318290689eedcc5c5c75ea7",
+  "parent": "ms-ro-cu-sens-5e371f3f@4970f29ce20224213bf29b9142fc1da0",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "sinnvoll",
-    "definition": "Mit Sinn oder Zweck, sinnvoll und bedeutungsvoll.",
+    "definition": "einen Sinn oder Nutzen habend",
     "pronunciation": "/ˈzɪnˌfɔl/",
     "etymology": {
       "explanation": {
@@ -32,16 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "sensibil",
-    "definition": "Care are sens, util sau semnificativ.",
-    "pronunciation": "/sen.siˈbil/",
+    "headword": "cu sens",
+    "definition": "care are un rost sau o logică",
+    "pronunciation": "/ku sens/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „sensibil“ stammt vom lateinischen 'sensibilis' ab, was 'empfindlich' oder 'fühlbar' bedeutet, hier im Sinne von 'sinnvoll' als 'sinnvoll, verständlich'. Ins Rumänische kam das Wort über das Französische, aus „sensible“.",
-        "targetText": "Cuvântul românesc „sensibil” provine din latină 'sensibilis', însemnând 'sensibil' sau 'perceptibil', folosit aici în sensul de 'sensat' sau 'cu sens'. Cuvântul a intrat în română pe filieră franceză, din „sensible”."
+        "sourceText": "„sens“ kommt vom französischen „sens“ (Sinn).",
+        "targetText": "Cuvântul „sens“ provine din francezul „sens“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Unveränderlich. „Are sens“ heißt „es ist sinnvoll“, das Gegenteil ist „fără sens“ (sinnlos). „Sensibil“ heißt „empfindlich“."
   },
   "senses": [],
   "relatedWords": [
@@ -70,34 +71,22 @@
   ],
   "examples": [
     {
-      "sourceText": "Das ist eine sinnvolle Entscheidung.",
-      "targetText": "Aceasta este o decizie sensibilă."
+      "sourceText": "Sie sucht eine sinnvolle Arbeit.",
+      "targetText": "Ea caută o muncă cu sens."
     },
     {
-      "sourceText": "Ein sinnvoller Plan spart Zeit.",
-      "targetText": "Un plan sensibil economisește timp."
+      "sourceText": "Ist es sinnvoll, noch zu warten?",
+      "targetText": "Are sens să mai așteptăm?"
     },
     {
-      "sourceText": "Seine Argumente sind sehr sinnvoll.",
-      "targetText": "Argumentele lui sunt foarte sensibile."
+      "sourceText": "Das war ein sinnvolles Gespräch.",
+      "targetText": "A fost o discuție cu sens."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das lateinische 'sensibilis' hilft dir, die Bedeutung von 'sensibil' als 'sinnvoll' zu verstehen."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'sensibil' klingt ähnlich wie 'sinnvoll' und bedeutet hier 'mit Sinn'. So kannst du es leichter merken."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, etwas ist 'sensibel' im Sinne von 'sinnvoll', also gut fühlbar und verständlich."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'sens' (Sinn) mit '-ibil' (fähig), also 'fähig, Sinn zu haben' = 'sensibil'."
+      "text": "„Are sens“ heißt „Das ist sinnvoll“, „nu are sens“ heißt „Das hat keinen Sinn“."
     }
   ],
   "media": {

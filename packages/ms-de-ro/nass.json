@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-nass",
-  "parent": "ms-ro-umeda-e8d841ae@7dc52fa05471ff8498adb79f5aef56fd",
+  "parent": "ms-ro-ud-4897c2f8@75aadd3d0b237652632c9026c0af9188",
   "part_of_speech": "adjective",
   "tags": [
     "level:a1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,47 +33,19 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "umedă",
-    "genus": "feminine",
-    "definition": "care este impregnat sau acoperit cu apă sau altă lichidă",
-    "pronunciation": "/uˈmedə/",
+    "headword": "ud",
+    "definition": "acoperit sau îmbibat cu apă",
+    "pronunciation": "/ud/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „umedă“ stammt vom lateinischen „humida“, abgeleitet von „humidus“, was „feucht“ bedeutet.",
-        "targetText": "Cuvântul românesc „umedă“ provine din latină „humida“, derivat din „humidus“, care înseamnă „umed“."
+        "sourceText": "„ud“ kommt vom lateinischen „udus“ (nass).",
+        "targetText": "Cuvântul „ud“ provine din latinescul „udus“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Nass sein kann sich sowohl auf Gegenstände als auch auf Menschen beziehen, etwa nach dem Schwimmen."
+    "additional": "Weiblich „udă“, Mehrzahl „uzi, ude“. Feucht heißt „umed“."
   },
-  "senses": [
-    {
-      "gloss": "Feucht",
-      "explanation": {
-        "sourceText": "Das Wort 'nass' beschreibt einen Zustand von Feuchtigkeit.",
-        "targetText": "Cuvântul „umedă“ descrie o stare de umezeală."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Erde ist nass nach dem Regen.",
-          "targetText": "Pământul este umed după ploaie."
-        }
-      ]
-    },
-    {
-      "gloss": "Weich",
-      "explanation": {
-        "sourceText": "In bestimmten Kontexten beschreibt 'nass' auch etwas Weiches, wenn es durch Flüssigkeit verändert wurde.",
-        "targetText": "În anumite contexte, „umedă“ descrie și ceva moale, schimbat de lichid."
-      },
-      "examples": [
-        {
-          "sourceText": "Nasse Socken sind weich.",
-          "targetText": "Șosetele ude sunt moi."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Feuchtigkeit",
@@ -100,46 +72,26 @@
   ],
   "examples": [
     {
-      "sourceText": "Das Tuch ist nass nach dem Waschen.",
-      "targetText": "Țesătura este umedă după spălare."
+      "sourceText": "Der Boden ist nass.",
+      "targetText": "Podeaua este udă."
+    },
+    {
+      "sourceText": "Das Handtuch ist nass.",
+      "targetText": "Prosopul este ud."
     },
     {
       "sourceText": "Seine Hände sind nass vom Regen.",
-      "targetText": "Mâinile lui sunt ude din cauza ploii."
+      "targetText": "Mâinile lui sunt ude de la ploaie."
     },
     {
-      "sourceText": "Der Boden ist nass, also sei vorsichtig, wenn du gehst.",
-      "targetText": "Pardoseala este umedă, așa că fii atent când mergi."
-    },
-    {
-      "sourceText": "Die nassen Socken sind unangenehm zu tragen.",
-      "targetText": "Șosetele ude sunt neplăcute de purtat."
-    },
-    {
-      "sourceText": "Der nasse Hund schüttelte sich aus.",
-      "targetText": "Câinele ud s-a scuturat."
-    },
-    {
-      "sourceText": "Das nasse Gras ist rutschig.",
-      "targetText": "Iarba umedă este alunecoasă."
+      "sourceText": "Meine Schuhe sind nass.",
+      "targetText": "Pantofii mei sunt uzi."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an das Glitzern von Wasser auf nassen Oberflächen, um dich an „umedă“ zu erinnern."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir „umedă“ mit „Meda“, die nach dem Spielen immer nass und feucht ist – so bleibt das Wort lebendig!"
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie das nasse Wetter alles um dich herum „umedă“ macht – so merkst du dir die Bedeutung leicht."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „umedă“ mit „Umarmung“ – manchmal werden Umarmungen auch nass, also denk daran!"
+      "text": "„Sunt ud leoarcă“ heißt „Ich bin klatschnass“."
     }
   ],
   "media": {

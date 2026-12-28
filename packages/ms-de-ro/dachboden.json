@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-dachboden",
-  "parent": "ms-ro-podul-mansardei-8dfa3e9e@c495d60794927844c9638ec9db3785d8",
+  "parent": "ms-ro-pod-4ef26db5@741bb0c89e284cb3a20269199fc633e2",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,24 +33,24 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "podul mansardei",
+    "headword": "pod",
     "genus": "neuter",
-    "definition": "Camera situată direct sub acoperișul unei case, adesea folosită ca spațiu de depozitare.",
-    "pronunciation": "/ˈpodul mansarˈdei/",
+    "definition": "spațiul de sub acoperișul unei case",
+    "pronunciation": "/pod/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der Ausdruck verbindet „pod“ (slawisch „podŭ“, Boden) mit „mansardă“ (aus dem Französischen).",
-        "targetText": "Termenul combină „pod”, de origine slavă („podŭ”), cu „mansardă”, împrumutat din franceză."
+        "sourceText": "„pod“ kommt vom altslawischen „podŭ“ (Boden).",
+        "targetText": "Cuvântul „pod“ provine din slavul vechi „podŭ“, care înseamnă „podea“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Podul mansardei bezeichnet speziell den ausgebauten Dachboden als Wohnraum."
+    "additional": "„Pod“ heißt auch „Brücke“. Eindeutig ist „podul casei“."
   },
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Boden",
-      "targetText": "podea"
+      "sourceText": "Abstellraum",
+      "targetText": "debara"
     },
     {
       "sourceText": "Dach",
@@ -61,45 +61,29 @@
       "targetText": "subsol"
     },
     {
-      "sourceText": "Speicher",
-      "targetText": "debara"
+      "sourceText": "Treppe",
+      "targetText": "scară"
     }
   ],
   "antonyms": [],
   "examples": [
     {
       "sourceText": "Der Dachboden ist voll mit alten Möbeln.",
-      "targetText": "Podul mansardei este plin cu mobilă veche."
+      "targetText": "Podul este plin cu mobilă veche."
     },
     {
       "sourceText": "Wir lagern die Kisten auf dem Dachboden.",
-      "targetText": "Depozităm cutiile pe podul mansardei."
+      "targetText": "Depozităm cutiile în pod."
     },
     {
       "sourceText": "Der Dachboden kann zu einem Schlafzimmer ausgebaut werden.",
-      "targetText": "Podul mansardei poate fi transformat într-un dormitor."
-    },
-    {
-      "sourceText": "Im Dachboden ist es im Sommer oft sehr heiß.",
-      "targetText": "Pe podul mansardei este adesea foarte cald vara."
+      "targetText": "Podul poate fi transformat într-un dormitor."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'mansardă' klingt wie 'Mansart', den Namen eines berühmten französischen Architekten – so kannst du dir die Herkunft merken."
-    },
-    {
-      "lang": "de",
-      "text": "Podul mansardei ist ein zusammengesetztes Wort: 'podul' bedeutet 'der Boden' und 'mansardei' bezieht sich auf den Dachraum – so merkst du die Bedeutung."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie das 'Dach' das Haus bedeckt und darunter der 'Boden' als Raum entsteht – so merkst du dir 'Dachboden' als Raum unter dem Dach."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du an einen Dachboden denkst, stell dir eine Mansarde vor, die oft als gemütlicher Wohnraum genutzt wird – das hilft beim Merken von 'podul mansardei'."
+      "text": "Auf dem Dachboden heißt „în pod“, auf der Brücke „pe pod“."
     }
   ],
   "media": {

@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-einziehen",
-  "parent": "ms-ro-a-muta-593b3a01@314cb90c57c83e56885e2d8ebab8464d",
+  "parent": "ms-ro-a-se-muta-77147e0d@b4057f091e7afb1dea3b499c98c9d3e1",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "einziehen",
-    "definition": "in eine Wohnung oder ein Haus ziehen",
+    "definition": "in eine neue Wohnung oder ein Haus ziehen, um dort zu wohnen",
     "pronunciation": "/ainˈtsiːən/",
     "etymology": {
       "explanation": {
@@ -29,54 +29,23 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Oft verwendet in Bezug auf das Beziehen einer neuen Wohnung oder eines neuen Raumes."
+    "additional": "Unregelmäßig: „ich ziehe ein, ich bin eingezogen“."
   },
   "target": {
     "lang": "ro",
-    "headword": "a muta",
-    "definition": "a intra într-o locuință sau o casă",
-    "pronunciation": "/a muˈta/",
+    "headword": "a se muta",
+    "definition": "a intra într-o locuință nouă pentru a locui acolo",
+    "pronunciation": "/a se muˈta/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a muta“ stammt vom lateinischen „movere“ ab, was „bewegen“ bedeutet. Es wird verwendet, um den Umzug an einen neuen Wohnort zu beschreiben.",
-        "targetText": "Verbul românesc „a muta“ derivă din latinescul „movere“, care înseamnă „a mișca“, fiind folosit pentru a exprima schimbarea locuinței."
+        "sourceText": "„a muta“ kommt vom lateinischen „mutare“ (verändern).",
+        "targetText": "Verbul „a muta“ provine din latinescul „mutare“, care înseamnă „a schimba“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Vor allem im Alltag verwendet, um Umzüge zu beschreiben."
+    "additional": "Mit „în“: „mă mut în apartament“ (ich ziehe in die Wohnung ein)."
   },
-  "senses": [
-    {
-      "gloss": "einziehen (in eine Wohnung)",
-      "explanation": {
-        "sourceText": "Das Verb beschreibt das Umziehen in eine neue Wohnung.",
-        "targetText": "Verbul descrie mutarea într-un nou apartament."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich ziehe nächste Woche um.",
-          "targetText": "Eu mă mut săptămâna viitoare."
-        },
-        {
-          "sourceText": "Ich bin in die neue Wohnung eingezogen.",
-          "targetText": "M-am mutat în noul apartament."
-        }
-      ]
-    },
-    {
-      "gloss": "einziehen (in einen Raum)",
-      "explanation": {
-        "sourceText": "Das Wort wird auch verwendet, um das Betreten eines neuen Raumes zu beschreiben.",
-        "targetText": "Cuvântul este folosit și pentru a descrie intrarea într-o încăpere nouă."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich würde sofort einziehen, wenn das Zimmer frei wäre.",
-          "targetText": "M-aș muta imediat, dacă ar fi liber."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Haus",
@@ -84,7 +53,7 @@
     },
     {
       "sourceText": "Mieter",
-      "targetText": "chirias"
+      "targetText": "chiriaș"
     },
     {
       "sourceText": "Nachbar",
@@ -103,30 +72,22 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich ziehe nächste Woche um.",
-      "targetText": "Eu mă mut săptămâna viitoare."
-    },
-    {
       "sourceText": "Ich bin in die neue Wohnung eingezogen.",
       "targetText": "M-am mutat în noul apartament."
     },
     {
-      "sourceText": "Ich werde nächste Woche einziehen.",
-      "targetText": "Voi mă muta săptămâna viitoare."
+      "sourceText": "Nächste Woche ziehen wir ein.",
+      "targetText": "Săptămâna viitoare ne mutăm."
     },
     {
-      "sourceText": "Ich würde sofort einziehen, wenn das Zimmer frei wäre.",
-      "targetText": "M-aș muta imediat, dacă ar fi liber."
+      "sourceText": "Wann ziehst du ein?",
+      "targetText": "Când te muți?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „einziehen“ bedeutet, in ein neues Zuhause zu gehen – das rumänische „a muta“ kommt von „movere“ (bewegen), also denk daran: Du bewegst dich in ein neues Zuhause!"
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir den Satz „Eu mă mut!“ (Ich ziehe um), denn „muta“ ist das Schlüsselwort für Umzug und Veränderung des Wohnortes."
+      "text": "„A se muta“ heißt einziehen, ausziehen und umziehen. Das Wort danach entscheidet: „în“ (in) oder „din“ (aus)."
     }
   ],
   "media": {

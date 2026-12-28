@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-ueberlegt",
-  "parent": "ms-ro-calculat-818170f5@be74e4dd748117f620ca8700f8b9554e",
+  "parent": "ms-ro-chibzuit-6deefdd6@b3bad214801b0319995da5efdbf8f5a5",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "überlegt",
-    "definition": "das Durchdenken oder Abwägen einer Entscheidung oder Handlung",
+    "definition": "gut durchdacht oder mit Bedacht handelnd",
     "pronunciation": "/ˈyːbɐˌleːkt/",
     "etymology": {
       "explanation": {
@@ -33,18 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "calculat",
+    "headword": "chibzuit",
     "genus": "masculine",
-    "definition": "reflectarea asupra alegerii sau acțiunii",
-    "pronunciation": "/kal.kuˈlat/",
+    "definition": "care gândește bine înainte de a acționa",
+    "pronunciation": "/kib.zuˈit/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „calculat“ stammt vom lateinischen „calculatus“, was auf genaue Berechnung und Überlegung hinweist. Ins Rumänische kam das Wort über das Französische, aus „calculé“.",
-        "targetText": "Cuvântul românesc „calculat“ provine din latină „calculatus“, indicând o gândire atentă și calculată. Cuvântul a intrat în română pe filieră franceză, din „calculé”."
+        "sourceText": "„chibzuit“ ist im Rumänischen entstanden, aus „a chibzui“ (gut überlegen).",
+        "targetText": "Cuvântul „chibzuit“ s-a format în română din „a chibzui“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Es deutet auf strategisches Denken hin und wird oft im wirtschaftlichen oder akademischen Kontext verwendet."
+    "additional": "Weiblich „chibzuită“, Mehrzahl „chibzuiți, chibzuite“."
   },
   "relatedWords": [
     {
@@ -61,37 +61,38 @@
     },
     {
       "sourceText": "überlegen",
-      "targetText": "a lua în considerare"
+      "targetText": "a chibzui"
     }
   ],
   "antonyms": [
     {
       "sourceText": "leichtfertig",
-      "targetText": "neglijent"
+      "targetText": "nechibzuit"
     }
   ],
   "examples": [
     {
       "sourceText": "Eine überlegte Entscheidung ist oft die beste.",
-      "targetText": "O decizie calculată este adesea cea mai bună."
+      "targetText": "O decizie chibzuită este adesea cea mai bună."
     },
     {
       "sourceText": "Er handelte überlegt und fand die beste Lösung.",
-      "targetText": "El a acționat calculat și a găsit cea mai bună soluție."
+      "targetText": "El a acționat chibzuit și a găsit cea mai bună soluție."
+    },
+    {
+      "sourceText": "Sie ist sehr überlegt.",
+      "targetText": "Ea este foarte chibzuită."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Verbinde „überlegt“ mit dem Bild, dass man Dinge sorgfältig plant – das rumänische „calculat“ zeigt strategisches Denken."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du an eine strategische Entscheidung denkst, erinnere dich an „calculat“ und „überlegt“."
+      "text": "Das Gegenteil bildet man mit „ne-“: „nechibzuit“ (leichtsinnig)."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-leise",
-  "parent": "ms-ro-linistit-c72aa5ef@5fcbb066fcf4365a014a414076673134",
+  "parent": "ms-ro-incet-ed7c0995@a1a0c737f83648225c21bb7abc51fa40",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
-    "etymology:slavic",
+    "etymology:latin",
     "topic:concepts-abstract",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,16 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "liniștit",
-    "definition": "Cu volum scăzut sau abia perceptibil, fără zgomot puternic.",
-    "pronunciation": "/li.niˈstit/",
+    "headword": "încet",
+    "definition": "cu voce joasă, fără zgomot",
+    "pronunciation": "/ɨnˈt͡ʃet/",
     "etymology": {
       "explanation": {
-        "sourceText": "„liniștit“ ist von „liniște“ (Ruhe) abgeleitet, einem Wort slawischen Ursprungs.",
-        "targetText": "Adjectivul „liniștit” este format de la „liniște”, cuvânt de origine slavă."
+        "sourceText": "„încet“ kommt vom lateinischen „quietus“ (ruhig).",
+        "targetText": "Cuvântul „încet“ provine din latinescul „quietus“, care înseamnă „liniștit“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "„Încet“ heißt auch „langsam“. Das Gegenteil von leise ist „tare“ (laut)."
   },
   "senses": [],
   "relatedWords": [
@@ -65,43 +66,31 @@
   "antonyms": [
     {
       "sourceText": "laut",
-      "targetText": "zgomotos"
+      "targetText": "tare"
     }
   ],
   "examples": [
     {
-      "sourceText": "Das Baby schläft leise im Zimmer.",
-      "targetText": "Bebelușul doarme liniștit în cameră."
+      "sourceText": "Sprich bitte leise!",
+      "targetText": "Vorbește încet, te rog!"
     },
     {
-      "sourceText": "Bitte sprich leise, ich höre nicht gut.",
-      "targetText": "Te rog să vorbești încet, nu aud bine."
+      "sourceText": "Sie singt leise.",
+      "targetText": "Ea cântă încet."
     },
     {
-      "sourceText": "Die Musik ist heute Abend sehr leise.",
-      "targetText": "Muzica este foarte liniștită în seara asta."
+      "sourceText": "Er schloss leise die Tür.",
+      "targetText": "El a închis încet ușa."
     },
     {
-      "sourceText": "Er ging leise aus dem Raum, um niemanden zu stören.",
-      "targetText": "A ieșit liniștit din cameră ca să nu deranjeze pe nimeni."
+      "sourceText": "Die Musik läuft leise.",
+      "targetText": "Muzica se aude încet."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche 'leise' klingt ähnlich wie 'leis(e)'. Verbinde es mit 'leise sprechen' und dem rumänischen 'linistit', das Ruhe ausdrückt."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische 'linistit' kommt von 'lenire' (beruhigen). Denke an jemanden, der leise spricht, um zu beruhigen."
-    },
-    {
-      "lang": "de",
-      "text": "Denke an das Wort 'Linie' in 'linistit' – eine gerade, ruhige Linie ohne Lärm. So kannst du dir merken, dass 'linistit' 'leise' bedeutet."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, jemand spricht so leise, dass du nur eine 'Linie' hörst – das hilft dir, 'linistit' mit 'leise' zu verbinden."
+      "text": "„Mai încet!“ heißt je nach Lage „Leiser!“ oder „Langsamer!“."
     }
   ],
   "media": {

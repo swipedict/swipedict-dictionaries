@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-schnittlauch",
-  "parent": "ms-ro-ceapa-verde-55250029@37da545466d6bce476dd3a8da4db4636",
+  "parent": "ms-ro-arpagic-347174fd@3250e8f1c3dfd59b06fe93077a6e7185",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:turkish",
     "topic:food-drink",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,18 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "ceapă verde",
-    "genus": "feminine",
-    "definition": "O plantă ierboasă cu frunze tubulare, folosită ca condiment în bucătărie.",
-    "pronunciation": "/ˈt͡ʃe̯apə ˈverde/",
+    "headword": "arpagic",
+    "genus": "neuter",
+    "definition": "plantă cu frunze subțiri, folosită ca verdeață",
+    "pronunciation": "/ar.paˈd͡ʒik/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „ceapă verde“ bedeutet wörtlich 'grüne Zwiebel' und stammt vom lateinischen Wort 'caepa', das 'Zwiebel' bedeutet, abgeleitet vom klassischen lateinischen 'cepula'.",
-        "targetText": "Expresia românească „ceapă verde” înseamnă literal „ceapă verde” și provine din cuvântul latin „caepa”, care înseamnă „ceapă”, derivat din latina clasică „cepula”."
+        "sourceText": "„arpagic“ kommt vom türkischen „arpacık“.",
+        "targetText": "Cuvântul „arpagic“ provine din turcescul „arpacık“."
       },
-      "source": "Dicționare etimologice românești"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Bezeichnet meist junge, frische Zwiebelpflanzen mit grünem Blattwerk, die roh oder gekocht verwendet werden."
+    "additional": "Auch kleine Steckzwiebeln heißen „arpagic“. „Ceapă verde“ sind Frühlingszwiebeln."
   },
   "senses": [],
   "relatedWords": [
@@ -58,7 +58,7 @@
     },
     {
       "sourceText": "Kräuter",
-      "targetText": "ierburi"
+      "targetText": "verdeață"
     },
     {
       "sourceText": "Zwiebel",
@@ -69,37 +69,21 @@
   "examples": [
     {
       "sourceText": "Ich schneide frischen Schnittlauch für den Salat.",
-      "targetText": "Tai ceapă verde proaspătă pentru salată."
+      "targetText": "Tai arpagic proaspăt pentru salată."
     },
     {
-      "sourceText": "Schnittlauch verleiht dem Gericht einen milden Zwiebelgeschmack.",
-      "targetText": "Ceapa verde dă preparatului o aromă ușoară de ceapă."
+      "sourceText": "Auf die Suppe kommt Schnittlauch.",
+      "targetText": "Peste supă se pune arpagic."
     },
     {
       "sourceText": "Im Frühling wächst der Schnittlauch besonders gut im Garten.",
-      "targetText": "Primăvara, ceapa verde crește foarte bine în grădină."
-    },
-    {
-      "sourceText": "Man kann Schnittlauch auch als Dekoration auf Suppen verwenden.",
-      "targetText": "Ceapa verde poate fi folosită și ca decor pentru supe."
+      "targetText": "Primăvara, arpagicul crește foarte bine în grădină."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'ceapă verde' heißt wörtlich 'grüne Zwiebel' – denk an die frischen grünen Blätter, die man schneidet."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'ceapă' klingt ähnlich wie 'Zwiebel' und stammt vom lateinischen 'caepa' ab – so kannst du die Verbindung zur Zwiebelfamilie leichter merken."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du schneidest (Schnitt) eine Lauchzwiebel – so merkst du dir 'Schnittlauch' als geschnittene Lauchpflanze."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'Schnittlauch' mit dem Bild von grünen, röhrenförmigen Blättern, die man klein schneidet und als Gewürz benutzt – das hilft beim Erinnern."
+      "text": "Das „g“ in „arpagic“ spricht man wie „dsch“."
     }
   ],
   "media": {

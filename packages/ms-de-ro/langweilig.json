@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-langweilig",
-  "parent": "ms-ro-plictisit-fe3c5b09@adfb24fc908c081c3918a0c96843438e",
+  "parent": "ms-ro-plictisitor-32be4baa@1fa657f8c89d48bd5e500d51d78aef3b",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
-    "etymology:greek",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,16 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "plictisit",
-    "definition": "Care descrie ceva neinteresant sau monoton, care provoacă plictiseală.",
-    "pronunciation": "/plik.tiˈsit/",
+    "headword": "plictisitor",
+    "definition": "care nu este deloc interesant",
+    "pronunciation": "/plik.ti.siˈtor/",
     "etymology": {
       "explanation": {
-        "sourceText": "„plictisit“ ist das Partizip von „a plictisi“, aus neugriechisch „plektikos“ (lästig).",
-        "targetText": "Adjectivul „plictisit” este participiul lui „a plictisi”, provenit din greaca modernă „plektikos” („supărător”)."
+        "sourceText": "„plictisitor“ ist im Rumänischen entstanden, aus „a plictisi“ (langweilen).",
+        "targetText": "Cuvântul „plictisitor“ s-a format în română din „a plictisi“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Weiblich „plictisitoare“. „Plictisit“ heißt „gelangweilt“."
   },
   "senses": [],
   "relatedWords": [
@@ -74,34 +75,22 @@
       "targetText": "Filmul a fost plictisitor."
     },
     {
-      "sourceText": "Mir ist langweilig.",
-      "targetText": "Mă plictisesc."
-    },
-    {
       "sourceText": "Das Buch ist langweilig zu lesen.",
       "targetText": "Cartea este plictisitoare de citit."
     },
     {
-      "sourceText": "Eine langweilige Vorlesung.",
-      "targetText": "O prelegere plictisitoare."
+      "sourceText": "Mir ist langweilig.",
+      "targetText": "Mă plictisesc."
+    },
+    {
+      "sourceText": "Das ist mir zu langweilig.",
+      "targetText": "Este prea plictisitor pentru mine."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'plictisit' klingt wie 'Plickt' + 'isit' – stell dir vor, jemand 'pickt' dich ständig, bis dir langweilig wird."
-    },
-    {
-      "lang": "de",
-      "text": "Das Verb 'a plictisi' kommt aus dem Slawischen – merke dir die fremde Herkunft, um das Wort besser zu behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du sitzt in der Schule und alles ist so monoton, dass du 'plictisit' wirst – so merkst du dir die Bedeutung."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'langweilig' mit 'plictisit' durch das Bild, dass etwas dich 'stört' und deshalb langweilig ist."
+      "text": "„Plictisitor“ ist, was langweilt. „Plictisit“ ist, wer sich langweilt."
     }
   ],
   "media": {

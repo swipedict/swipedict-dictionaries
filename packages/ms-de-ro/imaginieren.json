@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-imaginieren",
-  "parent": "ms-ro-a-imagina-7a4d80a2@371a8eb90c8404d38e279bc05b832ef2",
+  "parent": "ms-ro-a-si-imagina-150666e8@d8ae9e756cd4c966031bbb5df068ff7f",
   "part_of_speech": "verb",
   "tags": [
     "level:b2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a imagina",
-    "definition": "a crea ceva în imaginație sau a-și închipui ceva",
-    "pronunciation": "/a imaˈʒina/",
+    "headword": "a-și imagina",
+    "definition": "a-și închipui ceva",
+    "pronunciation": "/a.ʃi i.ma.d͡ʒiˈna/",
     "etymology": {
       "explanation": {
-        "sourceText": "„A imagina“ stammt vom lateinischen „imaginari“ ab und bedeutet „vorstellen“ oder „sich etwas ausdenken“. Ins Rumänische kam das Wort über das Französische, aus „imaginer“.",
-        "targetText": "Verbul „a imagina“ provine din latină, „imaginari“, și înseamnă „a imagina“ sau „a crea în minte“. Cuvântul a intrat în română pe filieră franceză, din „imaginer”."
+        "sourceText": "„a imagina“ kommt vom französischen „imaginer“.",
+        "targetText": "Verbul „a imagina“ provine din francezul „imaginer“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a), oft verwendet bei der Beschreibung von Fantasievorstellungen und kreativen Ideen."
+    "additional": "Konjugation: „îmi imaginez, îți imaginezi, își imaginează“."
   },
   "relatedWords": [
     {
@@ -63,74 +63,30 @@
       "targetText": "imaginație"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Realität",
-      "targetText": "a concretiza"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich imaginiere eine neue Welt.",
-      "targetText": "Eu imaginez o lume nouă."
-    },
-    {
-      "sourceText": "Imaginerst du die Zukunft?",
-      "targetText": "Imagini viitorul?"
+      "targetText": "Îmi imaginez o lume nouă."
     },
     {
       "sourceText": "Er imaginiert eine Geschichte.",
-      "targetText": "El imaginează o poveste."
+      "targetText": "El își imaginează o poveste."
     },
     {
-      "sourceText": "Wir imaginieren zusammen.",
-      "targetText": "Noi imaginăm împreună."
-    },
-    {
-      "sourceText": "Imaginierst ihr die Räumlichkeiten?",
-      "targetText": "Imaginați-vă spațiile?"
-    },
-    {
-      "sourceText": "Sie imaginieren ihre Wünsche.",
-      "targetText": "Ei imaginează dorințele lor."
-    },
-    {
-      "sourceText": "Ich habe meine Träume imaginiert.",
-      "targetText": "Am imaginat visele mele."
-    },
-    {
-      "sourceText": "Sie imaginierte einen spannenden Plot.",
-      "targetText": "Ea imagina un plot interesant."
-    },
-    {
-      "sourceText": "Ich werde meine Ideen imaginieren.",
-      "targetText": "Voi imagina ideile mele."
-    },
-    {
-      "sourceText": "Ich würde es imaginieren, wenn ich die Zeit hätte.",
-      "targetText": "Aș imagina dacă aș avea timp."
-    },
-    {
-      "sourceText": "Imaginier deine Träume!",
-      "targetText": "Imaginează-ți visele!"
+      "sourceText": "Sie imaginiert die Zukunft.",
+      "targetText": "Ea își imaginează viitorul."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a imagina“ klingt fast gleich wie das deutsche „imaginieren“ – so kannst du es dir leicht merken."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir lebendige Bilder vor, wenn du „a imagina“ hörst – das macht das Wort einprägsam."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „a imagina“ mit deinen eigenen Träumen und Vorstellungen, um die Bedeutung zu verankern."
+      "text": "„Imaginează-ți!“ heißt „Stell dir vor!“."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-glas",
-  "parent": "ms-ro-sticla-6cd82022@b9da5dca978a318d5705e7a2c1386afe",
+  "parent": "ms-ro-pahar-6d8e3cfe@4d1ad103e969202f2765739a7dafc8d1",
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
-    "etymology:slavic",
+    "etymology:hungarian",
     "topic:objects-clothing",
     "register:neutral",
     "property:concrete"
@@ -14,19 +14,19 @@
   "metadata": {
     "author": "mschwehl",
     "source": "Etymological Dictionaries, Linguistic Analysis",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Glas",
     "genus": "neuter",
-    "definition": "Ein Behälter aus Glas, oft für das Trinken oder Aufbewahren von Flüssigkeiten.",
+    "definition": "Ein Gefäß aus Glas, aus dem man trinkt.",
     "pronunciation": "/ɡlaːs/",
     "etymology": {
       "explanation": {
         "sourceText": "Das Wort „Glas“ stammt vom althochdeutschen „glas“, was „Durchsicht“ oder „transparente Substanz“ bedeutet. Es wird auch mit „glitta“ verbunden, was „glänzen“ oder „scheinen“ bedeutet.",
-        "targetText": "Cuvântul românesc „sticlă“ provine din latinescul „vitrum“, care înseamnă „sticlă“ sau „material transparent“."
+        "targetText": "Cuvântul german „Glas“ provine din vechea germană de sus, de la „glas“."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -34,51 +34,20 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "sticlă",
-    "genus": "feminine",
-    "definition": "Un recipient din sticlă, adesea folosit pentru a bea sau a păstra lichide.",
-    "pronunciation": "/ˈstɪklə/",
+    "headword": "pahar",
+    "genus": "neuter",
+    "definition": "vas din care se bea",
+    "pronunciation": "/paˈhar/",
     "etymology": {
       "explanation": {
-        "sourceText": "„sticlă“ stammt aus altkirchenslawisch „stĭklo“ (Glas).",
-        "targetText": "Substantivul „sticlă” provine din slavona veche „stĭklo”."
+        "sourceText": "„pahar“ kommt vom ungarischen „pohár“.",
+        "targetText": "Cuvântul „pahar“ provine din maghiarul „pohár“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Sticlă este folosită adesea pentru a crea obiecte decorative și recipiente pentru băuturi."
+    "additional": "Mehrzahl „pahare“. Das Material Glas heißt „sticlă“, ebenso die Flasche."
   },
-  "senses": [
-    {
-      "gloss": "Glas (Behälter)",
-      "explanation": {
-        "sourceText": "In der Bedeutung als Behälter für Flüssigkeiten.",
-        "targetText": "În sensul de recipient pentru lichide."
-      },
-      "examples": [
-        {
-          "sourceText": "Das Glas auf dem Tisch ist sehr leicht.",
-          "targetText": "Sticla de pe masă este foarte ușoară."
-        },
-        {
-          "sourceText": "Ich habe ein Glas Wasser getrunken.",
-          "targetText": "Am băut un pahar cu apă."
-        }
-      ]
-    },
-    {
-      "gloss": "Sitzbank (Bank)",
-      "explanation": {
-        "sourceText": "Auch in dem Kontext als Sitzbank im Park.",
-        "targetText": "De asemenea, în contextul unei bănci pentru șezut în parc."
-      },
-      "examples": [
-        {
-          "sourceText": "Setzen wir uns auf die Bank.",
-          "targetText": "Să ne așezăm pe bancă."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Becher",
@@ -97,54 +66,29 @@
       "targetText": "sticlărie"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Keramik",
-      "targetText": "porțelan"
-    }
-  ],
+  "antonyms": [],
   "examples": [
-    {
-      "sourceText": "Das Glas auf dem Tisch ist sehr leicht.",
-      "targetText": "Sticla de pe masă este foarte ușoară."
-    },
     {
       "sourceText": "Ich habe ein Glas Wasser getrunken.",
       "targetText": "Am băut un pahar cu apă."
     },
     {
+      "sourceText": "Das Glas auf dem Tisch ist sehr leicht.",
+      "targetText": "Paharul de pe masă este foarte ușor."
+    },
+    {
       "sourceText": "Das Glas ist zerbrochen.",
-      "targetText": "Sticla s-a spart."
+      "targetText": "Paharul s-a spart."
     },
     {
-      "sourceText": "Glas kann recycelt werden.",
-      "targetText": "Sticla poate fi reciclată."
-    },
-    {
-      "sourceText": "Er hat eine Sammlung von Glasbehältern.",
-      "targetText": "El are o colecție de recipiente din sticlă."
-    },
-    {
-      "sourceText": "Die Gläser sind für die Gäste vorbereitet.",
-      "targetText": "Paharele sunt pregătite pentru oaspeți."
+      "sourceText": "Noch ein Glas Wein, bitte!",
+      "targetText": "Încă un pahar cu vin, vă rog!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Glas“ und „sticlă“ sind beide transparente Behälter – stelle dir ein Glas Wasser vor, um das rumänische Wort zu behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass „sticlă“ oft für Trinkgefäße verwendet wird, genau wie „Glas“ im Deutschen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „sticlă“ mit dem Wort „Fenster“ (fereastră), da beide aus Glas sind."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere ein zerbrochenes Glas – so bleibt dir „sticlă“ gut im Gedächtnis."
+      "text": "Im Restaurant: „Un pahar cu apă, vă rog!“ (Ein Glas Wasser, bitte!)"
     }
   ],
   "media": {

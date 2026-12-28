@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-auffallen",
-  "parent": "ms-ro-a-cadea-in-ochi-50466a70@2e7d0dec9503f9f79487986e9500705f",
+  "parent": "ms-ro-a-iesi-in-evidenta-96398141@c40ddbe0237c1824f5b05b2640b5962d",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:internal",
+    "etymology:french",
     "topic:concepts-abstract",
     "register:neutral",
     "property:state"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,53 +33,26 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a cădea în ochi",
-    "definition": "a atrage atenția sau a ieși în evidență",
-    "pronunciation": "/a kɨˈdea ɨn ˈoʊ̯tʃ/",
+    "headword": "a ieși în evidență",
+    "definition": "a atrage atenția",
+    "pronunciation": "/a jeˈʃi ɨn e.viˈden.t͡sə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der Ausdruck „a cădea în ochi“ stammt aus der wörtlichen Bedeutung „in den Augen fallen“ und beschreibt, dass etwas auffällig oder bemerkenswert ist.",
-        "targetText": "Expresia „a cădea în ochi“ provine din sensul literal „a cădea în ochi“ și descrie ceva ce atrage atenția sau este remarcabil."
+        "sourceText": "„evidență“ kommt vom französischen „évidence“.",
+        "targetText": "Cuvântul „evidență“ provine din francezul „évidence“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Dieser Ausdruck wird oft verwendet, um zu beschreiben, dass jemand oder etwas positiv oder negativ ins Auge fällt."
+    "additional": "„Mir fällt auf, dass …“ heißt „observ că …“."
   },
-  "senses": [
-    {
-      "gloss": "auffallen (aufmerksam machen)",
-      "explanation": {
-        "sourceText": "'A cădea în ochi' wird verwendet, um auf Aufmerksamkeit hinzuweisen.",
-        "targetText": "„A cădea în ochi“ este folosit pentru a indica atragerea atenției."
-      },
-      "examples": [
-        {
-          "sourceText": "Das Bild fällt sofort auf.",
-          "targetText": "Această imagine cade imediat în ochi."
-        }
-      ]
-    },
-    {
-      "gloss": "auffällig sein",
-      "explanation": {
-        "sourceText": "Bezieht sich auf etwas, das markant ist.",
-        "targetText": "Se referă la ceva care este remarcabil sau evident."
-      },
-      "examples": [
-        {
-          "sourceText": "Seine Kleidung ist auffällig.",
-          "targetText": "Îmbrăcămintea lui este căzătoare în ochi."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Aufmerksamkeit",
       "targetText": "atenție"
     },
     {
-      "sourceText": "Bemerken",
+      "sourceText": "bemerken",
       "targetText": "a observa"
     },
     {
@@ -87,38 +60,38 @@
       "targetText": "impresie"
     },
     {
-      "sourceText": "Hervorheben",
+      "sourceText": "hervorheben",
       "targetText": "a evidenția"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "untergehen",
-      "targetText": "a dispărea"
+      "sourceText": "nicht auffallen",
+      "targetText": "a trece neobservat"
     }
   ],
   "examples": [
     {
-      "sourceText": "Es fällt mir auf, dass du anders bist.",
-      "targetText": "Îmi cade în ochi că ești diferit."
+      "sourceText": "Das neue Design fällt sofort auf.",
+      "targetText": "Noul design iese imediat în evidență."
     },
     {
-      "sourceText": "Das neue Design hat sofort aufgefallen.",
-      "targetText": "Noul design a căzut imediat în ochi."
+      "sourceText": "Mit dieser Jacke fällst du auf.",
+      "targetText": "Cu jacheta asta ieși în evidență."
     },
     {
-      "sourceText": "Es wird auffallen, wenn du so weitermachst.",
-      "targetText": "Va cădea în ochi dacă continui așa."
+      "sourceText": "Sie will nicht auffallen.",
+      "targetText": "Ea nu vrea să iasă în evidență."
+    },
+    {
+      "sourceText": "Mir fällt auf, dass du müde bist.",
+      "targetText": "Observ că ești obosit."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an „auffallen“ wie an etwas, das dir wirklich ins Auge springt – sei es positiv oder negativ!"
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde das Bild von etwas Auffälligem mit „cărți căzând în ochi“, um dir die Bedeutung einzuprägen."
+      "text": "„A ieși“ heißt „herausgehen“: Wer auffällt, tritt aus der Menge heraus."
     }
   ],
   "media": {

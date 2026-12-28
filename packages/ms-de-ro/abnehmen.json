@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-abnehmen",
-  "parent": "ms-ro-a-pierde-4e1ade56@f2f26d33be270a6288944e786a72fc78",
+  "parent": "ms-ro-a-slabi-038b1496@8446f00538a17cd193c1c269d8570248",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:body-health",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -29,37 +29,23 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regular verb. Much used in contexts of weight loss or to remove something."
+    "additional": "Unregelmäßig: „ich nehme ab, du nimmst ab, ich habe abgenommen“."
   },
   "target": {
     "lang": "ro",
-    "headword": "a pierde",
-    "definition": "a pierde în greutate sau a deveni mai suplu",
-    "pronunciation": "/a ˈpjeɾ.de/",
+    "headword": "a slăbi",
+    "definition": "a pierde din greutate",
+    "pronunciation": "/a sləˈbi/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a pierde“ stammt vom lateinischen „perdere“ ab, was „verlieren“ bedeutet. Es ist verwandt mit dem deutschen Wort „verlieren“.",
-        "targetText": "Verbul românesc „a pierde“ provine din latinescul „perdere“, care înseamnă „a pierde“ și este înrudit cu verbul german „verlieren“."
+        "sourceText": "„a slăbi“ ist im Rumänischen entstanden, aus „slab“ (dünn, schwach).",
+        "targetText": "Verbul „a slăbi“ s-a format în română din „slab“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 2. Konjugation. Oft benutzt im Zusammenhang mit Gewichtsverlust oder dem Verlust von Objekten."
+    "additional": "Konjugation: „slăbesc, slăbești, slăbește“. Das Gegenteil ist „a se îngrășa“ (zunehmen)."
   },
-  "senses": [
-    {
-      "gloss": "Abladen (Gewicht verlieren)",
-      "explanation": {
-        "sourceText": "Im Kontext des Gewichtsverlusts.",
-        "targetText": "În contextul pierderii în greutate."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich möchte abnehmen und fit bleiben.",
-          "targetText": "Vreau să pierd în greutate și să rămân în formă."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Diät",
@@ -67,7 +53,7 @@
     },
     {
       "sourceText": "Ernährung",
-      "targetText": "nutriție"
+      "targetText": "alimentație"
     },
     {
       "sourceText": "Gewicht",
@@ -81,67 +67,31 @@
   "antonyms": [
     {
       "sourceText": "zunehmen",
-      "targetText": "a câștiga în greutate"
+      "targetText": "a se îngrășa"
     }
   ],
   "examples": [
     {
-      "sourceText": "Ich nehme 5 Kilogramm ab.",
-      "targetText": "Pierd 5 kilograme."
-    },
-    {
-      "sourceText": "Nimmst du auch ab?",
-      "targetText": "Pierzi și tu?"
+      "sourceText": "Ich habe fünf Kilo abgenommen.",
+      "targetText": "Am slăbit cinci kilograme."
     },
     {
       "sourceText": "Er nimmt schnell ab.",
-      "targetText": "El pierde repede."
+      "targetText": "El slăbește repede."
     },
     {
-      "sourceText": "Wir nehmen immer mehr ab.",
-      "targetText": "Noi pierdem tot mai mult."
+      "sourceText": "Nimmst du gerade ab?",
+      "targetText": "Slăbești?"
     },
     {
-      "sourceText": "Nehmt ihr Medikamente ab?",
-      "targetText": "Pireți medicamente?"
-    },
-    {
-      "sourceText": "Sie (Pl.) nehmen ihr Gepäck ab.",
-      "targetText": "Ei își pierd bagajele."
-    },
-    {
-      "sourceText": "Ich habe 2 Kilogramm abgenommen.",
-      "targetText": "Am pierdut 2 kilograme."
-    },
-    {
-      "sourceText": "Sie nahm jeden Monat ab.",
-      "targetText": "Ea pierdea fiecare lună."
-    },
-    {
-      "sourceText": "Ich werde abnehmen.",
-      "targetText": "Voi pierde."
-    },
-    {
-      "sourceText": "Ich würde abnehmen, wenn ich mehr trainieren würde.",
-      "targetText": "Aș pierde dacă aș antrena mai mult."
-    },
-    {
-      "sourceText": "Nimm ab!",
-      "targetText": "Pierde!"
+      "sourceText": "Sie will bis zum Sommer abnehmen.",
+      "targetText": "Vrea să slăbească până la vară."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Abnehmen“ und „a pierde“ sind Kognaten, die beide das Verlieren ausdrücken – das erleichtert das Lernen."
-    },
-    {
-      "lang": "de",
-      "text": "Denk an die Eselsbrücke: „Ich verliere Gewicht“ = „Eu pierd greutate“ – so merkst du „a pierde“ als „abnehmen“."
-    },
-    {
-      "lang": "de",
-      "text": "Erstelle eine Liste mit Dingen, die man „verliert“ oder „abnimmt“, um die Bedeutung spielerisch zu verinnerlichen."
+      "text": "In „a slăbi“ steckt „slab“ (dünn): Wer abnimmt, wird „slab“."
     }
   ],
   "media": {

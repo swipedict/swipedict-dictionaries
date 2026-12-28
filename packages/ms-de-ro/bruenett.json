@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-bruenett",
-  "parent": "ms-ro-satena-f97f859e@258c723e2612923add524a70e645a2fc",
+  "parent": "ms-ro-saten-8a5649cb@84c0286990539ebe32d2ca558d9f47f9",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,16 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "șatenă",
-    "definition": "Frau mit braunen Haaren.",
-    "pronunciation": "/ʃaˈte.nə/",
+    "headword": "șaten",
+    "definition": "cu părul castaniu",
+    "pronunciation": "/ʃaˈten/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „șatenă“ stammt vom französischen 'châtain' ab, das 'kastanienbraun' bedeutet, und hat seine Wurzeln im lateinischen 'castanea' für Kastanie.",
-        "targetText": "Cuvântul românesc „șatenă” provine din francezul 'châtain', care înseamnă 'castaniu', având originea în latinul 'castanea' (castan)."
+        "sourceText": "„șaten“ kommt vom französischen „châtain“ (kastanienbraun).",
+        "targetText": "Cuvântul „șaten“ provine din francezul „châtain“, care înseamnă „castaniu“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Für Frauen „șatenă“, Mehrzahl „șateni, șatene“. Dunkler ist „brunet“."
   },
   "senses": [],
   "relatedWords": [
@@ -70,8 +71,12 @@
   ],
   "examples": [
     {
-      "sourceText": "Sie ist eine hübsche Brünett mit langen Haaren.",
-      "targetText": "Ea este o șatenă frumoasă cu părul lung."
+      "sourceText": "Er ist brünett.",
+      "targetText": "El este șaten."
+    },
+    {
+      "sourceText": "Meine Schwester ist brünett.",
+      "targetText": "Sora mea este șatenă."
     },
     {
       "sourceText": "Brünette Frauen haben oft braune Augen.",
@@ -80,28 +85,12 @@
     {
       "sourceText": "Ich bevorzuge brünette Haare.",
       "targetText": "Prefer părul șaten."
-    },
-    {
-      "sourceText": "Die Schauspielerin ist brünett und sehr bekannt.",
-      "targetText": "Actrița este șatenă și foarte cunoscută."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'șatenă' klingt wie 'schatten' auf Deutsch, was an die dunklere Haarfarbe erinnert."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'brünett' kommt vom französischen 'brunette' – denk an 'braun' und die italienische Herkunft 'bruno'."
-    },
-    {
-      "lang": "de",
-      "text": "Die Verbindung zu Kastanien (lat. 'castanea') hilft, sich 'șatenă' als braun vorzustellen."
-    },
-    {
-      "lang": "de",
-      "text": "Merke: 'brünett' beschreibt braune Haare, ähnlich wie 'șatenă' im Rumänischen, beide sind Farbbezeichnungen."
+      "text": "„Șaten“ steht nur für Haare. Braune Dinge sind „maro“."
     }
   ],
   "media": {

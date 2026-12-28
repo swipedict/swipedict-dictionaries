@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-fahrradhelm",
-  "parent": "ms-ro-casca-de-bicicleta-c76e9ec9@0c7e597ce13809b9c0bb2fb4d49a98e0",
+  "parent": "ms-ro-casca-de-bicicleta-a8798517@6b03c9e22b10bcb4d4b4bda4447c46c8",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,16 +33,16 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "casca de bicicletă",
+    "headword": "cască de bicicletă",
     "genus": "feminine",
     "definition": "O cască de protecție purtată în timpul mersului pe bicicletă pentru a proteja capul de răni.",
-    "pronunciation": "/ˈkaska de bi.tsi.kleˈte/",
+    "pronunciation": "/ˈkas.kə de bi.t͡ʃiˈkle.tə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „cască“ stammt vom lateinischen 'cassis' ab, was ursprünglich einen Helm oder Schutzhelm bezeichnete. „Bicicletă“ kommt aus dem französischen 'bicyclette', das wiederum aus dem italienischen 'bicicletta' stammt, zusammengesetzt aus 'bi-' (zwei) und 'cicletta' (Rad).",
-        "targetText": "Cuvântul românesc „cască” provine din latină, din 'cassis', care desemna inițial o cască sau un coif de protecție. „Bicicletă” provine din franceza 'bicyclette', la rândul său din italiană 'bicicletta', compus din 'bi-' (doi) și 'cicletta' (roată)."
+        "sourceText": "„cască“ kommt vom französischen „casque“ (Helm).",
+        "targetText": "Cuvântul „cască“ provine din francezul „casque“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     }
   },
   "senses": [],
@@ -68,7 +68,7 @@
   "examples": [
     {
       "sourceText": "Beim Fahrradfahren sollte man immer einen Fahrradhelm tragen.",
-      "targetText": "La mersul cu bicicleta trebuie să porți întotdeauna casca de bicicletă."
+      "targetText": "Când mergi cu bicicleta, trebuie să porți mereu casca de bicicletă."
     },
     {
       "sourceText": "Der Fahrradhelm schützt den Kopf bei einem Sturz.",

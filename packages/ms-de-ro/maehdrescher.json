@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-maehdrescher",
-  "parent": "ms-ro-combine-afbd9bac@6b448a506cce4a6171822050627cce33",
+  "parent": "ms-ro-combina-554f6caf@48781c96142b3e29f5bdc638d01c994d",
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:english",
     "topic:work-education",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,23 +33,24 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "combine",
-    "genus": "masculine",
-    "definition": "Mașină agricolă care taie, treieră și curăță cerealele.",
-    "pronunciation": "/komˈbajn/",
+    "headword": "combină",
+    "genus": "feminine",
+    "definition": "mașină agricolă care taie și treieră cereale",
+    "pronunciation": "/komˈbi.nə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „combine“ stammt aus dem Französischen 'combine', das wiederum vom lateinischen 'combinare' kommt, was 'zusammenfügen' bedeutet, passend zur Funktion der Maschine, mehrere Arbeitsschritte zu vereinen.",
-        "targetText": "Cuvântul românesc „combine” provine din franceza 'combine', care la rândul său derivă din latină 'combinare', însemnând 'a uni', reflectând funcția mașinii de a combina mai multe operații agricole."
+        "sourceText": "„combină“ kommt vom englischen „combine“.",
+        "targetText": "Cuvântul „combină“ provine din englezescul „combine“."
       },
-      "source": "Dicționare etimologice românești"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „combine“. Genauer „combină agricolă“."
   },
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Dreschen",
-      "targetText": "treierat"
+      "sourceText": "dreschen",
+      "targetText": "a treiera"
     },
     {
       "sourceText": "Ernte",
@@ -57,7 +58,7 @@
     },
     {
       "sourceText": "Getreide",
-      "targetText": "cereală"
+      "targetText": "cereale"
     },
     {
       "sourceText": "Traktor",
@@ -68,37 +69,21 @@
   "examples": [
     {
       "sourceText": "Der Mähdrescher arbeitet auf dem Feld.",
-      "targetText": "Combinele lucrează pe câmp."
+      "targetText": "Combina lucrează pe câmp."
     },
     {
       "sourceText": "Mit dem Mähdrescher kann man schnell ernten.",
-      "targetText": "Cu combinele poți recolta rapid."
+      "targetText": "Cu combina poți recolta rapid."
     },
     {
       "sourceText": "Der Bauer repariert den Mähdrescher.",
       "targetText": "Fermierul repară combina."
-    },
-    {
-      "sourceText": "Der Mähdrescher ist eine wichtige Maschine in der Landwirtschaft.",
-      "targetText": "Combinele este o mașină importantă în agricultură."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort „Mähdrescher“ setzt sich aus „mähen“ und „dreschen“ zusammen – zwei Arbeitsschritte, die die „combine“ im Rumänischen vereint."
-    },
-    {
-      "lang": "de",
-      "text": "Das französische „combine“ stammt vom lateinischen „combinare“ – ‚zusammenfügen‘ – genau wie die Maschine mehrere Funktionen vereint."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „combine“ klingt wie das englische „combine“ und bedeutet auch „kombinieren“, was die Funktion der Maschine gut beschreibt."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie die Maschine mehrere Arbeitsschritte „kombiniert“ – so merkst du dir das Wort „combine“."
+      "text": "Eine „combină“ kombiniert Mähen und Dreschen in einer Maschine."
     }
   ],
   "media": {

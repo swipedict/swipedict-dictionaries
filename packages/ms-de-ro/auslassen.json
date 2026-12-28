@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-auslassen",
-  "parent": "ms-ro-a-lasa-deoparte-f68a1840@d5b60871f2dad08f67e62734de683c9a",
+  "parent": "ms-ro-a-omite-7c5d1148@8956f6ed520ccdc4eadd55ab0b7ac5cb",
   "part_of_speech": "verb",
   "tags": [
     "level:b2",
-    "etymology:internal",
+    "etymology:latin",
     "topic:actions-verbs",
     "register:neutral",
     "property:action"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "auslassen",
-    "definition": "etwas absichtlich nicht tun oder nicht berücksichtigen",
+    "definition": "etwas weglassen oder überspringen",
     "pronunciation": "/ˈaʊsˌlasn̩/",
     "etymology": {
       "explanation": {
@@ -29,66 +29,39 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Wird in verschiedenen Kontexten verwendet, z.B. um zu beschreiben, dass man etwas weglässt oder nicht daran teilnimmt."
+    "additional": "Unregelmäßig: „ich lasse aus, du lässt aus, ich habe ausgelassen“."
   },
   "target": {
     "lang": "ro",
-    "headword": "a lăsa deoparte",
-    "definition": "a nu face ceva intenționat sau a nu lua în considerare",
-    "pronunciation": "/a ləˈsa de.oˈparte/",
+    "headword": "a omite",
+    "definition": "a lăsa ceva la o parte, a nu lua în seamă",
+    "pronunciation": "/a oˈmi.te/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der Ausdruck „a lăsa deoparte“ bedeutet, etwas bewusst beiseitezulassen. Das Verb „a lăsa“ stammt vom lateinischen „laxare“, was „lassen“ oder „locker machen“ bedeutet.",
-        "targetText": "Expresia română „a lăsa deoparte“ înseamnă a exclude ceva intenționat, derivată din lat. „laxare“ (a lăsa)."
+        "sourceText": "„a omite“ kommt vom lateinischen „omittere“ (weglassen).",
+        "targetText": "Verbul „a omite“ provine din latinescul „omittere“, care înseamnă „a lăsa la o parte“."
       },
-      "source": "AI, Wiktionary, Etymological Dictionaries"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb. Wird verwendet, um z.B. etwas zu ignorieren oder nicht zu beachten."
+    "additional": "Partizip „omis“. In der Umgangssprache oft „a sări peste“ (überspringen)."
   },
-  "senses": [
-    {
-      "gloss": "ein Kapitel auslassen",
-      "explanation": {
-        "sourceText": "Das bezieht sich auf das Auslassen eines Abschnitts in einem Buch oder einer Geschichte.",
-        "targetText": "Se referă la omiterea unui capitol dintr-o carte sau poveste."
-      },
-      "examples": [
-        {
-          "sourceText": "Wir lassen das letzte Kapitel aus.",
-          "targetText": "Noi lăsăm ultimul capitol deoparte."
-        }
-      ]
-    },
-    {
-      "gloss": "einen Teil auslassen",
-      "explanation": {
-        "sourceText": "Das bedeutet, dass man absichtlich etwas weglässt.",
-        "targetText": "Înseamnă a omite intenționat o parte."
-      },
-      "examples": [
-        {
-          "sourceText": "Mein Lehrer hat viele Themen ausgelassen.",
-          "targetText": "Profesorul meu a lăsat deoparte multe teme."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
-    {
-      "sourceText": "annehmen",
-      "targetText": "a accepta"
-    },
-    {
-      "sourceText": "auslassen",
-      "targetText": "a lăsa deoparte"
-    },
     {
       "sourceText": "enthalten",
       "targetText": "a conține"
     },
     {
+      "sourceText": "überspringen",
+      "targetText": "a sări peste"
+    },
+    {
       "sourceText": "vergessen",
       "targetText": "a uita"
+    },
+    {
+      "sourceText": "weglassen",
+      "targetText": "a lăsa la o parte"
     }
   ],
   "antonyms": [
@@ -100,53 +73,25 @@
   "examples": [
     {
       "sourceText": "Ich lasse das Kapitel aus.",
-      "targetText": "Eu las capitolul deoparte."
+      "targetText": "Omit capitolul."
     },
     {
-      "sourceText": "Lässt du einen Teil des Rezepts aus?",
-      "targetText": "Lași o parte a rețetei deoparte?"
+      "sourceText": "Du hast ein Wort ausgelassen.",
+      "targetText": "Ai omis un cuvânt."
     },
     {
-      "sourceText": "Er lässt die letzten Schritte aus.",
-      "targetText": "El lasă ultimele etape deoparte."
+      "sourceText": "Er lässt nichts aus.",
+      "targetText": "El nu omite nimic."
     },
     {
-      "sourceText": "Wir lassen die unwichtigen Punkte aus.",
-      "targetText": "Noi lăsăm punctele neimportante deoparte."
-    },
-    {
-      "sourceText": "Lasst ihr die Details aus?",
-      "targetText": "Lăsați voi detaliile deoparte?"
-    },
-    {
-      "sourceText": "Sie lassen die unwichtigen Informationen aus.",
-      "targetText": "Ei lasă informațiile neimportante deoparte."
-    },
-    {
-      "sourceText": "Ich habe die Daten gestern ausgelassen.",
-      "targetText": "Am lăsat datele deoparte ieri."
-    },
-    {
-      "sourceText": "Ich werde die unwichtigen Fakten auslassen.",
-      "targetText": "Voi lăsa faptele neimportante deoparte."
-    },
-    {
-      "sourceText": "Lass das nicht aus!",
-      "targetText": "Nu lăsa asta deoparte!"
+      "sourceText": "Wir können diesen Schritt auslassen.",
+      "targetText": "Putem omite acest pas."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Auslassen“ bedeutet etwas bewusst wegzulassen – denke an „a lăsa deoparte“ als ‚etwas beiseitelegen‘, um die Bedeutung zu verankern."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „deoparte“ bedeutet ‚beiseite‘ – verbinde es mit dem deutschen ‚auslassen‘, um dir die Phrase besser zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, du legst ein Kapitel in einem Buch bewusst zur Seite – so merkst du dir „a lăsa deoparte“."
+      "text": "„A omite“ ist mit dem englischen „to omit“ verwandt."
     }
   ],
   "media": {

@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-bauernhof",
-  "parent": "ms-ro-ferma-613b8adb@f8637aec2dd3d17385d33bfe0dc801cf",
+  "parent": "ms-ro-ferma-ab43f189@b9a8b694b2bb3b22180d3e0afe238e98",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,18 +34,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "ferma",
+    "headword": "fermă",
     "genus": "feminine",
     "definition": "o exploatare agricolă unde se cresc animale și se cultivă plante",
-    "pronunciation": "/ˈfer.ma/",
+    "pronunciation": "/ˈfer.mə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „ferma“ stammt vom lateinischen „firma“ ab, was „fest“ oder „stabil“ bedeutet, und bezeichnet einen landwirtschaftlichen Betrieb. Ins Rumänische kam das Wort über das Französische, aus „ferme“.",
-        "targetText": "Cuvântul românesc „ferma“ provine din latinul „firma“, care înseamnă „solid“ sau „stabil“, desemnând o exploatare agricolă. Cuvântul a intrat în română pe filieră franceză, din „ferme”."
+        "sourceText": "„fermă“ kommt vom französischen „ferme“.",
+        "targetText": "Cuvântul „fermă“ provine din francezul „ferme“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Ferme sind der Schlüssel zur Nahrungsmittelproduktion in Rumänien."
+    "additional": "Mehrzahl „ferme“, mit Artikel „ferma“."
   },
   "senses": [
     {
@@ -102,7 +102,7 @@
   "examples": [
     {
       "sourceText": "Ich arbeite auf einem Bauernhof.",
-      "targetText": "Lucrez pe o fermă."
+      "targetText": "Lucrez la o fermă."
     },
     {
       "sourceText": "Der Bauernhof hat viele Tiere.",
@@ -110,7 +110,7 @@
     },
     {
       "sourceText": "Wir vermieten eine Wohnung auf dem Bauernhof.",
-      "targetText": "Îi închiriem un apartament pe fermă."
+      "targetText": "Închiriem un apartament la fermă."
     },
     {
       "sourceText": "Der Bauernhof liegt in der Nähe des Waldes.",
@@ -118,7 +118,7 @@
     },
     {
       "sourceText": "Die Ernte auf dem Bauernhof war gut.",
-      "targetText": "Recolta de pe fermă a fost bună."
+      "targetText": "Recolta fermei a fost bună."
     },
     {
       "sourceText": "Leute kaufen frische Produkte vom Bauernhof.",
@@ -128,19 +128,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „ferma“ klingt wie „Firma“ – stell dir eine stabile Firma vor, die Landwirtschaft betreibt!"
-    },
-    {
-      "lang": "de",
-      "text": "Nutze „ferma“ im Alltag, wenn du über Landwirtschaft oder frische Produkte sprichst."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir „ferma“ als eine kleine Welt vor, die dir alles über das Leben auf dem Land zeigt."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du an Bauernhof denkst, stell dir eine große Farm mit Tieren und Pflanzen vor – das hilft dir, „ferma“ zu merken."
+      "text": "„Fermă“ klingt wie das englische „farm“."
     }
   ],
   "media": {

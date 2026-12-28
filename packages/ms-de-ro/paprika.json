@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-paprika",
-  "parent": "ms-ro-paprika-71f2487f@a75f1d8067b37394c98717e1f5a80239",
+  "parent": "ms-ro-boia-14a53360@0488e37b90a3fe78c69968067e317d20",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Paprika",
     "genus": "feminine",
-    "definition": "Ein Gewürz oder Gemüse, das aus getrockneten und gemahlenen Paprikaschoten hergestellt wird, oft rot und mild bis scharf im Geschmack.",
+    "definition": "Ein rotes Gewürz aus getrockneten, gemahlenen Paprikaschoten.",
     "pronunciation": "/paˈpriːka/",
     "etymology": {
       "explanation": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "paprika",
-    "genus": "masculine",
-    "definition": "Un condiment sau legumă obținută din ardei uscat și măcinat, de obicei roșu, cu gust de la dulce la iute.",
-    "pronunciation": "/paˈprika/",
+    "headword": "boia",
+    "genus": "feminine",
+    "definition": "condiment roșu din ardei uscat și măcinat",
+    "pronunciation": "/boˈja/",
     "etymology": {
       "explanation": {
-        "sourceText": "Cuvântul românesc „paprika” provine din maghiară, care îl împrumută din sârbo-croată, cu influențe turcești, legat de termenul pentru piper.",
-        "targetText": "Das rumänische Wort „paprika” stammt aus dem Ungarischen, das es aus dem Serbisch-Kroatischen entlehnt hat, mit türkischem Einfluss, bezogen auf das Wort für Pfeffer."
+        "sourceText": "„boia“ kommt vom türkischen „boya“ (Farbe).",
+        "targetText": "Cuvântul „boia“ provine din turcescul „boya“, care înseamnă „culoare“."
       },
-      "source": "Dicționare etimologice, Analiză lingvistică"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Genauer „boia de ardei“. Das Gemüse heißt „ardei“ oder „ardei gras“."
   },
   "senses": [],
   "relatedWords": [
@@ -67,38 +68,22 @@
   "antonyms": [],
   "examples": [
     {
-      "sourceText": "Ich streue Paprika auf das Gericht, um ihm Farbe und Geschmack zu geben.",
-      "targetText": "Presar paprika pe mâncare pentru a-i da culoare și gust."
+      "sourceText": "Ich streue Paprika auf das Gericht.",
+      "targetText": "Presar boia pe mâncare."
     },
     {
-      "sourceText": "Paprika ist eine wichtige Zutat in vielen ungarischen Rezepten.",
-      "targetText": "Paprika este un ingredient important în multe rețete ungurești."
+      "sourceText": "Paprika gehört ins Gulasch.",
+      "targetText": "În gulaș se pune boia."
     },
     {
-      "sourceText": "Der Paprika kann süß oder scharf sein, je nach Sorte.",
-      "targetText": "Ardeiul paprika poate fi dulce sau iute, în funcție de soi."
-    },
-    {
-      "sourceText": "Frischer Paprika wird oft in Salaten verwendet.",
-      "targetText": "Ardeiul paprika proaspăt este adesea folosit în salate."
+      "sourceText": "Paprika gibt es süß und scharf.",
+      "targetText": "Există boia dulce și boia iute."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort 'Paprika' klingt fast gleich im Deutschen und Rumänischen – das macht es leicht zu merken!"
-    },
-    {
-      "lang": "de",
-      "text": "Im Rumänischen wird 'paprika' genauso ausgesprochen wie im Deutschen, also sprich es wie 'pa-pri-ka' aus, um es dir besser einzuprägen."
-    },
-    {
-      "lang": "de",
-      "text": "Paprika kommt aus dem Ungarischen, aber das Wort hat türkische Wurzeln – denk an die Gewürzstraße und die Reise des Wortes."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie die rote Farbe der Paprika wie ein 'P' für 'paprika' leuchtet – so merkst du dir das Wort und die Farbe."
+      "text": "„Boia“ ist das Gewürz, „ardei“ das Gemüse."
     }
   ],
   "media": {

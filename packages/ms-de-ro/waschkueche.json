@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-waschkueche",
-  "parent": "ms-ro-camara-de-spalat-41683468@f22516bd8454e196be84a7bb1cc7f4d4",
+  "parent": "ms-ro-spalatorie-f40eb62d@5bbe2cb4b12e9f4cde89793837d1dd54",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:home-living",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,73 +33,57 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "cămară de spălat",
+    "headword": "spălătorie",
     "genus": "feminine",
-    "definition": "O cameră din casă destinată special pentru spălarea hainelor și a textilelor.",
-    "pronunciation": "/kəˈmərə de spəˈlat/",
+    "definition": "încăpere în care se spală rufe",
+    "pronunciation": "/spə.lə.toˈri.e/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „cămară de spălat“ setzt sich aus „cămară“ (Kammer, Vorratsraum) und „de spălat“ (zum Waschen) zusammen. „Cămară“ stammt vom lateinischen 'camera' ab, was ‚Raum‘ oder ‚Kammer‘ bedeutet.",
-        "targetText": "Expresia românească „cămară de spălat“ este compusă din „cămară“ (cămară, spațiu de depozitare) și „de spălat“ (pentru spălat). „Cămară“ provine din latină, din cuvântul 'camera', care înseamnă 'cameră' sau 'spațiu'."
+        "sourceText": "„spălătorie“ ist im Rumänischen entstanden, aus „a spăla“ (waschen).",
+        "targetText": "Cuvântul „spălătorie“ s-a format în română din „a spăla“."
       },
-      "source": "Dicționare etimologice, Cercetări lingvistice"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Zusammensetzung aus Substantiv und Präpositionalphrase."
+    "additional": "Auch die Wäscherei heißt „spălătorie“, die Autowaschanlage „spălătorie auto“."
   },
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Hauswirtschaftsraum",
-      "targetText": "spațiu casnic"
-    },
-    {
-      "sourceText": "Küche",
-      "targetText": "bucătărie"
+      "sourceText": "Waschmaschine",
+      "targetText": "mașină de spălat"
     },
     {
       "sourceText": "Wäsche",
       "targetText": "rufe"
     },
     {
-      "sourceText": "Waschen",
+      "sourceText": "waschen",
       "targetText": "a spăla"
+    },
+    {
+      "sourceText": "Waschmittel",
+      "targetText": "detergent"
     }
   ],
   "antonyms": [],
   "examples": [
     {
       "sourceText": "Die Waschküche befindet sich im Keller des Hauses.",
-      "targetText": "Cămara de spălat se află în subsolul casei."
+      "targetText": "Spălătoria se află în subsolul casei."
     },
     {
       "sourceText": "In der Waschküche stehen Waschmaschine und Trockner.",
-      "targetText": "În cămara de spălat se află mașina de spălat și uscătorul."
+      "targetText": "În spălătorie se află mașina de spălat și uscătorul."
     },
     {
       "sourceText": "Wir bringen die schmutzige Wäsche in die Waschküche.",
-      "targetText": "Dușmănia murdară o ducem în cămara de spălat."
-    },
-    {
-      "sourceText": "Die Waschküche ist gut belüftet, um Feuchtigkeit zu vermeiden.",
-      "targetText": "Cămara de spălat este bine aerisită pentru a evita umezeala."
+      "targetText": "Ducem rufele murdare în spălătorie."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'cămară' klingt ähnlich wie 'Kammer' im Deutschen, beide bedeuten einen kleinen Raum – hier die 'Kammer zum Waschen'."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'spălat' kommt vom Verb 'a spăla' (waschen). So erkennst du leicht, dass 'cămară de spălat' ein Waschraum ist."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir die Kombination 'cămară de spălat' als 'Kammer zum Waschen', das hilft dir, die Bedeutung schnell zu erfassen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie du in der 'Küche' nicht kochst, sondern 'wäschst' – so merkst du dir, dass 'Waschküche' ein Raum zum Waschen ist."
+      "text": "In „spălătorie“ steckt „a spăla“ (waschen)."
     }
   ],
   "media": {

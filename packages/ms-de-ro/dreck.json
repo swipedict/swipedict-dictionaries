@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-dreck",
-  "parent": "ms-ro-noroi-021bcbce@d9adcb182ed69fba0541537c30605b60",
+  "parent": "ms-ro-murdarie-0d95c2e2@ce98e38fff607738516c67c5d8669244",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:nature-environment",
     "register:informal",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,31 +34,31 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "noroi",
-    "genus": "neuter",
-    "definition": "lucruri murdare sau în dezordine, în special Matsch oder Schlamm",
-    "pronunciation": "/noˈroj/",
+    "headword": "murdărie",
+    "genus": "feminine",
+    "definition": "lucruri murdare, lipsă de curățenie",
+    "pronunciation": "/mur.dəˈri.e/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „noroi“ stammt vom lateinischen „natura“ ab, das „Erde“ oder „Boden“ bedeutet; in diesem Kontext wird es oft für Schmutz oder Matsch verwendet.",
-        "targetText": "Cuvântul românesc „noroi“ derivă din latinescul „natura“, care înseamnă „natură“ sau „pământ“, fiind folosit pentru a desemna noroiul sau mâlul."
+        "sourceText": "„murdărie“ ist im Rumänischen entstanden, aus „murdar“ (schmutzig).",
+        "targetText": "Cuvântul „murdărie“ s-a format în română din „murdar“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Es kann auch die Bedeutung von „Schmutz“ und „Schmodder“ haben."
+    "additional": "Nasser Dreck, also Schlamm, heißt „noroi“."
   },
   "relatedWords": [
     {
-      "sourceText": "Ordnung",
-      "targetText": "ordine"
+      "sourceText": "Müll",
+      "targetText": "gunoi"
     },
     {
-      "sourceText": "Reinigen",
-      "targetText": "curăța"
+      "sourceText": "putzen",
+      "targetText": "a curăța"
     },
     {
-      "sourceText": "Schmutz",
-      "targetText": "murdărie"
+      "sourceText": "schmutzig",
+      "targetText": "murdar"
     },
     {
       "sourceText": "Unordnung",
@@ -68,55 +68,36 @@
   "antonyms": [
     {
       "sourceText": "Sauberkeit",
-      "targetText": "curațenie"
+      "targetText": "curățenie"
     }
   ],
   "examples": [
     {
-      "sourceText": "Nach dem Regen ist der Boden voller Dreck.",
-      "targetText": "După ploaie, solul este plin de noroi."
+      "sourceText": "Überall liegt Dreck.",
+      "targetText": "Peste tot este murdărie."
     },
     {
-      "sourceText": "Er hat seine Kleidung mit Dreck beschmutzt.",
-      "targetText": "S-a murdărit pe haine cu noroi."
+      "sourceText": "Wisch bitte den Dreck weg!",
+      "targetText": "Șterge, te rog, murdăria!"
     },
     {
       "sourceText": "Der Dreck auf der Straße ist unerträglich.",
-      "targetText": "Noroiul de pe stradă este insuportabil."
+      "targetText": "Murdăria de pe stradă este insuportabilă."
     },
     {
-      "sourceText": "Dreckige Hände sind ein Zeichen von harter Arbeit.",
-      "targetText": "Mâinile murdare sunt un semn al muncii grele."
-    },
-    {
-      "sourceText": "Er konnte den Dreck nicht mehr ertragen.",
-      "targetText": "Nu mai putea suporta noroiul."
-    },
-    {
-      "sourceText": "Der Hund rollte sich im Dreck.",
-      "targetText": "Câinele s-a rostogolit în noroi."
+      "sourceText": "Nach dem Regen ist der Boden voller Dreck.",
+      "targetText": "După ploaie, pe jos este plin de noroi."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das „no-“ am Anfang von „noroi“ erinnert an „nicht sauber“ – das hilft dir, die Bedeutung zu behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische „noroi“ klingt wie „No, Roy!“, stelle dir vor, wie du zu Roy sagst: „Nein, du bist schmutzig!“"
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere einen matschigen Weg voller „noroi“, um das Wort mit Schlamm und Schmutz zu verbinden."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du „noroi“ hörst, stell dir vor, wie du durch eine schlammige Pfütze watest."
+      "text": "„Murdar“ heißt „schmutzig“, „murdărie“ ist der Schmutz."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

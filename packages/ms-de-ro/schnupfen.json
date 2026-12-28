@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-schnupfen",
-  "parent": "ms-ro-raceala-ab31b278@c03b171251abab57edc664135cdf2971",
+  "parent": "ms-ro-guturai-40c67636@49e0600aad9e989079e74e3b8b8a9c48",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "răceală",
-    "genus": "feminine",
-    "definition": "O boală comună caracterizată prin inflamația mucoasei nazale și secreție abundentă, cauzând nas înfundat sau care curge.",
-    "pronunciation": "/rəˈt͡ʃe̯alə/",
+    "headword": "guturai",
+    "genus": "neuter",
+    "definition": "boală ușoară în care îți curge nasul",
+    "pronunciation": "/ɡu.tuˈraj/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „răceală“ stammt vom lateinischen Verb 'ragere' (kalt sein) ab, über die Entwicklung im Rumänischen mit dem Suffix '-eală', das eine Krankheit oder Zustand bezeichnet.",
-        "targetText": "Cuvântul românesc „răceală” derivă din verbul latin 'ragere' (a fi rece), prin dezvoltarea în limba română cu sufixul '-eală', care indică o boală sau o stare."
+        "sourceText": "„guturai“ kommt vom volkslateinischen „gutturalium“ (von „guttur“, Kehle).",
+        "targetText": "Cuvântul „guturai“ provine din latina populară, de la „gutturalium“."
       },
-      "source": "Dicționare etimologice, studii lingvistice"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "„Răceală“ ist die Erkältung."
   },
   "senses": [],
   "relatedWords": [
@@ -60,50 +61,29 @@
       "targetText": "nas"
     },
     {
-      "sourceText": "Schniefen",
-      "targetText": "a sughița"
+      "sourceText": "Taschentuch",
+      "targetText": "batistă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "gesund",
-      "targetText": "sănătos"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
-      "sourceText": "Ich habe Schnupfen und muss oft niesen.",
-      "targetText": "Am răceală și trebuie să strănut des."
+      "sourceText": "Ich habe Schnupfen.",
+      "targetText": "Am guturai."
     },
     {
-      "sourceText": "Bei Schnupfen hilft oft ein Taschentuch.",
-      "targetText": "La răceală ajută adesea un șervețel."
+      "sourceText": "Der Schnupfen dauert eine Woche.",
+      "targetText": "Guturaiul durează o săptămână."
     },
     {
-      "sourceText": "Schnupfen ist eine häufige Erkältungskrankheit im Winter.",
-      "targetText": "Răceala este o boală frecventă de sezon în timpul iernii."
-    },
-    {
-      "sourceText": "Er hat Schnupfen und fühlt sich schlapp.",
-      "targetText": "Are răceală și se simte obosit."
+      "sourceText": "Bei Schnupfen trinke ich viel Tee.",
+      "targetText": "Când am guturai, beau mult ceai."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das ‚-eală‘ am Ende von 'răceală' zeigt oft eine Krankheit oder Zustand an, ähnlich wie das deutsche '-ung' in 'Erkältung'."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort 'răceală' erinnert an 'rece' (kalt). Eine Erkältung kommt oft, wenn es kalt ist – so merkst du dir die Bedeutung."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie du bei einer Erkältung ständig 'schnupfst' – das Geräusch hilft dir, das Wort 'Schnupfen' mit der laufenden Nase zu verbinden."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde das Bild einer roten, laufenden Nase mit dem Wort 'răceală' – so bleibt es dir leichter im Gedächtnis."
+      "text": "„Guturai“ ist nur der Schnupfen. Kommt Husten dazu, sag „răceală“."
     }
   ],
   "media": {

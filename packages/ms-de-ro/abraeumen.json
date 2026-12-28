@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-abraeumen",
-  "parent": "ms-ro-a-curata-597f1881@60db617b263ce19c77e0a4dcf92112cc",
+  "parent": "ms-ro-a-strange-260ef575@c0c3fd15109dfc49d4fdcbfd7cd03438",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,46 +33,19 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a curăța",
-    "definition": "a elibera mese sau suprafețe de lucruri sau resturi de mâncare",
-    "pronunciation": "/a kuˈɾəzi.t͡sa/",
+    "headword": "a strânge",
+    "definition": "a lua lucrurile de pe masă și a face ordine",
+    "pronunciation": "/a ˈstrɨn.d͡ʒe/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a curăța“ stammt vom lateinischen „purificare“ ab, was „reinigen“ bedeutet, und wird für das Säubern oder Aufräumen verwendet.",
-        "targetText": "Verbul românesc „a curăța“ provine din latinescul „purificare“, care înseamnă „a curăța“ sau „a purifica“."
+        "sourceText": "„a strânge“ kommt vom lateinischen „stringere“ (zusammenziehen).",
+        "targetText": "Verbul „a strânge“ provine din latinescul „stringere“, care înseamnă „a trage împreună“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Es wird oft verwendet, um sowohl physische Ordnung als auch metaphorische Reinigung zu beschreiben."
+    "additional": "Konjugation: „strâng, strângi, strânge“, Partizip „strâns“. „A strânge masa“ heißt den Tisch abräumen, „a pune masa“ den Tisch decken."
   },
-  "senses": [
-    {
-      "gloss": "Küche aufräumen",
-      "explanation": {
-        "sourceText": "Wenn man sagt, die Küche abzuräumen, befreit man sie von Unordnung.",
-        "targetText": "Când spui să „rămuți bucătăria“, înseamnă să o cureți de dezordine."
-      },
-      "examples": [
-        {
-          "sourceText": "Räumst du die Küche ab?",
-          "targetText": "Curăți bucătăria?"
-        }
-      ]
-    },
-    {
-      "gloss": "Tisch abräumen",
-      "explanation": {
-        "sourceText": "Das bedeutet, den Tisch von Gegenständen zu befreien.",
-        "targetText": "Înseamnă a elibera masa de obiecte."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich räume den Tisch ab.",
-          "targetText": "Curăț masa."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Geschirr",
@@ -94,67 +67,31 @@
   "antonyms": [
     {
       "sourceText": "decken",
-      "targetText": "a acoperi"
+      "targetText": "a pune masa"
     }
   ],
   "examples": [
     {
       "sourceText": "Ich räume den Tisch ab.",
-      "targetText": "Curăț masa."
+      "targetText": "Strâng masa."
     },
     {
-      "sourceText": "Räumst du die Küche ab?",
-      "targetText": "Curăți bucătăria?"
+      "sourceText": "Räumst du bitte das Geschirr ab?",
+      "targetText": "Strângi, te rog, vasele?"
     },
     {
-      "sourceText": "Er räumt den Schreibtisch ab.",
-      "targetText": "El curăță biroul."
+      "sourceText": "Er räumt seinen Schreibtisch ab.",
+      "targetText": "El își strânge lucrurile de pe birou."
     },
     {
-      "sourceText": "Wir räumen die Wohnung ab.",
-      "targetText": "Noi curățăm apartamentul."
-    },
-    {
-      "sourceText": "Räumt ihr nach dem Essen ab?",
-      "targetText": "Curățați după masă?"
-    },
-    {
-      "sourceText": "Sie (Pl.) räumen die Zimmmer ab.",
-      "targetText": "Ei curăță camerele."
-    },
-    {
-      "sourceText": "Ich habe den Tisch abgeräumt.",
-      "targetText": "Am curățat masa."
-    },
-    {
-      "sourceText": "Sie räumte das Zimmer immer ab.",
-      "targetText": "Ea curăța mereu camera."
-    },
-    {
-      "sourceText": "Ich werde den Tisch abräumen.",
-      "targetText": "Voi curăța masa."
-    },
-    {
-      "sourceText": "Ich würde abräumen, wenn du mir hilfst.",
-      "targetText": "Aș curăța dacă mă ajuți."
-    },
-    {
-      "sourceText": "Räum ab!",
-      "targetText": "Curăță!"
+      "sourceText": "Nach dem Essen haben wir abgeräumt.",
+      "targetText": "După masă am strâns."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Abräumen“ und „a curăța“ hängen zusammen: Stell dir vor, du räumst den Tisch ab und machst ihn sauber – so merkst du „curăța“."
-    },
-    {
-      "lang": "de",
-      "text": "Mach eine kleine Aufräum-Challenge und sage dabei „Ich curăța masa“ – so verknüpfst du Wort und Handlung."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „a curăța“ mit einem sauberen Raum – je ordentlicher, desto besser fühlt man sich, und desto klarer bleibt das Wort im Gedächtnis."
+      "text": "„Strângi masa?“ heißt „Räumst du den Tisch ab?“."
     }
   ],
   "media": {

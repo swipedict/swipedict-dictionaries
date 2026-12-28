@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-urteil",
-  "parent": "ms-ro-judecata-ea323d55@d89bf918fe5c0a939972a4e958fddc87",
+  "parent": "ms-ro-sentinta-b1cd05f5@503ded471d8ba02bc927a8c048625635",
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:french",
     "topic:people-society",
     "register:neutral",
     "property:abstract"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "judecată",
+    "headword": "sentință",
     "genus": "feminine",
-    "definition": "O decizie formală sau o evaluare făcută de o instanță sau o autoritate, care apreciază un fapt și stabilește un rezultat.",
-    "pronunciation": "/dʒu.deˈkat͡sə/",
+    "definition": "hotărârea unui tribunal",
+    "pronunciation": "/senˈtin.t͡sə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „judecată“ stammt vom lateinischen Verb 'judicare' ab, das 'richten' oder 'urteilen' bedeutet. Es entwickelte sich im Rumänischen zu einem Substantiv, das die Handlung oder das Ergebnis des Urteilens bezeichnet.",
-        "targetText": "Cuvântul românesc „judecată” provine din verbul latin 'judicare', care înseamnă 'a judeca' sau 'a da o sentință'. În română, s-a dezvoltat ca substantiv care desemnează acțiunea sau rezultatul judecății."
+        "sourceText": "„sentință“ kommt vom französischen „sentence“.",
+        "targetText": "Cuvântul „sentință“ provine din francezul „sentence“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „sentințe“. Ein persönliches Urteil ist eine „părere“ oder „judecată“."
   },
   "senses": [],
   "relatedWords": [
@@ -73,37 +74,21 @@
   "examples": [
     {
       "sourceText": "Das Gericht hat ein Urteil gefällt.",
-      "targetText": "Instanța a dat o judecată."
+      "targetText": "Tribunalul a dat o sentință."
     },
     {
       "sourceText": "Das Urteil war zu seinen Gunsten.",
-      "targetText": "Judecata a fost în favoarea lui."
+      "targetText": "Sentința a fost în favoarea lui."
     },
     {
       "sourceText": "Er akzeptierte das Urteil ohne Widerspruch.",
-      "targetText": "El a acceptat judecata fără obiecții."
-    },
-    {
-      "sourceText": "Das Urteil wurde schriftlich verkündet.",
-      "targetText": "Judecata a fost pronunțată în scris."
+      "targetText": "El a acceptat sentința fără obiecții."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort „judecată“ erinnert an das deutsche Wort „Judikatur“, das sich auf richterliche Entscheidungen bezieht. Beide stammen vom lateinischen 'judicare'."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „judecată“ endet auf '-ată', eine typische Endung für rumänische Substantive, die von Verben abgeleitet sind, ähnlich wie „decizie“ von 'decide'."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass „judecată“ nicht nur das Urteil selbst, sondern auch den Prozess des Urteilens bezeichnen kann – ähnlich wie im Deutschen „Gerichtsurteil“."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, ein Richter „judiziert“ (urteilt) und daraus entsteht die „judecată“ – die Entscheidung oder das Urteil."
+      "text": "„Sentință“ ist mit dem englischen „sentence“ (Urteil) verwandt."
     }
   ],
   "media": {

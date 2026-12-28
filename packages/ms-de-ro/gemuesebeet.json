@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-gemuesebeet",
-  "parent": "ms-ro-rand-de-legume-1bd1889a@3d70974381643e77bc506ae0d7a5cff5",
+  "parent": "ms-ro-strat-de-legume-0c125af7@08fb9918df0cfcf527566ba80f276491",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:slavic",
+    "etymology:latin",
     "topic:nature-environment",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "rând de legume",
+    "headword": "strat de legume",
     "genus": "neuter",
-    "definition": "O parcelă delimitată de teren în care se cultivă legume.",
-    "pronunciation": "/rɨnd de leˈɡume/",
+    "definition": "bucată de grădină în care se cultivă legume",
+    "pronunciation": "/strat de leˈɡu.me/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der Ausdruck enthält „rând“ (aus slawisch „rendŭ“, Reihe) und „legume“ (aus dem Französischen).",
-        "targetText": "Termenul conține „rând”, împrumutat din slavă („rendŭ”), și „legume”, împrumutat din franceză."
+        "sourceText": "„strat“ kommt vom lateinischen „stratum“ (Decke, Schicht).",
+        "targetText": "Cuvântul „strat“ provine din latinescul „stratum“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "„Strat“ heißt „Schicht“ und im Garten „Beet“."
   },
   "senses": [],
   "relatedWords": [
@@ -52,53 +53,37 @@
       "targetText": "cultivare"
     },
     {
-      "sourceText": "Beet",
-      "targetText": "parcelă"
-    },
-    {
       "sourceText": "Garten",
       "targetText": "grădină"
     },
     {
       "sourceText": "Gemüse",
       "targetText": "legume"
+    },
+    {
+      "sourceText": "gießen",
+      "targetText": "a uda"
     }
   ],
   "antonyms": [],
   "examples": [
     {
       "sourceText": "Im Gemüsebeet wachsen Tomaten und Karotten.",
-      "targetText": "În rândul de legume cresc roșii și morcovi."
+      "targetText": "În stratul de legume cresc roșii și morcovi."
     },
     {
       "sourceText": "Das Gemüsebeet muss regelmäßig gegossen werden.",
-      "targetText": "Rândul de legume trebuie udat regulat."
+      "targetText": "Stratul de legume trebuie udat regulat."
     },
     {
       "sourceText": "Sie pflanzten neue Samen ins Gemüsebeet.",
-      "targetText": "Au plantat semințe noi în rândul de legume."
-    },
-    {
-      "sourceText": "Das Gemüsebeet liegt neben dem Haus.",
-      "targetText": "Rândul de legume se află lângă casă."
+      "targetText": "Au pus semințe noi în stratul de legume."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort „rând” klingt wie das deutsche Wort ‚Rand‘, aber es bedeutet ‚Reihe‘ – so kannst du dir das Gemüsebeet als ‚Reihe von Gemüse‘ vorstellen."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort ‚rând de legume‘ ist eine praktische Beschreibung, die du leicht in einem Garten verwenden kannst."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass ‚legume‘ im Rumänischen ‚Gemüse‘ bedeutet und ähnlich wie das französische ‚légume‘ klingt."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du pflanzt in einer ‚rând‘ (Reihe) deine ‚legume‘ (Gemüse) – so merkst du dir die Bedeutung von ‚rând de legume‘."
+      "text": "Ein Blumenbeet heißt „strat de flori“."
     }
   ],
   "media": {

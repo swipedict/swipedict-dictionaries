@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-ausdenken",
-  "parent": "ms-ro-a-gandi-97d32e82@6a63674af08aac9d07b4e713e0670906",
+  "parent": "ms-ro-a-nascoci-3a46a1cc@fd30918212b45026d2f0e9fe77b8a5a4",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:hungarian",
+    "etymology:unknown",
     "topic:concepts-abstract",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,46 +33,19 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a gândi",
-    "definition": "a dezvolta sau a inventa o idee sau un plan mental",
-    "pronunciation": "/a ɡɨnˈdi/",
+    "headword": "a născoci",
+    "definition": "a crea ceva nou în minte, a inventa",
+    "pronunciation": "/a nəs.koˈt͡ʃi/",
     "etymology": {
       "explanation": {
-        "sourceText": "„a gândi“ ist aus dem Ungarischen „gondolni“ (denken) entlehnt; daher stammt auch das Substantiv „gând“ (Gedanke).",
-        "targetText": "Verbul „a gândi” este împrumutat din maghiară, din „gondolni” („a gândi”); tot de acolo provine și substantivul „gând”."
+        "sourceText": "Woher „a născoci“ kommt, ist nicht bekannt.",
+        "targetText": "Originea cuvântului „a născoci“ nu este cunoscută."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Kann auch kreativ verwendet werden, z.B. für das Ausdenken von Ideen."
+    "additional": "Konjugation: „născocesc, născocești, născocește“. Dasselbe bedeutet „a inventa“."
   },
-  "senses": [
-    {
-      "gloss": "Idee",
-      "explanation": {
-        "sourceText": "Bezieht sich auf kreativ entwickelte Gedanken.",
-        "targetText": "Se referă la gânduri dezvoltate creativ."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich habe eine neue Idee.",
-          "targetText": "Am o idee nouă."
-        }
-      ]
-    },
-    {
-      "gloss": "Konzept",
-      "explanation": {
-        "sourceText": "Ein allgemeiner Plan oder eine Idee.",
-        "targetText": "Un plan sau o idee generală."
-      },
-      "examples": [
-        {
-          "sourceText": "Wir diskutieren das Konzept.",
-          "targetText": "Discutăm conceptul."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Idee",
@@ -88,7 +61,7 @@
     },
     {
       "sourceText": "Vorstellung",
-      "targetText": "reprezentare"
+      "targetText": "imaginație"
     }
   ],
   "antonyms": [
@@ -100,25 +73,25 @@
   "examples": [
     {
       "sourceText": "Ich denke mir eine Geschichte aus.",
-      "targetText": "Eu îmi gândesc o poveste."
+      "targetText": "Născocesc o poveste."
     },
     {
-      "sourceText": "Sie hat das Konzept bereits ausgeklügelt.",
-      "targetText": "Ea a gândit deja concepția."
+      "sourceText": "Er hat sich eine Ausrede ausgedacht.",
+      "targetText": "El a născocit o scuză."
     },
     {
-      "sourceText": "Wir werden uns eine neue Strategie ausdenken.",
-      "targetText": "Noi ne vom gândi la o nouă strategie."
+      "sourceText": "Wir denken uns ein neues Spiel aus.",
+      "targetText": "Născocim un joc nou."
+    },
+    {
+      "sourceText": "Das hast du dir nur ausgedacht!",
+      "targetText": "Ai născocit totul!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A gândi“ bedeutet auch „überlegen“ – stell dir vor, du sitzt im Café und denkst über deine nächste Idee nach."
-    },
-    {
-      "lang": "de",
-      "text": "Bilde Sätze in verschiedenen Kontexten, um die Verwendung von „a gândi“ besser zu verinnerlichen."
+      "text": "Das Hauptwort „născocire“ ist die Erfindung, oft auch eine Lügengeschichte."
     }
   ],
   "media": {

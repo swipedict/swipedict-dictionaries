@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-schnurrbart",
-  "parent": "ms-ro-mustata-ed828fa2@4c4475b4b122c48f1d003102f69c4c64",
+  "parent": "ms-ro-mustata-d2abb7de@4e728fad9f0832b5a585f312e45924ec",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "mustată",
+    "headword": "mustață",
     "genus": "feminine",
     "definition": "Părul facial care crește deasupra buzei superioare, cunoscut ca mustață.",
-    "pronunciation": "/musˈtatə/",
+    "pronunciation": "/musˈta.t͡sə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „mustată“ stammt vom lateinischen Wort 'mustacium' ab, das ebenfalls 'Moustache' bedeutet und aus dem Lateinischen entlehnt wurde.",
-        "targetText": "Cuvântul românesc „mustată” provine din latină, din termenul 'mustacium', care însemna la fel 'mustață', preluat din latină clasică."
+        "sourceText": "„mustață“ kommt vom volkslateinischen „mustacea“.",
+        "targetText": "Cuvântul „mustață“ provine din latina populară, de la „mustacea“."
       },
-      "source": "Dicționare etimologice, studii lingvistice"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „mustăți“, mit Artikel „mustața“."
   },
   "senses": [],
   "relatedWords": [
@@ -91,19 +92,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Mustată“ kommt vom lateinischen 'mustacium', das auch die französische 'moustache' beeinflusste – wenn du Französisch kennst, erkennst du die Ähnlichkeit."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „mustată“ klingt ähnlich wie das deutsche Wort „Muster“ – stell dir vor, die Mustache ist das besondere Muster über der Lippe."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir eine Katze vor, die schnurrt – das Geräusch „schnurr“ hilft dir, das deutsche Wort „Schnurrbart“ zu merken, denn der Bart sieht aus wie die Schnurrhaare der Katze."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „mustată“ mit dem Bild eines Mannes mit einer prägnanten Oberlippenbehaarung, die wie ein kleiner „Musterstreifen“ aussieht."
+      "text": "Der Vollbart heißt „barbă“, der Schnurrbart „mustață“."
     }
   ],
   "media": {

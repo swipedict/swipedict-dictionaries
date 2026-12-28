@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-bebauen",
-  "parent": "ms-ro-a-baga-30cb7f27@cb5fb64712871026ca48d563d4d327c6",
+  "parent": "ms-ro-a-cultiva-c12ec2a7@16dd1ab2a49b6960767e90734da92604",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:unknown",
+    "etymology:french",
     "topic:home-living",
     "register:neutral",
     "property:action"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "bebauen",
-    "definition": "ein Gebiet mit Pflanzen, Gebäuden oder ähnlichem besiedeln oder kultivieren",
+    "definition": "einen Boden bearbeiten und bepflanzen",
     "pronunciation": "/beˈbaʊ̯ən/",
     "etymology": {
       "explanation": {
@@ -29,21 +29,21 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Bebauen wird häufig im Zusammenhang mit landwirtschaftlichen Flächen verwendet."
+    "additional": "Auch mit Häusern kann man ein Grundstück bebauen."
   },
   "target": {
     "lang": "ro",
-    "headword": "a băga",
-    "definition": "a popula sau a cultiva o zonă cu plante, clădiri sau alte lucruri",
-    "pronunciation": "/a bəˈɡa/",
+    "headword": "a cultiva",
+    "definition": "a lucra pământul ca să dea roade",
+    "pronunciation": "/a kul.tiˈva/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a băga“ stammt vom lateinischen „inserere“ ab, was „hineinlegen“ bedeutet. Es wird im Sinne von „etwas hineinbringen“ oder „anbauen“ verwendet.",
-        "targetText": "Verbul românesc „a băga“ derivă din latină, din verbul „inserere“ care înseamnă „a introduce“ sau „a pune înăuntru“, folosit pentru a desemna cultivarea sau popularea unei zone."
+        "sourceText": "„a cultiva“ kommt vom französischen „cultiver“.",
+        "targetText": "Verbul „a cultiva“ provine din francezul „cultiver“."
       },
-      "source": "Etymological Dictionaries, Wiktionary"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Üblicherweise wird es im Zusammenhang mit dem Anbau von Pflanzen verwendet, ist aber auch im übertragenen Sinne gebräuchlich."
+    "additional": "Mit Häusern bebauen heißt „a construi pe un teren“."
   },
   "relatedWords": [
     {
@@ -51,16 +51,16 @@
       "targetText": "ogor"
     },
     {
-      "sourceText": "Bau",
-      "targetText": "construcție"
+      "sourceText": "Ernte",
+      "targetText": "recoltă"
+    },
+    {
+      "sourceText": "Feld",
+      "targetText": "câmp"
     },
     {
       "sourceText": "Landwirtschaft",
       "targetText": "agricultură"
-    },
-    {
-      "sourceText": "Projekt",
-      "targetText": "proiect"
     }
   ],
   "antonyms": [
@@ -71,26 +71,27 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich bebau die Felder mit Mais.",
-      "targetText": "Eu bag terenul cu porumb."
+      "sourceText": "Der Bauer bebaut das Feld mit Mais.",
+      "targetText": "Țăranul cultivă câmpul cu porumb."
     },
     {
-      "sourceText": "Er baut den Garten jedes Jahr um.",
-      "targetText": "El bagă grădina în fiecare an."
+      "sourceText": "Wir bebauen den Acker jedes Jahr.",
+      "targetText": "Cultivăm ogorul în fiecare an."
+    },
+    {
+      "sourceText": "Das Land wird nicht mehr bebaut.",
+      "targetText": "Pământul nu mai este cultivat."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a băga“ klingt wie „etwas hineinlegen“ – stell dir vor, du „legst“ Pflanzen in den Boden, um ihn zu bebauen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „bebauen“ mit „bauen“ und „băga“ mit „hineinlegen“ – so merkst du dir, dass es um das „Einbringen“ in ein Gebiet geht."
+      "text": "„A cultiva“ klingt wie „kultivieren“: den Boden bearbeiten, damit etwas wächst."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

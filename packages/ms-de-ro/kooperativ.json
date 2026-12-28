@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-kooperativ",
-  "parent": "ms-ro-cooperativ-b9338207@d4e597666c06c34f0d0fccd0fccc9101",
+  "parent": "ms-ro-cooperant-fb010b4e@cb5bee72dad7315b7aad32169d8d9d47",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:people-society",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -25,23 +25,24 @@
     "etymology": {
       "explanation": {
         "sourceText": "Das Adjektiv „kooperativ“ stammt vom lateinischen Verb 'cooperari' ab, das sich aus 'co-' (zusammen) und 'operari' (arbeiten) zusammensetzt und 'zusammenarbeiten' bedeutet.",
-        "targetText": "Adjectivul „cooperativ” provine din verbul latin 'cooperari', format din prefixul 'co-' (împreună) și 'operari' (a lucra), însemnând 'a lucra împreună'."
+        "targetText": "Adjectivul german „kooperativ“ provine din verbul latin 'cooperari', format din prefixul 'co-' (împreună) și 'operari' (a lucra), însemnând 'a lucra împreună'."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
   },
   "target": {
     "lang": "ro",
-    "headword": "cooperativ",
-    "definition": "Care este dispus să colaboreze, să lucreze împreună pentru a atinge un scop comun.",
-    "pronunciation": "/koopeˈrativ/",
+    "headword": "cooperant",
+    "definition": "care colaborează bine cu ceilalți",
+    "pronunciation": "/ko.o.peˈrant/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adjektiv „cooperativ“ wurde aus dem lateinischen 'cooperativus' entlehnt, das auf 'cooperari' zurückgeht, was 'zusammenarbeiten' bedeutet. Ins Rumänische kam das Wort über das Französische, aus „coopératif“.",
-        "targetText": "Adjectivul românesc „cooperativ” este împrumutat din latină, din 'cooperativus', derivat din 'cooperari', care înseamnă 'a lucra împreună'. Cuvântul a intrat în română pe filieră franceză, din „coopératif”."
+        "sourceText": "„cooperant“ ist im Rumänischen entstanden, aus „a coopera“ (zusammenarbeiten).",
+        "targetText": "Cuvântul „cooperant“ s-a format în română din „a coopera“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Weiblich „cooperantă“, Mehrzahl „cooperanți, cooperante“."
   },
   "senses": [],
   "relatedWords": [
@@ -71,37 +72,21 @@
   "examples": [
     {
       "sourceText": "Er ist sehr kooperativ und hilft immer im Team.",
-      "targetText": "El este foarte cooperativ și ajută mereu în echipă."
+      "targetText": "El este foarte cooperant și ajută mereu în echipă."
     },
     {
       "sourceText": "Eine kooperative Haltung erleichtert die Zusammenarbeit.",
-      "targetText": "O atitudine cooperativă ușurează colaborarea."
+      "targetText": "O atitudine cooperantă ușurează colaborarea."
     },
     {
-      "sourceText": "Die kooperative Lösung wurde von allen Beteiligten akzeptiert.",
-      "targetText": "Soluția cooperativă a fost acceptată de toți cei implicați."
-    },
-    {
-      "sourceText": "Kooperative Menschen tragen zum Erfolg des Projekts bei.",
-      "targetText": "Oamenii cooperativi contribuie la succesul proiectului."
+      "sourceText": "Der Zeuge war nicht kooperativ.",
+      "targetText": "Martorul nu a fost cooperant."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das lateinische ‚co-‘ bedeutet ‚zusammen‘, und ‚operare‘ heißt ‚arbeiten‘. So kannst du dir ‚cooperativ‘ als ‚zusammenarbeitend‘ ableiten."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „kooperativ“ enthält „oper“, das an ‚Operation‘ erinnert – beide haben mit Arbeit zu tun. Denk an ‚zusammen arbeiten‘, um ‚kooperativ‘ zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Im Rumänischen ist ‚cooperativ‘ fast gleich geschrieben und ausgesprochen wie im Deutschen – das macht das Lernen leichter!"
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, zwei Opernsänger singen zusammen – sie ‚kooperieren‘ harmonisch. So merkst du dir ‚kooperativ‘ als ‚zusammenarbeitend‘."
+      "text": "Achtung: „Cooperativă“ ist im Rumänischen eine Genossenschaft."
     }
   ],
   "media": {

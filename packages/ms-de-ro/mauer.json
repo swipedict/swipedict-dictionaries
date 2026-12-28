@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-mauer",
-  "parent": "ms-ro-perete-12931ca6@1346137cbc5bdb90ce730496a6448eef",
+  "parent": "ms-ro-zid-19405211@2622e8ef8ac7b7b1c14dd0bdb4d68f0b",
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
-    "etymology:latin",
+    "etymology:slavic",
     "topic:home-living",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,47 +34,20 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "perete",
-    "genus": "masculine",
-    "definition": "ziua unui edificiu sau o separație din piatră, cărămidă sau alte materiale",
-    "pronunciation": "/peˈrete/",
+    "headword": "zid",
+    "genus": "neuter",
+    "definition": "construcție verticală de piatră sau cărămidă",
+    "pronunciation": "/zid/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „perete“ stammt vom lateinischen „parietem“, was Wand oder Seitenwand bedeutet und auf bauliche Strukturen verweist.",
-        "targetText": "Cuvântul românesc „perete“ provine din latină „parietem“, însemnând zid sau perete lateral."
+        "sourceText": "„zid“ kommt vom altslawischen „zidŭ“.",
+        "targetText": "Cuvântul „zid“ provine din slavul vechi „zidŭ“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "„Perete“ kann sowohl Innen- als auch Außenwände bezeichnen."
+    "additional": "Mehrzahl „ziduri“. Die Wand im Zimmer heißt „perete“."
   },
-  "senses": [
-    {
-      "gloss": "Außenmauer",
-      "explanation": {
-        "sourceText": "Verweist auf die äußere Struktur eines Gebäudes.",
-        "targetText": "Se referă la structura exterioară a unei clădiri."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Außenmauer ist sehr stabil.",
-          "targetText": "Peretele exterior este foarte stabil."
-        }
-      ]
-    },
-    {
-      "gloss": "Wand (Innenraum)",
-      "explanation": {
-        "sourceText": "Bezieht sich speziell auf Innenwände.",
-        "targetText": "Se referă în special la pereții interiori."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Innenwand ist weiß gestrichen.",
-          "targetText": "Peretele interior este vopsit alb."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Bau",
@@ -93,54 +66,25 @@
       "targetText": "cărămidă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Öffnung",
-      "targetText": "deschidere"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Die Mauer ist sehr hoch.",
-      "targetText": "Peretele este foarte înalt."
+      "targetText": "Zidul este foarte înalt."
     },
     {
       "sourceText": "Er hat die Mauer bemalt.",
-      "targetText": "El a pictat peretele."
+      "targetText": "El a pictat zidul."
     },
     {
       "sourceText": "Die Mauer schützt das Grundstück.",
-      "targetText": "Peretele protejează proprietatea."
-    },
-    {
-      "sourceText": "Wir haben einen neuen Zaun um die Mauer gebaut.",
-      "targetText": "Am construit un nou gard în jurul peretelui."
-    },
-    {
-      "sourceText": "Die alte Mauer ist sehr historisch.",
-      "targetText": "Peretele vechi este foarte istoric."
-    },
-    {
-      "sourceText": "Die Mauer trennt die beiden Gärten.",
-      "targetText": "Peretele separă cele două grădini."
+      "targetText": "Zidul protejează proprietatea."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an das lateinische „parietem“, das die Struktur einer Wand beschreibt – so bleibt „perete“ im Gedächtnis."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir: „Perete“ kann innen oder außen sein, also eine vielseitige Wand."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, wie eine Mauer („perete“) Räume trennt und schützt – das hilft beim Merken."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „perete“ mit dem Bild einer schützenden Wand, die dich vor Wind und Wetter schützt."
+      "text": "„Zidar“ ist der Maurer, „zid“ die Mauer."
     }
   ],
   "media": {

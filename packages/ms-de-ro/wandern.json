@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-wandern",
-  "parent": "ms-ro-a-hoinari-7166b5cf@2adb80018857d018a53c6fc03646e588",
+  "parent": "ms-ro-a-face-drumetii-7247493e@a2b878549c236dda7cda3667718af601",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
-    "etymology:unknown",
+    "etymology:internal",
     "topic:leisure-culture",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,54 +33,23 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a hoinări",
-    "definition": "a merge pe jos prin natură sau a face o plimbare",
-    "pronunciation": "/a hoiˈnɨ.ri/",
+    "headword": "a face drumeții",
+    "definition": "a merge pe jos în natură, de plăcere",
+    "pronunciation": "/a ˈfa.t͡ʃe dru.meˈt͡sij/",
     "etymology": {
       "explanation": {
-        "sourceText": "Vom altrumänischen „hoinar“ abgeleitet, was „umherstreifen“ bedeutet. Im Rumänischen beschreibt es das Wandern oder Umherziehen in der Natur.",
-        "targetText": "Derivat din limba română veche „hoinar“, care înseamnă „a umbla fără țintă“. Folosit pentru a descrie plimbările în natură."
+        "sourceText": "„drumeție“ ist im Rumänischen entstanden, aus „drumeț“ (Wanderer).",
+        "targetText": "Cuvântul „drumeție“ s-a format în română din „drumeț“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Oft poetisch verwendet."
+    "additional": "Eine einzelne Wanderung ist „o drumeție“. „A hoinări“ heißt „umherstreifen“."
   },
-  "senses": [
-    {
-      "gloss": "umherstreifen",
-      "explanation": {
-        "sourceText": "Wandern im Sinne von Umherstreifen.",
-        "targetText": "A umbla fără direcție fixă."
-      },
-      "examples": [
-        {
-          "sourceText": "Er streift durch die Berge.",
-          "targetText": "El hoinărește prin munți."
-        }
-      ]
-    },
-    {
-      "gloss": "wandern (als Freizeitaktivität)",
-      "explanation": {
-        "sourceText": "Wandern als Freizeitbeschäftigung.",
-        "targetText": "Plimbare ca activitate de recreere."
-      },
-      "examples": [
-        {
-          "sourceText": "Wir wandern jetzt.",
-          "targetText": "Acum hoinărim."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Berg",
       "targetText": "munte"
-    },
-    {
-      "sourceText": "Landschaft",
-      "targetText": "peisaj"
     },
     {
       "sourceText": "Pfad",
@@ -89,6 +58,10 @@
     {
       "sourceText": "Wald",
       "targetText": "pădure"
+    },
+    {
+      "sourceText": "Wanderung",
+      "targetText": "drumeție"
     }
   ],
   "antonyms": [
@@ -100,29 +73,21 @@
   "examples": [
     {
       "sourceText": "Ich wandere oft in den Bergen.",
-      "targetText": "Eu hoinăresc adesea prin munți."
+      "targetText": "Fac adesea drumeții la munte."
     },
     {
-      "sourceText": "Wanderst du im Wald?",
-      "targetText": "Hoinărești prin pădure?"
+      "sourceText": "Wanderst du gern?",
+      "targetText": "Îți place să faci drumeții?"
     },
     {
-      "sourceText": "Ich bin gestern gewandert.",
-      "targetText": "Am hoinărit ieri."
-    },
-    {
-      "sourceText": "Ich werde morgen wandern.",
-      "targetText": "Voi hoinări mâine."
+      "sourceText": "Gestern sind wir gewandert.",
+      "targetText": "Ieri am făcut o drumeție."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „hoinări“ klingt wie „hinterher irren“ – stell dir vor, du wanderst ohne festen Plan."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „wandern“ mit „a hoinări“ durch die Vorstellung, wie man gemütlich durch die Natur streift."
+      "text": "In „drumeție“ steckt „drum“ (Weg): Wer wandert, ist auf dem Weg."
     }
   ],
   "media": {

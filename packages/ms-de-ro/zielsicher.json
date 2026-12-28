@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-zielsicher",
-  "parent": "ms-ro-decisiv-79fe4e9b@400f3643ef4c61a405952f573b1eb854",
+  "parent": "ms-ro-hotarat-124346b7@e26cd4afca54f603db4d15b029c47758",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "zielsicher",
-    "definition": "sich mit einem klaren Ziel auf den Weg machend, sicher im Handeln",
+    "definition": "ein Ziel klar vor Augen und ohne Zögern",
     "pronunciation": "/ˈtsiːlˌzɪçɐ/",
     "etymology": {
       "explanation": {
@@ -33,48 +33,25 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "decisiv",
+    "headword": "hotărât",
     "genus": "masculine",
-    "definition": "acționând cu un scop clar, sigur în acțiune",
-    "pronunciation": "/de.t͡ʃiˈsi.v/",
+    "definition": "care știe exact ce vrea",
+    "pronunciation": "/ho.təˈrɨt/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „decisiv“ leitet sich vom lateinischen „decidere“ ab, was „entscheiden“ bedeutet. Es beschreibt Personen, die klare und bestimmte Entscheidungen treffen. Ins Rumänische kam das Wort über das Französische, aus „décisif“.",
-        "targetText": "Cuvântul românesc „decisiv“ provine din latină „decidere“, însemnând „a decide“, și descrie o persoană hotărâtă și sigură pe deciziile sale. Cuvântul a intrat în română pe filieră franceză, din „décisif”."
+        "sourceText": "„hotărât“ ist im Rumänischen entstanden, aus „a hotărî“ (entscheiden).",
+        "targetText": "Cuvântul „hotărât“ s-a format în română din „a hotărî“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": ""
+    "additional": "Weiblich „hotărâtă“, Mehrzahl „hotărâți, hotărâte“. „Decisiv“ heißt „entscheidend“."
   },
-  "senses": [
-    {
-      "gloss": "Sicherheit im Handeln",
-      "explanation": {
-        "sourceText": "Es beschreibt eine Person, die sicher und überlegt handelt.",
-        "targetText": "Descrie o persoană care acționează sigur și cu încredere."
-      },
-      "examples": [
-        {
-          "sourceText": "Sie handelt immer zielsicher.",
-          "targetText": "Ea acționează întotdeauna decisiv."
-        }
-      ]
-    },
-    {
-      "gloss": "Zielstrebigkeit",
-      "explanation": {
-        "sourceText": "'Decisiv' kann auch ausdrücken, zielstrebig zu sein.",
-        "targetText": "'Decisiv' poate exprima și hotărârea de a atinge un scop."
-      },
-      "examples": [
-        {
-          "sourceText": "Sei in deinen Entscheidungen zielsicher.",
-          "targetText": "Fii decisiv în deciziile tale."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
+    {
+      "sourceText": "entschlossen",
+      "targetText": "decis"
+    },
     {
       "sourceText": "Entschlossenheit",
       "targetText": "hotărâre"
@@ -84,62 +61,34 @@
       "targetText": "acțiune"
     },
     {
-      "sourceText": "Sicherheit",
-      "targetText": "securitate"
-    },
-    {
       "sourceText": "Ziel",
-      "targetText": "obiectiv"
+      "targetText": "țintă"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "zielos",
+      "sourceText": "unentschlossen",
       "targetText": "nehotărât"
     }
   ],
   "examples": [
     {
-      "sourceText": "Sie ist zielsicher in ihren Entscheidungen.",
-      "targetText": "Ea este decisivă în deciziile sale."
+      "sourceText": "Er ging zielsicher auf die Tür zu.",
+      "targetText": "El s-a îndreptat hotărât spre ușă."
     },
     {
-      "sourceText": "Die zielsichere Vorgehensweise führte zum Erfolg.",
-      "targetText": "Abordarea decisivă a dus la succes."
+      "sourceText": "Sie ist sehr zielsicher.",
+      "targetText": "Ea este foarte hotărâtă."
     },
     {
       "sourceText": "Seine zielsichere Art beeindruckte die Gruppe.",
-      "targetText": "Modalitatea sa decisivă a impresionat grupul."
-    },
-    {
-      "sourceText": "Um zielsicher zu arbeiten, muss man den Plan gut durchdenken.",
-      "targetText": "Pentru a lucra decisiv, trebuie să gândești bine planul."
-    },
-    {
-      "sourceText": "Zielsicher verfolgte sie ihre Karriereziele.",
-      "targetText": "Ea a urmărit obiectivele sale de carieră decisiv."
-    },
-    {
-      "sourceText": "Wir müssen zielsicher die nächsten Schritte planen.",
-      "targetText": "Trebuie să planificăm pașii următori decisiv."
+      "targetText": "Felul său hotărât a impresionat grupul."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „decisiv“ erinnert an das lateinische „decidere“ (entscheiden). Stell dir vor, du triffst eine klare Entscheidung – so merkst du dir die Bedeutung!"
-    },
-    {
-      "lang": "de",
-      "text": "Nutze das Wort in Gesprächen über Entscheidungen, um es besser zu verinnerlichen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „zielsicher“ mit dem Bild eines „entschlossenen“ Menschen, der sein Ziel klar vor Augen hat und sicher handelt."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du „decisiv“ hörst, denke an jemanden, der mit Sicherheit und Zielstrebigkeit handelt – das macht das Wort lebendig!"
+      "text": "„Hotărâre“ ist die Entscheidung: Wer „hotărât“ ist, hat sich entschieden."
     }
   ],
   "media": {

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-wunde",
-  "parent": "ms-ro-ranire-0ca68985@16fcafc796f03c29b70d874289ecb40a",
+  "parent": "ms-ro-rana-ed50fb0d@3cde30b257362fa43e079097d405dafa",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:slavic",
     "topic:body-health",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "rănire",
+    "headword": "rană",
     "genus": "feminine",
-    "definition": "O leziune a pielii sau a țesutului, care poate sângera sau provoca durere.",
-    "pronunciation": "/rəˈnire/",
+    "definition": "tăietură sau ruptură a pielii",
+    "pronunciation": "/ˈra.nə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Substantiv „rănire“ stammt vom lateinischen Verb 'rănīre' ab, das 'verletzen' bedeutet und auf das lateinische Substantiv 'rāna' (Wunde) zurückgeht.",
-        "targetText": "Substantivul românesc „rănire” derivă din verbul latin 'rănīre', care înseamnă 'a răni', provenind de la substantivul latin 'rāna' (rană)."
+        "sourceText": "„rană“ kommt vom altslawischen „rana“ (Wunde).",
+        "targetText": "Cuvântul „rană“ provine din slavul vechi „rana“."
       },
-      "source": "Dicționare etimologice, studii lingvistice"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „răni“."
   },
   "senses": [],
   "relatedWords": [
@@ -56,54 +57,33 @@
       "targetText": "vindecare"
     },
     {
+      "sourceText": "Pflaster",
+      "targetText": "plasture"
+    },
+    {
       "sourceText": "Schmerz",
       "targetText": "durere"
-    },
-    {
-      "sourceText": "Verletzung",
-      "targetText": "leziune"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Heilung",
-      "targetText": "vindecare"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
-      "sourceText": "Die Wunde muss sauber gehalten werden, um Infektionen zu vermeiden.",
-      "targetText": "Rănirea trebuie menținută curată pentru a evita infecțiile."
+      "sourceText": "Die Wunde blutet stark.",
+      "targetText": "Rana sângerează puternic."
     },
     {
-      "sourceText": "Er hat sich eine tiefe Wunde am Arm zugezogen.",
-      "targetText": "Și-a făcut o rană adâncă la braț."
+      "sourceText": "Die Wunde muss sauber gehalten werden.",
+      "targetText": "Rana trebuie ținută curată."
     },
     {
-      "sourceText": "Die Wunde blutet stark und muss genäht werden.",
-      "targetText": "Rana sângerează puternic și trebuie cusută."
-    },
-    {
-      "sourceText": "Nach der Operation heilt die Wunde langsam.",
-      "targetText": "După operație, rana se vindecă încet."
+      "sourceText": "Er hat eine tiefe Wunde am Arm.",
+      "targetText": "El are o rană adâncă la braț."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort „rănire“ erinnert an das deutsche Wort „Ränke“, aber hier geht es um eine Verletzung – stell dir vor, jemand hat eine 'Ränke' gegen seine Haut."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „rănire“ beginnt mit 'ră-', ähnlich wie 'rău' (schlecht), was dir hilft, dich an die negative Bedeutung einer Wunde zu erinnern."
-    },
-    {
-      "lang": "de",
-      "text": "Die Endung '-ire' ist typisch für rumänische Substantive, die von Verben abgeleitet sind – hier von 'a răni' (verletzen)."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „rănire“ mit dem englischen Wort „run“ – wenn du läufst und fällst, kannst du dich verletzen (rănire)."
+      "text": "„Rană“ ist die Wunde, „a răni“ heißt „verletzen“."
     }
   ],
   "media": {

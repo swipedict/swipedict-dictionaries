@@ -1,11 +1,11 @@
 {
   "id": "ms-de-ro-zunehmen",
-  "parent": "ms-ro-a-creste-d2283e60@68152fab72fc07ecf32fdfd63ca7d603",
+  "parent": "ms-ro-a-se-ingrasa-d161bb08@774bccb6380fa9fd7a766f82d7fa5274",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
     "etymology:latin",
-    "topic:concepts-abstract",
+    "topic:body-health",
     "register:neutral",
     "property:action"
   ],
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "zunehmen",
-    "definition": "größer oder mehr werden, an Gewicht oder Menge gewinnen",
+    "definition": "schwerer oder dicker werden",
     "pronunciation": "/ˈtsuːnɛm/",
     "etymology": {
       "explanation": {
@@ -29,116 +29,65 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Es wird im übertragenen Sinne verwendet, um Mengen oder Aktivität zu beschreiben."
+    "additional": "Unregelmäßig: „ich nehme zu, du nimmst zu, ich habe zugenommen“. Auch Mengen nehmen zu: „Der Verkehr nimmt zu.“"
   },
   "target": {
     "lang": "ro",
-    "headword": "a crește",
-    "definition": "a deveni mai mare sau mai mult, a câștiga în greutate sau cantitate",
-    "pronunciation": "/a ˈkreʃte/",
+    "headword": "a se îngrășa",
+    "definition": "a deveni mai gras",
+    "pronunciation": "/a se ɨn.ɡrəˈʃa/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das Verb stammt vom lateinischen „crescere“, was „wachsen“ oder „zunehmen“ bedeutet.",
-        "targetText": "Verbul provine din latină „crescere“, care înseamnă „a crește“ sau „a se mări“."
+        "sourceText": "„a îngrășa“ kommt vom volkslateinischen „ingrassiare“ (fett machen).",
+        "targetText": "Verbul „a îngrășa“ provine din latina populară, de la „ingrassiare“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 3. Konjugation (-e). Häufig für Gewicht oder Menge verwendet."
+    "additional": "Konjugation: „mă îngraș, te îngrași, se îngrașă“. Wird etwas mehr, sagt man „a crește“: „numărul crește“ (die Zahl nimmt zu)."
   },
-  "senses": [
+  "senses": [],
+  "relatedWords": [
     {
-      "gloss": "Anzahl zunehmen",
-      "explanation": {
-        "sourceText": "'A crește' kann auch eine Zunahme der Menge bedeuten.",
-        "targetText": "'A crește' poate însemna și o creștere a cantității."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Teilnehmerzahl nimmt zu.",
-          "targetText": "Numărul participanților crește."
-        }
-      ]
+      "sourceText": "dick",
+      "targetText": "gras"
     },
     {
-      "gloss": "Gewicht zunehmen",
-      "explanation": {
-        "sourceText": "'A crește' bezieht sich auch auf das Zunehmen an Gewicht.",
-        "targetText": "'A crește' se referă și la creșterea în greutate."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich nehme zu.",
-          "targetText": "Eu cresc."
-        }
-      ]
-    }
-  ],
-  "relatedWords": [
+      "sourceText": "Diät",
+      "targetText": "dietă"
+    },
+    {
+      "sourceText": "essen",
+      "targetText": "a mânca"
+    },
     {
       "sourceText": "Gewicht",
       "targetText": "greutate"
-    },
-    {
-      "sourceText": "Menge",
-      "targetText": "cantitate"
-    },
-    {
-      "sourceText": "Wachstum",
-      "targetText": "creștere"
-    },
-    {
-      "sourceText": "Zunahme",
-      "targetText": "creștere"
     }
   ],
   "antonyms": [
     {
       "sourceText": "abnehmen",
-      "targetText": "a scădea"
+      "targetText": "a slăbi"
     }
   ],
   "examples": [
     {
-      "sourceText": "Ich nehme zu.",
-      "targetText": "Eu cresc."
+      "sourceText": "Ich habe drei Kilo zugenommen.",
+      "targetText": "M-am îngrășat trei kilograme."
+    },
+    {
+      "sourceText": "Im Winter nehme ich immer zu.",
+      "targetText": "Iarna mă îngraș mereu."
     },
     {
       "sourceText": "Nimmst du zu?",
-      "targetText": "Crești?"
-    },
-    {
-      "sourceText": "Er nimmt zu.",
-      "targetText": "El crește."
-    },
-    {
-      "sourceText": "Wir nehmen zu.",
-      "targetText": "Noi creștem."
-    },
-    {
-      "sourceText": "Nehmt ihr zu?",
-      "targetText": "Creșteți?"
-    },
-    {
-      "sourceText": "Sie nehmen zu.",
-      "targetText": "Ei cresc."
-    },
-    {
-      "sourceText": "Ich habe zugenommen.",
-      "targetText": "Am crescut."
-    },
-    {
-      "sourceText": "Ich werde zunehmen.",
-      "targetText": "Voi crește."
+      "targetText": "Te îngrași?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Zunehmen“ kann in vielen Kontexten verwendet werden – denke an Gewicht, Menge oder Aktivität, um das Wort flexibel zu lernen."
-    },
-    {
-      "lang": "de",
-      "text": "Das Verb „a crește“ bedeutet wachsen oder zunehmen. Stell dir vor, wie etwas größer wird, um die Bedeutung zu verinnerlichen."
+      "text": "In „a se îngrășa“ steckt „gras“ (dick)."
     }
   ],
   "media": {

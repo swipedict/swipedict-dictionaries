@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-fechten",
-  "parent": "ms-ro-a-lupta-9235d297@5f8741b70f8db2c224ea2e5d23f9fbb4",
+  "parent": "ms-ro-a-face-scrima-c9ce204d@367c2dfe3b2083735fec09dd7c733f0e",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:french",
     "topic:leisure-culture",
     "register:neutral",
     "property:action"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "fechten",
-    "definition": "Kampfsportart, bei der mit einem Schwert gekämpft wird.",
+    "definition": "mit Florett, Säbel oder Degen kämpfen, als Sport",
     "pronunciation": "/ˈfɛçtən/",
     "etymology": {
       "explanation": {
@@ -29,136 +29,60 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Bezieht sich auf das Kämpfen mit Waffen, besonders im historischen oder sportlichen Kontext."
+    "additional": "Unregelmäßig: „ich fechte, du fichtst, ich habe gefochten“."
   },
   "target": {
     "lang": "ro",
-    "headword": "a lupta",
-    "definition": "un sport de luptă în care se folosește o sabie.",
-    "pronunciation": "/a luˈpta/",
+    "headword": "a face scrimă",
+    "definition": "a practica sportul cu floreta, sabia sau spada",
+    "pronunciation": "/a ˈfa.t͡ʃe ˈskri.mə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „a lupta“ stammt vom lateinischen „luctari“, was „kämpfen“ bedeutet, und wird für körperliche und metaphorische Kämpfe verwendet.",
-        "targetText": "Verbul românesc „a lupta“ derivă din latină, din „luctari“, care înseamnă „a lupta“, folosit pentru lupte fizice și metaforice."
+        "sourceText": "„scrimă“ kommt vom französischen „escrime“.",
+        "targetText": "Cuvântul „scrimă“ provine din francezul „escrime“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Es wird in vielen Kämpfen und Wettkämpfen verwendet."
+    "additional": "Wörtlich „Fechten machen“. Der Fechter heißt „scrimer“."
   },
-  "senses": [
+  "senses": [],
+  "relatedWords": [
     {
-      "gloss": "Kämpfen",
-      "explanation": {
-        "sourceText": "Allgemein für körperliche Auseinandersetzungen oder Wettbewerbe.",
-        "targetText": "General pentru confruntări fizice sau competiții."
-      },
-      "examples": [
-        {
-          "sourceText": "Du kämpfst wie ein Profi.",
-          "targetText": "Lupti ca un profesionist."
-        }
-      ]
+      "sourceText": "Degen",
+      "targetText": "spadă"
     },
     {
-      "gloss": "Kampfsport",
-      "explanation": {
-        "sourceText": "Bezeichnung für den Sport des Kämpfens mit Waffen.",
-        "targetText": "Denumirea sportului de luptă cu arme."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich fechte im Turnier.",
-          "targetText": "Eu lupt la turneu."
-        },
-        {
-          "sourceText": "Wir fechten in der Arena.",
-          "targetText": "Noi luptăm în arenă."
-        }
-      ]
-    }
-  ],
-  "relatedWords": [
+      "sourceText": "Florett",
+      "targetText": "floretă"
+    },
     {
       "sourceText": "Kampf",
       "targetText": "luptă"
     },
     {
-      "sourceText": "Meister",
-      "targetText": "maestru"
-    },
-    {
-      "sourceText": "Schwert",
+      "sourceText": "Säbel",
       "targetText": "sabie"
-    },
-    {
-      "sourceText": "Sport",
-      "targetText": "sport"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "aufgeben",
-      "targetText": "cedează"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
-      "sourceText": "Ich fechte im Turnier.",
-      "targetText": "Eu lupt la turneu."
+      "sourceText": "Ich fechte seit drei Jahren.",
+      "targetText": "Fac scrimă de trei ani."
     },
     {
-      "sourceText": "Fechtest du gegen mich?",
-      "targetText": "Lupti împotriva mea?"
+      "sourceText": "Fechtest du auch?",
+      "targetText": "Faci și tu scrimă?"
     },
     {
-      "sourceText": "Er fechtet mit dem Schwert.",
-      "targetText": "El luptă cu sabia."
-    },
-    {
-      "sourceText": "Wir fechten in der Arena.",
-      "targetText": "Noi luptăm în arenă."
-    },
-    {
-      "sourceText": "Fechtet ihr gut?",
-      "targetText": "Luptați bine?"
-    },
-    {
-      "sourceText": "Sie fechten immer fair.",
-      "targetText": "Ei luptă întotdeauna corect."
-    },
-    {
-      "sourceText": "Ich habe im letzten Jahr gefechtet.",
-      "targetText": "Am luptat anul trecut."
-    },
-    {
-      "sourceText": "Er fechtete jeden Samstag.",
-      "targetText": "El lupta în fiecare sâmbătă."
-    },
-    {
-      "sourceText": "Ich werde im nächsten Wettbewerb fechten.",
-      "targetText": "Voi lupta la următoarea competiție."
-    },
-    {
-      "sourceText": "Ich würde fechten, wenn ich trainieren könnte.",
-      "targetText": "Aș lupta dacă aș putea să mă antrenez."
-    },
-    {
-      "sourceText": "Fechte gegen den Gegner!",
-      "targetText": "Luptă împotriva adversarului!"
-    },
-    {
-      "sourceText": "Der gefegte Kämpfer war siegreich.",
-      "targetText": "Luptătorul luptat a fost victorios."
+      "sourceText": "Sie hat als Kind gefochten.",
+      "targetText": "Ea a făcut scrimă în copilărie."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Fechten“ und „a lupta“ sind mit Kampf und Wettbewerb verbunden. Denk an einen fairen Kampf, um die Bedeutung zu verankern."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass „fechten“ sowohl für sportliches Kämpfen als auch für körperliche Auseinandersetzungen steht – „a lupta“ hat dieselbe Flexibilität im Rumänischen."
+      "text": "Viele Sportarten „macht“ man auf Rumänisch: „a face scrimă“ (fechten), „a face sport“ (Sport treiben)."
     }
   ],
   "media": {

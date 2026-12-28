@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-trauer",
-  "parent": "ms-ro-durere-sufleteasca-f7779646@287e2f0711ec83f9372897d23452d827",
+  "parent": "ms-ro-doliu-a31dbf8e@3944ad04046c18c2c3c21f0ed90ee6de",
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Trauer",
     "genus": "feminine",
-    "definition": "Ein Gefühl von tiefem Schmerz und Kummer, meist als Reaktion auf einen Verlust oder ein Unglück.",
+    "definition": "Tiefer Schmerz nach einem Todesfall oder Verlust.",
     "pronunciation": "/ˈtʁaʊ̯ɐ/",
     "etymology": {
       "explanation": {
@@ -33,30 +33,31 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "durere sufletească",
-    "genus": "feminine",
-    "definition": "Un sentiment profund de tristețe și suferință, în special ca reacție la o pierdere sau nenorocire.",
-    "pronunciation": "/duˈre.re su.fleˈte.a.skə/",
+    "headword": "doliu",
+    "genus": "neuter",
+    "definition": "durere după moartea cuiva",
+    "pronunciation": "/ˈdo.lju/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „durere“ stammt vom lateinischen 'dolor' ab, das 'Schmerz' bedeutet. Die Zusammensetzung mit 'sufletească' (von 'suflet' = Seele) betont den seelischen Schmerz, also die Trauer.",
-        "targetText": "Cuvântul românesc „durere” provine din latină, din 'dolor', care înseamnă 'durere'. Alăturarea cu 'sufletească' (de la 'suflet' = suflet) subliniază durerea sufletească, adică tristețea profundă."
+        "sourceText": "„doliu“ kommt vom lateinischen „dolium“.",
+        "targetText": "Cuvântul „doliu“ provine din latinescul „dolium“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Für das Gefühl sagt man auch „durere“ (Schmerz) oder „tristețe“ (Traurigkeit)."
   },
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Kummer",
-      "targetText": "necaz"
+      "sourceText": "Beerdigung",
+      "targetText": "înmormântare"
     },
     {
       "sourceText": "Schmerz",
       "targetText": "durere"
     },
     {
-      "sourceText": "Traurig",
+      "sourceText": "traurig",
       "targetText": "trist"
     },
     {
@@ -72,38 +73,22 @@
   ],
   "examples": [
     {
-      "sourceText": "Die Trauer nach dem Verlust eines geliebten Menschen ist schwer zu ertragen.",
-      "targetText": "Durerea sufletească după pierderea unei persoane dragi este greu de suportat."
+      "sourceText": "Die Familie ist in Trauer.",
+      "targetText": "Familia este în doliu."
     },
     {
       "sourceText": "In der Trauerzeit tragen viele Menschen schwarze Kleidung.",
-      "targetText": "În timpul perioadei de doliu, mulți oameni poartă haine negre."
+      "targetText": "În perioada de doliu, mulți oameni poartă haine negre."
     },
     {
-      "sourceText": "Die Trauer kann sich auf verschiedene Weise zeigen, zum Beispiel durch Weinen oder Schweigen.",
-      "targetText": "Durerea sufletească se poate manifesta în diferite moduri, de exemplu prin plâns sau tăcere."
-    },
-    {
-      "sourceText": "Er zeigte seine Trauer offen und sprach oft über seine Gefühle.",
-      "targetText": "El și-a arătat durerea sufletească deschis și vorbea adesea despre sentimentele sale."
+      "sourceText": "Das ganze Land trägt Trauer.",
+      "targetText": "Toată țara este în doliu."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Sufletească“ kommt von „suflet“ (Seele). Denke an „Soul“ im Englischen, um die Verbindung zur Seele zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Das lateinische „dolor“ ist die Wurzel von „durere“ – wenn du andere romanische Sprachen kennst, erkennst du ähnliche Wörter wie französisch „douleur“."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „durere“ klingt ähnlich wie das deutsche Wort „Dauer“, aber es bedeutet Schmerz – stell dir vor, der Schmerz dauert lange, so merkst du dir „durere“."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „durere sufletească“ mit dem Bild eines gebrochenen Herzens, das tiefen seelischen Schmerz ausdrückt."
+      "text": "„A purta doliu“ heißt „Trauer tragen“, also schwarze Kleidung."
     }
   ],
   "media": {

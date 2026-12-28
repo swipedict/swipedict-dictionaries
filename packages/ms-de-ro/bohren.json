@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-bohren",
-  "parent": "ms-ro-a-perfore-1e33b413@fb7f0093b238b09f1d62436b14799cd7",
+  "parent": "ms-ro-a-gauri-263a8d7d@7ba0754a4f1edfaf70ac57f390b19df2",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:actions-verbs",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,46 +33,19 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a perfore",
-    "definition": "a face o gaură într-un material folosind un burghiu",
-    "pronunciation": "/a peʁfoˈre/",
+    "headword": "a găuri",
+    "definition": "a face o gaură cu o unealtă",
+    "pronunciation": "/a ɡə.uˈri/",
     "etymology": {
       "explanation": {
-        "sourceText": "Stammt vom lateinischen „perforare“, was „durchbohren“ bedeutet, verwandt mit „forare“ (bohren).",
-        "targetText": "Provine din latinescul „perforare“, care înseamnă „a străpunge“ sau „a găuri“, înrudit cu verbul „forare“."
+        "sourceText": "„a găuri“ ist im Rumänischen entstanden, aus „gaură“ (Loch).",
+        "targetText": "Verbul „a găuri“ s-a format în română din „gaură“."
       },
-      "source": "DEX, Wiktionary"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Häufig in Handwerk und Technik verwendet."
+    "additional": "Konjugation: „găuresc, găurești, găurește“. Oft sagt man „a face o gaură“ (ein Loch machen)."
   },
-  "senses": [
-    {
-      "gloss": "Bohrmaschine",
-      "explanation": {
-        "sourceText": "Ein Werkzeug zum Bohren von Löchern.",
-        "targetText": "Un instrument folosit pentru a face găuri."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Bohrmaschine ist sehr leistungsstark.",
-          "targetText": "Mașina de perforat este foarte puternică."
-        }
-      ]
-    },
-    {
-      "gloss": "Bohrschraube",
-      "explanation": {
-        "sourceText": "Eine spezielle Schraube, die zum Bohren verwendet wird.",
-        "targetText": "Un șurub special folosit pentru perforare."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich brauche eine Bohrschraube.",
-          "targetText": "Am nevoie de o șurub de perforare."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Bohrer",
@@ -93,60 +66,32 @@
   ],
   "antonyms": [
     {
-      "sourceText": "verstopfen",
-      "targetText": "a închide"
+      "sourceText": "zustopfen",
+      "targetText": "a astupa"
     }
   ],
   "examples": [
     {
-      "sourceText": "Ich bohre ein Loch in die Wand.",
-      "targetText": "Eu perforez un orificiu în perete."
-    },
-    {
-      "sourceText": "Bohrst du das Holz?",
-      "targetText": "Perforezi lemnul?"
-    },
-    {
       "sourceText": "Der Handwerker bohrt das Metall.",
-      "targetText": "Meșteșugarul perforează metalul."
+      "targetText": "Meșterul găurește metalul."
     },
     {
-      "sourceText": "Wir bohren morgen!",
-      "targetText": "Noi perforăm mâine!"
+      "sourceText": "Ich bohre ein Loch in die Wand.",
+      "targetText": "Fac o gaură în perete."
     },
     {
-      "sourceText": "Bohrt ihr die Fliesen?",
-      "targetText": "Perforați plăcile?"
+      "sourceText": "Bohrst du das Brett?",
+      "targetText": "Găurești scândura?"
     },
     {
-      "sourceText": "Sie bohren gerne.",
-      "targetText": "Ei perforază cu plăcere."
-    },
-    {
-      "sourceText": "Ich habe ein neues Loch gebohrt.",
-      "targetText": "Am perforat o nouă gaură."
-    },
-    {
-      "sourceText": "Er bohrte das Metall vorangehend.",
-      "targetText": "El perfora metalul anterior."
-    },
-    {
-      "sourceText": "Wir werden das Holz bohren.",
-      "targetText": "Noi vom perfora lemnul."
+      "sourceText": "Holz lässt sich leicht bohren.",
+      "targetText": "Lemnul se găurește ușor."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„a perfore“ klingt wie „perform“ – stelle dir vor, wie das Werkzeug eine perfekte Aktion ausführt, um ein Loch zu bohren!"
-    },
-    {
-      "lang": "de",
-      "text": "Denke an das lateinische „perforare“ – „durchbohren“ – und verbinde es mit dem Bild eines Bohrers, der ein Loch macht."
-    },
-    {
-      "lang": "de",
-      "text": "Die Endungen „-ez“, „-ezi“, „-ează“ helfen dir, die Konjugation von „a perfore“ zu merken – wie kleine Löcher, die sich öffnen."
+      "text": "„Gaură“ ist das Loch: „A găuri“ heißt also wörtlich „lochen“."
     }
   ],
   "media": {

@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-abonnieren",
-  "parent": "ms-ro-a-abonare-95c54507@6d1300ffb6f433bf8c86e2ac81a278b3",
+  "parent": "ms-ro-a-se-abona-2ef48062@bb848c9d11ee81e0f9143c324a678589",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -25,24 +25,24 @@
     "etymology": {
       "explanation": {
         "sourceText": "Das Verb „abonnieren“ leitet sich vom Substantiv „Abonnement“ ab, das aus dem Französischen stammt und auf das lateinische 'abonnare' zurückgeht.",
-        "targetText": "Verbul „a abonare” derivă din substantivul „abonament”, care provine din franceză și la rândul său din latină 'abonnare'."
+        "targetText": "Verbul german „abonnieren“ provine din francezul „abonner“."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
   },
   "target": {
     "lang": "ro",
-    "headword": "a abonare",
-    "definition": "A se înscrie pentru livrarea sau utilizarea regulată a unor bunuri sau servicii.",
-    "pronunciation": "/a aboˈnare/",
+    "headword": "a se abona",
+    "definition": "a face un abonament la un ziar sau la un serviciu",
+    "pronunciation": "/a se a.boˈna/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a abonare“ wurde aus dem Französischen übernommen, das vom lateinischen 'abonnare' abstammt, was 'unterzeichnen' bedeutet.",
-        "targetText": "Verbul românesc „a abonare” este împrumutat din franceză, provenind din latină 'abonnare', care înseamnă 'a semna'."
+        "sourceText": "„a se abona“ kommt vom französischen „abonner“.",
+        "targetText": "Verbul „a se abona“ provine din francezul „abonner“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb, Konjugation nach -a."
+    "additional": "Rückbezüglich und mit „la“: „mă abonez la un ziar“ (ich abonniere eine Zeitung)."
   },
   "senses": [],
   "relatedWords": [
@@ -56,7 +56,7 @@
     },
     {
       "sourceText": "kündigen",
-      "targetText": "a anula"
+      "targetText": "a rezilia"
     },
     {
       "sourceText": "registrieren",
@@ -66,43 +66,31 @@
   "antonyms": [
     {
       "sourceText": "kündigen",
-      "targetText": "a anula"
+      "targetText": "a rezilia"
     }
   ],
   "examples": [
     {
-      "sourceText": "Ich abonniere die Zeitung jeden Monat.",
-      "targetText": "Eu abonarez ziarul în fiecare lună."
+      "sourceText": "Ich abonniere eine Zeitung.",
+      "targetText": "Mă abonez la un ziar."
     },
     {
       "sourceText": "Sie hat den Newsletter abonniert.",
-      "targetText": "Ea a abonat newsletter-ul."
+      "targetText": "Ea s-a abonat la newsletter."
     },
     {
       "sourceText": "Wir abonnieren einen Streaming-Dienst.",
-      "targetText": "Noi abonăm un serviciu de streaming."
+      "targetText": "Ne abonăm la un serviciu de streaming."
     },
     {
-      "sourceText": "Du kannst den Dienst jederzeit abonnieren oder kündigen.",
-      "targetText": "Poți să abonezi sau să anulezi serviciul oricând."
+      "sourceText": "Möchtest du den Kanal abonnieren?",
+      "targetText": "Vrei să te abonezi la canal?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Verb „a abonare“ klingt fast gleich und hat die gleiche Bedeutung – das erleichtert das Lernen für deutsche Muttersprachler."
-    },
-    {
-      "lang": "de",
-      "text": "Das Verb „abonnieren“ ist eng mit dem Substantiv „Abonnement“ verbunden – beide stammen vom lateinischen 'abonnare'. So kannst du dir die Bedeutung als 'sich anmelden' leicht merken."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du 'abonierst' einen Dienst, indem du dich verbindlich anmeldest – das hilft dir, die Bedeutung als regelmäßige Anmeldung zu behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde das Wort mit dem englischen 'to subscribe' – ähnlich klingend und mit verwandter Bedeutung."
+      "text": "In „a se abona“ hörst du „Abo“: Wer ein Abo hat, ist „abonat“."
     }
   ],
   "media": {

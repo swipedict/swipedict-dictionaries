@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-falsch",
-  "parent": "ms-ro-fals-7658d2f9@61f9e719bfd9ee58f8e6370b2d067496",
+  "parent": "ms-ro-gresit-153379bb@899c2b265b9d5adb2ccb9829633bf765",
   "part_of_speech": "adjective",
   "tags": [
     "level:a1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:concepts-abstract",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,16 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "fals",
-    "definition": "Nu corect, greșit sau eronat.",
-    "pronunciation": "/fals/",
+    "headword": "greșit",
+    "definition": "care nu este corect",
+    "pronunciation": "/ɡreˈʃit/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adjektiv „fals“ stammt aus dem Lateinischen 'falsus', was 'gefälscht' oder 'falsch' bedeutet.",
-        "targetText": "Adjectivul românesc „fals” provine din latină, din 'falsus', care înseamnă 'fals' sau 'contrafăcut'."
+        "sourceText": "„greșit“ ist im Rumänischen entstanden, aus „a greși“ (sich irren).",
+        "targetText": "Cuvântul „greșit“ s-a format în română din „a greși“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Weiblich „greșită“, Mehrzahl „greșiți, greșite“. „Fals“ heißt gefälscht oder unecht."
   },
   "senses": [],
   "relatedWords": [
@@ -71,37 +72,25 @@
   "examples": [
     {
       "sourceText": "Das ist eine falsche Antwort.",
-      "targetText": "Aceasta este un răspuns fals."
+      "targetText": "Acesta este un răspuns greșit."
+    },
+    {
+      "sourceText": "Das ist falsch.",
+      "targetText": "Este greșit."
     },
     {
       "sourceText": "Er hat die falsche Tür geöffnet.",
       "targetText": "El a deschis ușa greșită."
     },
     {
-      "sourceText": "Falsche Informationen können Probleme verursachen.",
-      "targetText": "Informațiile false pot cauza probleme."
-    },
-    {
-      "sourceText": "Das ist nicht wahr, sondern falsch.",
-      "targetText": "Aceasta nu este adevărat, ci fals."
+      "sourceText": "Du hast die falsche Nummer.",
+      "targetText": "Ai numărul greșit."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Beide Wörter stammen vom lateinischen 'falsus' ab – denk an 'falsch' und 'fals' als Zwillinge."
-    },
-    {
-      "lang": "de",
-      "text": "Das 'sch' im Deutschen wird im Rumänischen zu 's' – so wird aus 'falsch' das einfache 'fals'."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „fals“ ist fast identisch mit dem deutschen „falsch“ – das macht das Merken sehr einfach."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir: Wenn etwas nicht stimmt, ist es 'falsch' auf Deutsch und 'fals' auf Rumänisch."
+      "text": "„Greșeală“ ist der Fehler, „greșit“ heißt „falsch“."
     }
   ],
   "media": {

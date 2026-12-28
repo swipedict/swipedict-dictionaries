@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-esszimmer",
-  "parent": "ms-ro-dining-02d23b9e@6a4dd9262427e5cf8fbac295d957548a",
+  "parent": "ms-ro-sufragerie-a9273ac5@b4de28eb99d9c97ae8cf9ed1c1c1c3c4",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:home-living",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,18 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "dining",
-    "genus": "neuter",
-    "definition": "Cameră dintr-o locuință destinată în mod special pentru a lua masa.",
-    "pronunciation": "/ˈsa.lă de ˈmɨn.kat/",
+    "headword": "sufragerie",
+    "genus": "feminine",
+    "definition": "camera în care se servește masa",
+    "pronunciation": "/su.fra.d͡ʒeˈri.e/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort 'sală' stammt vom lateinischen 'sala' ab, was 'großer Raum' bedeutet. 'De mâncat' ist eine Präpositionalphrase, die 'zum Essen' bedeutet und aus dem Verb 'a mânca' (essen) gebildet wird, das vom lateinischen 'manducare' abstammt.",
-        "targetText": "Cuvântul românesc „sală” provine din latină, din termenul 'sala', care însemna 'sală mare'. Expresia „de mâncat” este o construcție prepozițională formată din verbul 'a mânca', derivat din latinul 'manducare', care înseamnă 'a mesteca' sau 'a mânca'."
+        "sourceText": "„sufragerie“ ist im Rumänischen entstanden, aus „sufragiu“ (früher: Diener bei Tisch).",
+        "targetText": "Cuvântul „sufragerie“ s-a format în română din „sufragiu“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Die rumänische Übersetzung ist eine Umschreibung, da es kein einzelnes Wort für 'Esszimmer' gibt."
+    "additional": "In vielen Wohnungen ist die „sufragerie“ zugleich das Wohnzimmer."
   },
   "senses": [],
   "relatedWords": [
@@ -62,44 +62,28 @@
     },
     {
       "sourceText": "Wohnzimmer",
-      "targetText": "living"
+      "targetText": "cameră de zi"
     }
   ],
   "antonyms": [],
   "examples": [
     {
       "sourceText": "Das Esszimmer ist neben der Küche.",
-      "targetText": "Sala de mâncat este lângă bucătărie."
+      "targetText": "Sufrageria este lângă bucătărie."
     },
     {
       "sourceText": "Wir haben einen großen Tisch im Esszimmer.",
-      "targetText": "Avem o masă mare în sala de mâncat."
+      "targetText": "Avem o masă mare în sufragerie."
     },
     {
-      "sourceText": "Im Esszimmer essen wir jeden Abend zusammen.",
-      "targetText": "În sala de mâncat mâncăm împreună în fiecare seară."
-    },
-    {
-      "sourceText": "Das Esszimmer ist hell und freundlich eingerichtet.",
-      "targetText": "Sala de mâncat este amenajată luminoasă și primitoare."
+      "sourceText": "Wir essen im Esszimmer.",
+      "targetText": "Mâncăm în sufragerie."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'sală' klingt ähnlich wie das deutsche 'Saal' und bedeutet einen großen Raum – das hilft dir, 'sală de mâncat' als Esszimmer zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Das Verb 'a mânca' (essen) kommt vom lateinischen 'manducare', das du dir als 'mandeln kauen' vorstellen kannst, um die Bedeutung zu behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass 'Esszimmer' wörtlich 'Ess-Zimmer' heißt – also der Raum, in dem man isst. Im Rumänischen benutzt man dafür die Umschreibung 'sală de mâncat', was 'Saal zum Essen' bedeutet."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du sitzt in einem großen 'Saal' und 'mankst' (isst) dort – so kannst du dir 'sală de mâncat' gut merken."
+      "text": "In der „sufragerie“ steht in vielen rumänischen Wohnungen der große Tisch für die Gäste."
     }
   ],
   "media": {

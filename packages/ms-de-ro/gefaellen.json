@@ -14,22 +14,22 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
-    "headword": "gefällen",
+    "headword": "gefallen",
     "definition": "jemandem angenehm oder sympathisch sein",
     "pronunciation": "/ɡəˈfɛːlən/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das Verb „gefällen“ stammt vom mittelhochdeutschen „gefallen“ ab, das auf das althochdeutsche „falehan“ zurückgeht und „zufrieden sein“ bedeutet.",
-        "targetText": "Verbul german „gefällen“ provine din germana mijlocie „gefallen“, derivat din althochdeutsch „falehan“, care înseamnă „a fi mulțumit“."
+        "sourceText": "Das Verb „gefallen“ stammt vom mittelhochdeutschen „gefallen“ ab, das auf das althochdeutsche „falehan“ zurückgeht und „zufrieden sein“ bedeutet.",
+        "targetText": "Verbul german „gefallen“ provine din germana mijlocie „gefallen“, derivat din althochdeutsch „falehan“, care înseamnă „a fi mulțumit“."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Oft im Kontext verwendet, wenn man über Vorlieben oder Geschmäcker spricht."
+    "additional": "Unregelmäßig und mit dem dritten Fall: „es gefällt mir, es hat mir gefallen“."
   },
   "target": {
     "lang": "ro",
@@ -131,7 +131,7 @@
       "targetText": "Imaginea ne-a plăcut foarte mult."
     },
     {
-      "sourceText": "Mir wird das neue Gerichte gefallen.",
+      "sourceText": "Mir wird das neue Gericht gefallen.",
       "targetText": "Îmi va plăcea noul preparat."
     },
     {
@@ -141,10 +141,6 @@
     {
       "sourceText": "Gefällt dir die Musik?",
       "targetText": "Îți place muzica?"
-    },
-    {
-      "sourceText": "Das gefallene Blatt liegt auf dem Boden.",
-      "targetText": "Frunza căzută e pe jos."
     }
   ],
   "learningTips": [

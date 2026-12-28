@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-getreide",
-  "parent": "ms-ro-cereala-e9b57777@de1c68484993945688759d5ce1fefbd3",
+  "parent": "ms-ro-cereale-a9d4e269@2ae4c80432a36a5bdb176a8fa879dfaf",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "cereală",
+    "headword": "cereale",
     "genus": "feminine",
     "definition": "Boabe de plante precum grâu, secară sau orz, folosite ca aliment.",
-    "pronunciation": "/t͡ʃe.reˈa.lə/",
+    "pronunciation": "/t͡ʃe.reˈa.le/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „cereală“ stammt vom lateinischen 'cerealis' ab, das 'zum Getreide gehörig' bedeutet und von 'Ceres', der römischen Göttin des Ackerbaus, abgeleitet ist. Ins Rumänische kam das Wort über das Französische, aus „céréale“.",
-        "targetText": "Cuvântul românesc „cereală” provine din latină 'cerealis', care înseamnă 'aparținând cerealelor', derivat de la Ceres, zeița romană a agriculturii. Cuvântul a intrat în română pe filieră franceză, din „céréale”."
+        "sourceText": "„cereale“ kommt vom französischen „céréale“.",
+        "targetText": "Cuvântul „cereale“ provine din francezul „céréale“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Meist in der Mehrzahl. Die Einzahl ist „cereală“."
   },
   "senses": [],
   "relatedWords": [
@@ -86,19 +87,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Cereală“ kommt von der römischen Göttin Ceres, die für die Landwirtschaft zuständig war – so kannst du dir das Wort gut merken."
-    },
-    {
-      "lang": "de",
-      "text": "Das feminine Genus von „cereală“ hilft dir, den Artikel „o cereală“ zu verwenden."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort „cereală“ klingt ähnlich wie das deutsche Wort „Zerealien“ – beide beziehen sich auf Getreideprodukte."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir „cereală“ als das, was in Müsli und Brot steckt – Getreidearten."
+      "text": "„Cereale“ sind auch die Frühstücksflocken."
     }
   ],
   "media": {

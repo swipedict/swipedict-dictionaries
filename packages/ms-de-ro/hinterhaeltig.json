@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-hinterhaeltig",
-  "parent": "ms-ro-subtil-3faab3ea@dfdc1b7951e3fef287ab233a6ca22c43",
+  "parent": "ms-ro-perfid-b9ebe2cc@e3e6e870c63517f02aed231543817d57",
   "part_of_speech": "adjective",
   "tags": [
     "level:c1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "subtil",
-    "definition": "viclean, perfid, într-o manieră necinstită",
-    "pronunciation": "/subˈtil/",
+    "headword": "perfid",
+    "definition": "care face rău pe ascuns",
+    "pronunciation": "/perˈfid/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „subtil“ hat seine Wurzeln im lateinischen „subtilis“, was „fein“ oder „schlüpfrig“ bedeutet. Ins Rumänische kam das Wort über das Französische, aus „subtil“.",
-        "targetText": "Cuvântul românesc „subtil“ provine din latină, de la „subtilis“, însemnând „fin“ sau „viclean“. Cuvântul a intrat în română pe filieră franceză, din „subtil”."
+        "sourceText": "„perfid“ kommt vom französischen „perfide“.",
+        "targetText": "Cuvântul „perfid“ provine din francezul „perfide“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Es wird benutzt, um subtile und hinterhältige Taktiken zu beschreiben."
+    "additional": "Weiblich „perfidă“, Mehrzahl „perfizi, perfide“."
   },
   "relatedWords": [
     {
@@ -65,56 +65,33 @@
   ],
   "antonyms": [
     {
-      "sourceText": "offen",
+      "sourceText": "ehrlich",
       "targetText": "cinstit"
     }
   ],
   "examples": [
     {
-      "sourceText": "Seine hinterhältigen Aktionen wurden schnell aufgedeckt.",
-      "targetText": "Acțiunile sale subtile au fost rapid descoperite."
+      "sourceText": "Er ist ein hinterhältiger Mensch.",
+      "targetText": "El este un om perfid."
     },
     {
-      "sourceText": "Hinterhältige Tricks sind unlautere Mittel.",
-      "targetText": "Trucurile subtile sunt mijloace necurate."
+      "sourceText": "Sie hat einen hinterhältigen Plan.",
+      "targetText": "Ea are un plan perfid."
     },
     {
-      "sourceText": "Sie hat hinterhältig ihre Pläne verborgen.",
-      "targetText": "Ea a ascuns subtil planurile sale."
-    },
-    {
-      "sourceText": "Er hat einen hinterhältigen Plan geschmiedet.",
-      "targetText": "A conceput un plan subtil."
-    },
-    {
-      "sourceText": "Hinterhältiges Verhalten wird nicht toleriert.",
-      "targetText": "Comportamentul subtil nu este tolerat."
-    },
-    {
-      "sourceText": "Das hinterhältige Manöver wurde sofort durchschaut.",
-      "targetText": "Manerul subtil a fost descoperit imediat."
+      "sourceText": "Das war hinterhältig von ihm.",
+      "targetText": "A fost perfid din partea lui."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „subtil“ klingt wie „subtil“ im Deutschen – denke an eine feine, hinterhältige Handlung, die schwer zu erkennen ist."
-    },
-    {
-      "lang": "de",
-      "text": "Erinnere dich an Situationen, in denen jemand hinterhältig gehandelt hat, um das Wort lebendig zu halten."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir eine geheime, feine Falle vor – das hilft dir, die Bedeutung von „subtil“ als hinterhältig zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „hinterhältig“ mit „subtil“ durch die Idee von versteckter List und Täuschung."
+      "text": "„Perfid“ gibt es auch im Deutschen, mit derselben Bedeutung."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

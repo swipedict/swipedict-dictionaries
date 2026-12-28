@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-fliege",
-  "parent": "ms-ro-musculita-cb8e1760@e4908117536ab67c5bc23bf0f1854b7d",
+  "parent": "ms-ro-musca-8d6d8d43@5fabd5128375529dfc3fe2f8d82b3ad4",
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,27 +33,24 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "musculiță",
+    "headword": "muscă",
     "genus": "feminine",
-    "definition": "Un insect mic care zboară și este adesea deranjant.",
-    "pronunciation": "/mu.skuˈli.t͡sə/",
+    "definition": "insectă mică zburătoare",
+    "pronunciation": "/ˈmus.kə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „musculiță“ ist eine Verkleinerungsform von „muscă“ (Fliege) und stammt vom lateinischen 'musca' ab, das direkt 'Fliege' bedeutet.",
-        "targetText": "Cuvântul românesc „musculiță” este o formă diminutivă a lui „muscă” și provine din latină, din cuvântul 'musca', care înseamnă direct 'muscă'."
+        "sourceText": "„muscă“ kommt vom lateinischen „musca“ (Fliege).",
+        "targetText": "Cuvântul „muscă“ provine din latinescul „musca“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „muște“. „Musculiță“ ist eine kleine Fliege."
   },
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Fliegenfänger",
-      "targetText": "capcana pentru musculițe"
-    },
-    {
       "sourceText": "Fliegenklatsche",
-      "targetText": "paletă pentru musculițe"
+      "targetText": "plici de muște"
     },
     {
       "sourceText": "Insekt",
@@ -62,43 +59,31 @@
     {
       "sourceText": "Mücke",
       "targetText": "țânțar"
+    },
+    {
+      "sourceText": "summen",
+      "targetText": "a bâzâi"
     }
   ],
   "antonyms": [],
   "examples": [
     {
       "sourceText": "Die Fliege sitzt auf dem Fenster.",
-      "targetText": "Musculița stă pe fereastră."
+      "targetText": "Musca stă pe geam."
     },
     {
       "sourceText": "Im Sommer gibt es viele Fliegen im Haus.",
-      "targetText": "În vară sunt multe musculițe în casă."
+      "targetText": "Vara sunt multe muște în casă."
     },
     {
       "sourceText": "Eine Fliege summt um mein Ohr.",
-      "targetText": "O musculiță bâzâie lângă urechea mea."
-    },
-    {
-      "sourceText": "Die Fliege ist ein kleines, aber lästiges Insekt.",
-      "targetText": "Musculița este un insect mic, dar deranjant."
+      "targetText": "O muscă bâzâie lângă urechea mea."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort „musculiță“ klingt wie „Muskel“ mit einem süßen Diminutiv, stelle dir eine kleine ‚muskelige‘ Fliege vor, die flink fliegt."
-    },
-    {
-      "lang": "de",
-      "text": "Die Endung '-iță' ist typisch für rumänische Verkleinerungsformen, also ist die ‚musculiță‘ eine kleine Fliege."
-    },
-    {
-      "lang": "de",
-      "text": "Erinnere dich an das lateinische Wort 'musca' für Fliege, das ähnlich klingt wie das rumänische „muscă“ und daraus „musculiță“ gebildet wurde."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde das Wort mit dem deutschen Verb ‚fliegen‘, denn die Fliege ist das Insekt, das fliegt – so merkst du dir die Bedeutung."
+      "text": "„Muscă“ ist die Fliege, „țânțar“ die Mücke."
     }
   ],
   "media": {

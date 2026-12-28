@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-unvorsichtig",
-  "parent": "ms-ro-neglijent-f937a591@71dea62753de7a1967169cc7051b1b2f",
+  "parent": "ms-ro-imprudent-0fa929cd@4df55e75c304b5552ae225456c07d9b6",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,47 +33,20 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "neglijent",
+    "headword": "imprudent",
     "genus": "masculine",
-    "definition": "a nu fi atent; a risca ceva",
-    "pronunciation": "/ne.ɡliˈʒent/",
+    "definition": "care nu este atent la pericole",
+    "pronunciation": "/im.pruˈdent/",
     "etymology": {
       "explanation": {
-        "sourceText": "„Neglijent“ stammt vom französischen „négligent“, aus dem Lateinischen „negligere“ (vernachlässigen), und beschreibt unaufmerksames Verhalten. Ins Rumänische kam das Wort über das Französische, aus „négligent“.",
-        "targetText": "Adjectivul „neglijent“ provine din franceza „négligent“, derivat din latină „negligere“, însemnând neglijent sau neatenționat. Cuvântul a intrat în română pe filieră franceză, din „négligent”."
+        "sourceText": "„imprudent“ kommt vom französischen „imprudent“.",
+        "targetText": "Cuvântul „imprudent“ provine din francezul „imprudent“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Neglijența poate cauza accidente și neplăceri în viața de zi cu zi."
+    "additional": "Weiblich „imprudentă“, Mehrzahl „imprudenți, imprudente“."
   },
-  "senses": [
-    {
-      "gloss": "leichtfertig",
-      "explanation": {
-        "sourceText": "Bedeutet Handeln ohne genug Überlegung.",
-        "targetText": "Înseamnă a acționa fără suficientă reflecție."
-      },
-      "examples": [
-        {
-          "sourceText": "Seine unvorsichtige Art kann Probleme verursachen.",
-          "targetText": "Natura lui neglijentă poate provoca probleme."
-        }
-      ]
-    },
-    {
-      "gloss": "nicht aufpassen",
-      "explanation": {
-        "sourceText": "Bedeutet Dinge zu riskieren durch Unachtsamkeit.",
-        "targetText": "Înseamnă a risca lucruri prin neatenție."
-      },
-      "examples": [
-        {
-          "sourceText": "Unvorsichtige Menschen übersehen oft Gefahren.",
-          "targetText": "Oamenii neglijenți adesea ignoră pericolele."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Aufmerksamkeit",
@@ -85,11 +58,11 @@
     },
     {
       "sourceText": "Risiko",
-      "targetText": "riscuri"
+      "targetText": "risc"
     },
     {
-      "sourceText": "Sorgfalt",
-      "targetText": "atenție"
+      "sourceText": "Unfall",
+      "targetText": "accident"
     }
   ],
   "antonyms": [
@@ -100,46 +73,22 @@
   ],
   "examples": [
     {
+      "sourceText": "Sei nicht so unvorsichtig!",
+      "targetText": "Nu fi atât de imprudent!"
+    },
+    {
       "sourceText": "Sein unvorsichtiges Verhalten führte zu einem Unfall.",
-      "targetText": "Comportamentul său neglijent a dus la un accident."
+      "targetText": "Comportamentul său imprudent a dus la un accident."
     },
     {
       "sourceText": "Unvorsichtige Entscheidungen können teuer werden.",
-      "targetText": "Deciziile neglijente pot deveni costisitoare."
-    },
-    {
-      "sourceText": "Sie hat immer unvorsichtige Bemerkungen gemacht.",
-      "targetText": "Ea face întotdeauna comentarii neglijente."
-    },
-    {
-      "sourceText": "Unvorsichtige Fahrer haben oft Probleme mit der Polizei.",
-      "targetText": "Șoferii neglijenți au adesea probleme cu poliția."
-    },
-    {
-      "sourceText": "Es ist unvorsichtig, bei Glatteis zu fahren.",
-      "targetText": "Este neglijent să conduci pe gheață."
-    },
-    {
-      "sourceText": "Unvorsichtig zu handeln kann schwere Folgen haben.",
-      "targetText": "A acționa neglijent poate avea consecințe grave."
+      "targetText": "Deciziile imprudente pot deveni costisitoare."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Unvorsichtig“ klingt ähnlich wie „negligent“ – beide bedeuten unachtsam, also pass auf!"
-    },
-    {
-      "lang": "de",
-      "text": "Denke an „neglijent“ als „ne=nein“ + „glijent“ ähnlich wie „lässig“ – also unachtsam und sorglos."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, jemand stolpert, weil er unvorsichtig war – das hilft dir, „neglijent“ zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere eine Szene, in der Unvorsichtigkeit zu einem lustigen Missverständnis führt – so bleibt das Wort im Kopf."
+      "text": "„Prudent“ heißt „vorsichtig“, „imprudent“ heißt „unvorsichtig“."
     }
   ],
   "media": {

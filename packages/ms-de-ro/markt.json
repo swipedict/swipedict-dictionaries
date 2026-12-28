@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-markt",
-  "parent": "ms-ro-targ-a1a00396@099cedb35598c563da4bf836a2a31cb1",
+  "parent": "ms-ro-piata-5025eee7@07faac9d0fb0f94b97d5845509d74e85",
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
-    "etymology:slavic",
+    "etymology:italian",
     "topic:places-geography",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,47 +34,20 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "târg",
-    "genus": "neuter",
-    "definition": "un loc sau o zonă unde se vând și se cumpără bunuri",
-    "pronunciation": "/tɨrɡ/",
+    "headword": "piață",
+    "genus": "feminine",
+    "definition": "loc unde se vând și se cumpără alimente și alte mărfuri",
+    "pronunciation": "/ˈpja.t͡sə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „târg“ stammt vom slawischen „tǫrgъ“, das einen Markt oder Handelsplatz bezeichnet.",
-        "targetText": "Cuvântul românesc „târg“ provine din slavona „tǫrgъ“, însemnând piață sau loc de comerț."
+        "sourceText": "„piață“ kommt vom italienischen „piazza“.",
+        "targetText": "Cuvântul „piață“ provine din italianul „piazza“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "„Târg“ ist häufig mit lokalen Festen verbunden, bei denen Verkäufer ihre Waren anbieten."
+    "additional": "„La piață“ heißt „auf dem Markt“. Ein Jahrmarkt oder eine Messe heißt „târg“."
   },
-  "senses": [
-    {
-      "gloss": "Markt / Verkaufsplatz",
-      "explanation": {
-        "sourceText": "Bezieht sich auf den Platz, wo Waren angeboten werden.",
-        "targetText": "Se referă la locul unde se oferă și se vând bunuri."
-      },
-      "examples": [
-        {
-          "sourceText": "Es gibt viele Stände auf dem Markt.",
-          "targetText": "Sunt multe standuri la târg."
-        }
-      ]
-    },
-    {
-      "gloss": "Marktplatz",
-      "explanation": {
-        "sourceText": "Der zentrale Platz in einer Stadt, häufig von Geschäften umgeben.",
-        "targetText": "Locul central al unui oraș, adesea înconjurat de magazine."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Marktplatz ist immer voll.",
-          "targetText": "Piața este întotdeauna plină."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Kunde",
@@ -90,57 +63,28 @@
     },
     {
       "sourceText": "Waren",
-      "targetText": "bunuri"
+      "targetText": "mărfuri"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Wüste",
-      "targetText": "pustiu"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Er geht jeden Samstag auf den Markt.",
-      "targetText": "El merge în fiecare sâmbătă la târg."
+      "targetText": "El merge în fiecare sâmbătă la piață."
     },
     {
       "sourceText": "Auf dem Markt gibt es viele frische Lebensmittel.",
-      "targetText": "La târg sunt multe alimente proaspete."
+      "targetText": "La piață sunt multe alimente proaspete."
     },
     {
       "sourceText": "Der Markt ist heute sehr belebt.",
-      "targetText": "Târgul este foarte aglomerat astăzi."
-    },
-    {
-      "sourceText": "Ich kaufe oft Blumen auf dem Markt.",
-      "targetText": "Cumpăr adesea flori de la târg."
-    },
-    {
-      "sourceText": "Die Preise auf dem Markt sind günstig.",
-      "targetText": "Prețurile la târg sunt accesibile."
-    },
-    {
-      "sourceText": "Wir haben frisches Obst auf dem Markt gekauft.",
-      "targetText": "Am cumpărat fructe proaspete la târg."
+      "targetText": "Piața este foarte aglomerată astăzi."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „Markt“ und „târg“ helfen dir, an Handel und Tausch zu denken."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir den Satz: „Ich liebe den Markt, viele Waren warten auf den Târg!“"
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, wie auf dem „târg“ bunte Stände und frische Waren angeboten werden."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „târg“ mit „Tag“ – an einem Markt-Tag ist immer viel los und viele Menschen kommen zusammen."
+      "text": "„Piață“ klingt wie das italienische „piazza“ und heißt auch „Platz“."
     }
   ],
   "media": {

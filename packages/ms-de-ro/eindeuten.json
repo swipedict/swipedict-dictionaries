@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-eindeuten",
-  "parent": "ms-ro-a-indica-3800283f@d706b8a2c432cf670adfbdeec84c4584",
+  "parent": "ms-ro-a-indica-ca134df1@e89c9f9614b249db9ae474411386bdf2",
   "part_of_speech": "verb",
   "tags": [
     "level:b2",
@@ -14,65 +14,38 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
-    "headword": "eindeuten",
-    "definition": "etwas andeuten oder einen Hinweis darauf geben",
-    "pronunciation": "/ˈaɪnˌdɔʏtən/",
+    "headword": "hindeuten",
+    "definition": "auf etwas hinweisen, ein Zeichen für etwas sein",
+    "pronunciation": "/ˈhɪnˌdɔɪ̯tn̩/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das Verb „eindeuten“ setzt sich aus „ein“ und „deuten“ zusammen, wobei „deuten“ vom mittelhochdeutschen „diuten“ stammt und „deuten“ oder „erklären“ bedeutet.",
-        "targetText": "Verbul „eindeuten“ provine din combinarea lui „ein“ și „deuten“, unde „deuten“ înseamnă a indica sau a explica."
+        "sourceText": "Zusammengesetzt aus „hin“ und „deuten“ (zeigen, auslegen).",
+        "targetText": "Format din „hin“ („într-acolo“) și „deuten“ („a arăta, a interpreta“)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Wird oft verwendet, um das Interpretieren oder Erklären von Signalen oder Hinweisen zu beschreiben."
+    "additional": "Immer mit „auf“: „auf etwas hindeuten“."
   },
   "target": {
     "lang": "ro",
     "headword": "a indica",
-    "definition": "a indica sau a oferi un indiciu despre ceva",
+    "definition": "a arăta spre ceva, a fi un semn pentru ceva",
     "pronunciation": "/a in.diˈka/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a indica“ stammt vom lateinischen „indicare“ ab, was „zeigen“ oder „hinweisen“ bedeutet und wird für Hinweise oder Signale verwendet. Ins Rumänische kam das Wort über das Französische, aus „indiquer“.",
-        "targetText": "Verbul românesc „a indica“ provine din latină, din „indicare“, care înseamnă a arăta sau a semnala. Cuvântul a intrat în română pe filieră franceză, din „indiquer”."
+        "sourceText": "„a indica“ kommt vom französischen „indiquer“.",
+        "targetText": "Verbul „a indica“ provine din francezul „indiquer“."
       },
-      "source": "AI, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Oft genutzt, um etwas zu zeigen, was nicht direkt gesagt wird, sondern durch Hinweise klar wird."
+    "additional": "Konjugation: „indic, indici, indică“. Im Rumänischen ohne „auf“: „totul indică o greșeală“."
   },
-  "senses": [
-    {
-      "gloss": "anzeichen",
-      "explanation": {
-        "sourceText": "Bedeutet, bestimmte Anzeichen zu zeigen, die auf eine Bedeutung hinweisen können.",
-        "targetText": "Înseamnă a arăta semne care pot indica un sens."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Dinge deuten darauf hin, dass es bald regnen wird.",
-          "targetText": "Lucrurile indică că va ploua în curând."
-        }
-      ]
-    },
-    {
-      "gloss": "deuten",
-      "explanation": {
-        "sourceText": "Beschreibt das Zeigen von Hinweisen oder Bedeutungen.",
-        "targetText": "Descrie arătarea unor indicii sau semnificații."
-      },
-      "examples": [
-        {
-          "sourceText": "Er deutet immer auf das Wesentliche hin.",
-          "targetText": "El indică întotdeauna esențialul."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Anzeichen",
@@ -99,66 +72,26 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich deute auf die Antwort.",
-      "targetText": "Eu indic răspunsul."
+      "sourceText": "Alles deutet auf einen Fehler hin.",
+      "targetText": "Totul indică o greșeală."
     },
     {
-      "sourceText": "Deutest du auf das Bild?",
-      "targetText": "Indici imaginea?"
+      "sourceText": "Die Spuren deuten auf ein Tier hin.",
+      "targetText": "Urmele indică un animal."
     },
     {
-      "sourceText": "Er deutet auf die Lösung.",
+      "sourceText": "Die Zahlen deuten darauf hin.",
+      "targetText": "Cifrele indică acest lucru."
+    },
+    {
+      "sourceText": "Er deutet auf die Lösung hin.",
       "targetText": "El indică soluția."
-    },
-    {
-      "sourceText": "Wir deuten auf die Tabelle.",
-      "targetText": "Noi indicăm tabela."
-    },
-    {
-      "sourceText": "Deutet ihr auf die Antwort?",
-      "targetText": "Indicați răspunsul?"
-    },
-    {
-      "sourceText": "Sie deuten auf die Konsequenzen.",
-      "targetText": "Ei indică consecințele."
-    },
-    {
-      "sourceText": "Ich habe die Ergebnisse eindeutig gedeutet.",
-      "targetText": "Am indicat rezultatele clar."
-    },
-    {
-      "sourceText": "Sie haben die Hinweise gedeutet.",
-      "targetText": "Au indicat indiciile."
-    },
-    {
-      "sourceText": "Er deutete immer korrekt.",
-      "targetText": "El indica întotdeauna corect."
-    },
-    {
-      "sourceText": "Ich werde auf die Lösung eindeutig deuten.",
-      "targetText": "Voi indica soluția clar."
-    },
-    {
-      "sourceText": "Ich würde darauf hinweisen, wenn ich könnte.",
-      "targetText": "Aș indica dacă aș putea."
-    },
-    {
-      "sourceText": "Deute auf die Antwort!",
-      "targetText": "Indică răspunsul!"
-    },
-    {
-      "sourceText": "Die klare Deutung ist notwendig.",
-      "targetText": "De binele indicat este necesar."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A indica“ ist wie „deuten“ – beide zeigen auf etwas Wichtiges, das man erkennen soll."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, du zeigst mit dem Finger auf einen Hinweis – so merkst du dir „a indica“."
+      "text": "In „a indica“ steckt das Indiz: „Indiciu“ ist der Hinweis."
     }
   ],
   "media": {

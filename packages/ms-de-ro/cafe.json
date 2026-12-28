@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-cafe",
-  "parent": "ms-ro-cafea-f54f1358@ab0966b8e26795f9f5f7f39188cb8f4f",
+  "parent": "ms-ro-cafenea-89c297b1@80a931e47516021762f9dbeed4c841d6",
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,47 +34,20 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "cafea",
+    "headword": "cafenea",
     "genus": "feminine",
-    "definition": "un loc unde se servește cafea și mese ușoare",
-    "pronunciation": "/kaˈfe̯a/",
+    "definition": "local unde se bea cafea",
+    "pronunciation": "/ka.feˈne̯a/",
     "etymology": {
       "explanation": {
-        "sourceText": "„cafea“ ist aus dem Türkischen „kahve“ entlehnt, das seinerseits arabischen Ursprungs ist.",
-        "targetText": "Substantivul „cafea” este împrumutat din turcă, din „kahve”, cuvânt de origine arabă."
+        "sourceText": "„cafenea“ kommt vom türkischen „kahvehane“ (Kaffeehaus).",
+        "targetText": "Cuvântul „cafenea“ provine din turcescul „kahvehane“, care înseamnă „casă de cafea“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Cafea ist für Rumänen ein beliebtes Getränk, oft morgens und während des Aufenthalts in Cafés."
+    "additional": "Mehrzahl „cafenele“. „Cafea“ ist das Getränk, „cafenea“ das Lokal."
   },
-  "senses": [
-    {
-      "gloss": "Café im Freien",
-      "explanation": {
-        "sourceText": "Ein Café kann auch im Freien sein.",
-        "targetText": "Un loc unde se servește cafea în aer liber."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich sitze lieber im Café im Freien.",
-          "targetText": "Prefer să stau la cafea afară."
-        }
-      ]
-    },
-    {
-      "gloss": "Kaffeehaus",
-      "explanation": {
-        "sourceText": "Ein Café kann auch als Kaffeehaus betrachtet werden.",
-        "targetText": "Un loc unde se servește cafea și unde oamenii socializează."
-      },
-      "examples": [
-        {
-          "sourceText": "Das alte Kaffeehaus in der Stadt ist sehr bekannt.",
-          "targetText": "Vechea cafenea din oraș este foarte cunoscută."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Getränk",
@@ -93,16 +66,11 @@
       "targetText": "tort"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Restaurant",
-      "targetText": "bar"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich gehe gerne in ein Café.",
-      "targetText": "Îmi place să merg la o cafea."
+      "targetText": "Îmi place să merg la cafenea."
     },
     {
       "sourceText": "Wie viel kostet der Kaffee im Café?",
@@ -113,34 +81,14 @@
       "targetText": "Cafeneaua are o atmosferă minunată."
     },
     {
-      "sourceText": "Ich bestelle einen Kaffee im Café.",
-      "targetText": "Comand o cafea la cafenea."
-    },
-    {
-      "sourceText": "Das Café öffnet um sieben Uhr.",
-      "targetText": "Cafeneaua se deschide la șapte."
-    },
-    {
-      "sourceText": "Wir treffen uns im Café um 15 Uhr.",
-      "targetText": "Ne întâlnim la cafenea la ora 15."
+      "sourceText": "Wir treffen uns im Café.",
+      "targetText": "Ne întâlnim la cafenea."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke daran, dass „cafea“ nicht nur Kaffee bedeutet, sondern auch die gemütliche Atmosphäre eines Cafés – das hilft beim Merken!"
-    },
-    {
-      "lang": "de",
-      "text": "Die Endung „-ea“ in „cafea“ ist typisch für rumänische feminine Substantive – das hilft beim Erkennen."
-    },
-    {
-      "lang": "de",
-      "text": "Übe den Satz „Vino la cafea!“, um dir das Wort „cafea“ als Einladung zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du den Duft von Kaffee riechst, verbinde ihn mit „cafea“ und du bist sofort in einem rumänischen Café."
+      "text": "Merke dir den Satz „O cafea la cafenea“: ein Kaffee im Café."
     }
   ],
   "media": {

@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-der-vorwurf",
-  "parent": "ms-ro-acuzatie-31bed4e6@24f9162f7e4b234d57b2a8015014ce15",
+  "parent": "ms-ro-repros-8bb3bc08@9f7d47c861674d23e4079c952a3b3e8d",
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "acuzație",
-    "genus": "feminine",
-    "definition": "O afirmație prin care se reproșează cuiva un comportament greșit sau o vină.",
-    "pronunciation": "/akuzaˈt͡sie/",
+    "headword": "reproș",
+    "genus": "neuter",
+    "definition": "observație prin care îi arăți cuiva o greșeală",
+    "pronunciation": "/reˈproʃ/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „acuzație“ stammt vom lateinischen 'accusatio', was ‚Anschuldigung‘ oder ‚Vorwurf‘ bedeutet. Ins Rumänische kam das Wort über das Französische, aus „accusation“.",
-        "targetText": "Cuvântul românesc „acuzație“ provine din latină, de la 'accusatio', care înseamnă „acuzație“ sau „învinovățire“. Cuvântul a intrat în română pe filieră franceză, din „accusation”."
+        "sourceText": "„reproș“ kommt vom französischen „reproche“.",
+        "targetText": "Cuvântul „reproș“ provine din francezul „reproche“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „reproșuri“. „Acuzație“ ist stärker und heißt „Anschuldigung“."
   },
   "senses": [],
   "relatedWords": [
@@ -53,15 +54,15 @@
     },
     {
       "sourceText": "Beschuldigung",
-      "targetText": "învinovățire"
+      "targetText": "învinuire"
     },
     {
       "sourceText": "Kritik",
       "targetText": "critică"
     },
     {
-      "sourceText": "Vorwurfsvoll",
-      "targetText": "acuzațios"
+      "sourceText": "vorwerfen",
+      "targetText": "a reproșa"
     }
   ],
   "antonyms": [
@@ -72,38 +73,26 @@
   ],
   "examples": [
     {
-      "sourceText": "Er machte ihr einen schweren Vorwurf.",
-      "targetText": "I-a adus o acuzație grea."
+      "sourceText": "Er machte ihr einen Vorwurf.",
+      "targetText": "El i-a făcut un reproș."
     },
     {
       "sourceText": "Der Vorwurf traf ihn unerwartet.",
-      "targetText": "Acuzația l-a luat prin surprindere."
+      "targetText": "Reproșul l-a luat prin surprindere."
     },
     {
-      "sourceText": "Sie reagierte auf den Vorwurf mit Schweigen.",
-      "targetText": "A răspuns acuzației prin tăcere."
+      "sourceText": "Ich mache dir keine Vorwürfe.",
+      "targetText": "Nu îți fac reproșuri."
     },
     {
-      "sourceText": "Vorwürfe können eine Beziehung belasten.",
-      "targetText": "Acuzațiile pot afecta o relație."
+      "sourceText": "Das war kein Vorwurf.",
+      "targetText": "Nu era un reproș."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'acuzație' klingt ähnlich wie das deutsche 'Accusation' im Englischen – das hilft beim Merken."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort endet auf '-ție', eine typische Endung für abstrakte Substantive im Rumänischen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, jemand wirft dir eine 'Acuzație' zu – so merkst du dir die Bedeutung von Vorwurf."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'acuzație' mit dem lateinischen Ursprung 'accusatio', um die Bedeutung als Anschuldigung zu verstehen."
+      "text": "Das Verb heißt „a reproșa“ (vorwerfen)."
     }
   ],
   "media": {

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-einwickeln",
-  "parent": "ms-ro-a-invalui-76ca8cf5@d751573a3c3afa05d92239348f89036c",
+  "parent": "ms-ro-a-inveli-f7cfad85@079ffe0974fd4ac9f046618dd82a25ce",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:slavic",
     "topic:actions-verbs",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -29,21 +29,21 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb. Häufig in der Verpackungs- und Geschenkeforschung verwendet."
+    "additional": "Regelmäßiges Verb. Oft für Geschenke und Lebensmittel verwendet."
   },
   "target": {
     "lang": "ro",
-    "headword": "a învălui",
-    "definition": "a acoperi sau a împacheta ceva",
-    "pronunciation": "/a ɨn.vəˈlwi/",
+    "headword": "a înveli",
+    "definition": "a acoperi ceva de jur împrejur cu un material",
+    "pronunciation": "/a ɨn.veˈli/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a învălui“ stammt vom lateinischen „involvere“ ab, was „einwickeln, umhüllen“ bedeutet. Es ist verwandt mit dem lateinischen „volvere“ (drehen, rollen).",
-        "targetText": "Verbul românesc „a învălui“ derivă din latinescul „involvere“, care înseamnă „a înfășura, a înveli“, fiind legat de „volvere“ (a răsuci, a învârti)."
+        "sourceText": "„a înveli“ kommt vermutlich vom altslawischen „valiti“ (wälzen).",
+        "targetText": "Verbul „a înveli“ provine probabil din slavul vechi „valiti“, care înseamnă „a rostogoli“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Wird häufig verwendet, um die Handlung des Umhüllens von Objekten zu beschreiben."
+    "additional": "Konjugation: „învelesc, învelești, învelește“. Auch zudecken heißt „a înveli“."
   },
   "relatedWords": [
     {
@@ -66,39 +66,36 @@
   "antonyms": [
     {
       "sourceText": "auswickeln",
-      "targetText": "desfășura"
+      "targetText": "a desface"
     }
   ],
   "examples": [
     {
       "sourceText": "Ich wickele das Geschenk ein.",
-      "targetText": "Eu învălui cadoul."
+      "targetText": "Învelesc cadoul."
     },
     {
       "sourceText": "Ich habe die Blumen in Zeitungspapier eingewickelt.",
-      "targetText": "Am învăluit florile în hârtie de ziar."
+      "targetText": "Am învelit florile în hârtie de ziar."
     },
     {
-      "sourceText": "Ich werde die Produkte in Folie einwickeln.",
-      "targetText": "Voi învălui produsele în folie."
+      "sourceText": "Wickel das Brot bitte ein.",
+      "targetText": "Învelește, te rog, pâinea."
     },
     {
-      "sourceText": "Ich würde das Buch sicher einwickeln.",
-      "targetText": "Aș învălui cu siguranță cartea."
+      "sourceText": "Sie wickelt das Baby in eine Decke ein.",
+      "targetText": "Ea învelește copilul într-o pătură."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Präfix „în-“ in „a învălui“ entspricht dem deutschen „ein-“ und hilft dir, die Bedeutung als ‚hineinwickeln‘ oder ‚umhüllen‘ zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische „a învălui“ klingt ähnlich wie „einwickeln“ und hat das lateinische „involvere“ als Ursprung – stell dir vor, du wickelst (wickeln) etwas ein und „in“ ist das gleiche wie im Deutschen!"
+      "text": "„Învelitoare“ ist die Hülle, zum Beispiel der Umschlag eines Schulhefts."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

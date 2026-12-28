@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-verscheuchen",
-  "parent": "ms-ro-a-speria-17bde35f@743e7d1001528984799eea8665dd00d5",
+  "parent": "ms-ro-a-alunga-48178346@ab1bae573c67f6b63ec164d71c0c3e8c",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,17 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a speria",
-    "definition": "A face pe cineva sau ceva să fugă prin a-l speria sau a-l alunga.",
-    "pronunciation": "/a speˈri.a/",
+    "headword": "a alunga",
+    "definition": "a face pe cineva să plece",
+    "pronunciation": "/a a.lunˈɡa/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a speria“ stammt vom lateinischen Verb 'exspirare' ab, das ursprünglich 'ausatmen' bedeutete, sich aber im Rumänischen zu 'a speria' entwickelte, mit der Bedeutung 'jemanden erschrecken'.",
-        "targetText": "Verbul românesc „a speria” derivă din verbul latin 'exspirare', care inițial însemna 'a expira', dar în română a evoluat cu sensul de 'a speria' sau 'a înspăimânta'."
+        "sourceText": "„a alunga“ kommt vom volkslateinischen „allongare“ (entfernen).",
+        "targetText": "Verbul „a alunga“ provine din latina populară, de la „allongare“."
       },
-      "source": "Dicționare etimologice, Analize lingvistice"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Verb der 1. Konjugation, regelmäßig."
+    "additional": "Konjugation: „alung, alungi, alungă“. „A speria“ heißt „erschrecken“."
   },
   "senses": [],
   "relatedWords": [
@@ -72,37 +72,21 @@
   "examples": [
     {
       "sourceText": "Der Hund verscheuchte die Vögel im Garten.",
-      "targetText": "Câinele a speriat păsările din grădină."
+      "targetText": "Câinele a alungat păsările din grădină."
     },
     {
-      "sourceText": "Bitte verscheuche die Katze nicht, sie ist ängstlich.",
-      "targetText": "Te rog să nu sperii pisica, este speriată."
+      "sourceText": "Verscheuch bitte die Katze nicht!",
+      "targetText": "Te rog, nu alunga pisica!"
     },
     {
       "sourceText": "Die lauten Geräusche verscheuchten die Kinder.",
-      "targetText": "Zgomotele puternice au speriat copiii."
-    },
-    {
-      "sourceText": "Er versuchte, die Insekten zu verscheuchen.",
-      "targetText": "El a încercat să alunge insectele."
+      "targetText": "Zgomotele puternice i-au alungat pe copii."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Stell dir vor, wie du mit einem lauten 'VERSCHREI' jemanden erschreckst und dadurch vertreibst – so merkst du dir 'verscheuchen'."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische 'a speria' klingt wie 'spirit' (Geist), etwas, das Angst macht und jemanden verscheucht."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'verscheuchen' mit 'scheuchen' – beide haben die Bedeutung, jemanden wegzujagen, und 'a speria' bedeutet jemanden durch Angst wegzujagen."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir: Wenn du jemanden 'speri'st, machst du ihm Angst, sodass er flieht – genau wie bei 'verscheuchen'."
+      "text": "„Alungă gândurile negre!“ heißt „Verscheuch die trüben Gedanken!“."
     }
   ],
   "media": {

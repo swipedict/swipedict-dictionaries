@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-gefuehle",
-  "parent": "ms-ro-sentiment-4372fd2b@8c133003ddef2ae475c36d16edc8031f",
+  "parent": "ms-ro-sentimente-3cfb4b12@5efb9e223c878c9c27fb93c45ae7563f",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "sentiment",
+    "headword": "sentimente",
     "genus": "neuter",
-    "definition": "O stare emoțională sau o senzație interioară pe care o experimentează o persoană.",
-    "pronunciation": "/senˈtimɛnt/",
+    "definition": "ceea ce simte cineva în sufletul său",
+    "pronunciation": "/sen.tiˈmen.te/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „sentiment“ stammt aus dem Französischen 'sentiment', das vom lateinischen 'sentire' (fühlen) abgeleitet ist.",
-        "targetText": "Cuvântul românesc „sentiment” provine din franceza 'sentiment', derivat din latină 'sentire', care înseamnă 'a simți'."
+        "sourceText": "„sentimente“ kommt vom französischen „sentiment“.",
+        "targetText": "Cuvântul „sentimente“ provine din francezul „sentiment“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Einzahl „sentiment“."
   },
   "senses": [],
   "relatedWords": [
@@ -56,8 +57,8 @@
       "targetText": "senzație"
     },
     {
-      "sourceText": "Gefühl haben",
-      "targetText": "a avea sentiment"
+      "sourceText": "fühlen",
+      "targetText": "a simți"
     },
     {
       "sourceText": "Stimmung",
@@ -80,30 +81,14 @@
       "targetText": "Sentimentele pot fi foarte diferite."
     },
     {
-      "sourceText": "Manchmal versteht man die eigenen Gefühle nicht.",
-      "targetText": "Uneori nu înțelegi propriile sentimente."
-    },
-    {
-      "sourceText": "Gefühle beeinflussen unser Verhalten.",
-      "targetText": "Sentimentele ne influențează comportamentul."
+      "sourceText": "Ich habe Gefühle für dich.",
+      "targetText": "Am sentimente pentru tine."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort 'Gefühl' und das rumänische 'sentiment' drücken beide innere Empfindungen aus."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische Wort 'sentiment' klingt wie das französische 'sentiment' – beide stammen vom lateinischen 'sentire' (fühlen)."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'sentiment' endet auf '-ment', ein häufiges Suffix für abstrakte Substantive im Rumänischen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du 'sinnst' tief nach und spürst deine 'sentimente' – so merkst du dir das Wort."
+      "text": "„Sentiment“ kennst du aus „sentimental“."
     }
   ],
   "media": {

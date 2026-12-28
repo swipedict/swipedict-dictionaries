@@ -1,11 +1,11 @@
 {
   "id": "ms-de-ro-stimmen",
-  "parent": "ms-ro-a-vota-cf92cc39@07192685acb94a83a691ea78204c64e4",
+  "parent": "ms-ro-a-fi-adevarat-284c4f4e@7124115e3871a5364bba5c36fa1045f1",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
-    "etymology:french",
-    "topic:people-society",
+    "etymology:internal",
+    "topic:concepts-abstract",
     "register:neutral",
     "property:action"
   ],
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "stimmen",
-    "definition": "die richtige Tonlage oder Übereinstimmung erzeugen",
+    "definition": "richtig oder wahr sein",
     "pronunciation": "/ˈʃtɪmən/",
     "etymology": {
       "explanation": {
@@ -29,141 +29,69 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Ein vielseitiges Verb, das in vielen Kontexten verwendet wird, vom Musizieren bis zu politischen Abstimmungen."
+    "additional": "Meist mit „das“ oder „es“: „Das stimmt.“ Ein Instrument stimmen heißt „a acorda“, abstimmen „a vota“."
   },
   "target": {
     "lang": "ro",
-    "headword": "a vota",
-    "definition": "a produce o armonie sau a fi în acord",
-    "pronunciation": "/a voˈta/",
+    "headword": "a fi adevărat",
+    "definition": "a corespunde realității",
+    "pronunciation": "/a fi a.de.vəˈrat/",
     "etymology": {
       "explanation": {
-        "sourceText": "„A vota“ stammt vom französischen „voter“, das aus dem lateinischen „votare“ abgeleitet ist, was „wählen“ bedeutet. Ins Rumänische kam das Wort über das Französische, aus „voter“.",
-        "targetText": "Verbul „a vota“ provine din francezul „voter“, derivat din latinul „votare“, care înseamnă „a vota“. Cuvântul a intrat în română pe filieră franceză, din „voter”."
+        "sourceText": "„adevărat“ ist im Rumänischen entstanden, aus „adevăr“ (Wahrheit).",
+        "targetText": "Cuvântul „adevărat“ s-a format în română din „adevăr“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Wird sowohl im politischen Kontext als auch in der Musik verwendet."
+    "additional": "„Für jemanden stimmen“ heißt „a vota pentru cineva“."
   },
-  "senses": [
-    {
-      "gloss": "Abstimmung (politisch)",
-      "explanation": {
-        "sourceText": "Bezieht sich auf den Akt, eine Stimme in Wahlen abzugeben.",
-        "targetText": "Se referă la actul de a vota într-o alegere."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Stimmen werden gezählt.",
-          "targetText": "Voturile sunt numărate."
-        }
-      ]
-    },
-    {
-      "gloss": "Harmonie (Musik)",
-      "explanation": {
-        "sourceText": "Bedeutet, in musikalischer Harmonie zu sein.",
-        "targetText": "Înseamnă a fi în armonie muzicală."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Stimmen im Chor stimmen perfekt überein.",
-          "targetText": "Vocile din cor se armonizează perfect."
-        }
-      ]
-    },
-    {
-      "gloss": "Ton (Akustik)",
-      "explanation": {
-        "sourceText": "Das bedeutet auch, einen bestimmten Ton zu erzeugen.",
-        "targetText": "Înseamnă și a produce un anumit sunet."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Klavierlehrer stimmt das Klavier.",
-          "targetText": "Profesorul de pian acordă pianul."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Akord",
-      "targetText": "acord"
+      "sourceText": "Fehler",
+      "targetText": "greșeală"
     },
     {
-      "sourceText": "Melodie",
-      "targetText": "melodie"
+      "sourceText": "Irrtum",
+      "targetText": "eroare"
     },
     {
-      "sourceText": "Ritm",
-      "targetText": "ritm"
+      "sourceText": "richtig",
+      "targetText": "corect"
     },
     {
-      "sourceText": "Ton",
-      "targetText": "ton"
+      "sourceText": "Wahrheit",
+      "targetText": "adevăr"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "disonnieren",
-      "targetText": "dezacorda"
+      "sourceText": "falsch sein",
+      "targetText": "a fi greșit"
     }
   ],
   "examples": [
     {
-      "sourceText": "Ich stimme dieser Entscheidung zu.",
-      "targetText": "Sunt de acord cu această decizie."
+      "sourceText": "Stimmt das?",
+      "targetText": "Este adevărat?"
     },
     {
-      "sourceText": "Stimmst du für diesen Kandidaten?",
-      "targetText": "Votezi pentru acest candidat?"
+      "sourceText": "Das stimmt nicht.",
+      "targetText": "Nu este adevărat."
     },
     {
-      "sourceText": "Sie stimmt mit mir überein.",
-      "targetText": "Ea este de acord cu mine."
+      "sourceText": "Es stimmt, was er sagt.",
+      "targetText": "Este adevărat ce spune."
     },
     {
-      "sourceText": "Wir stimmen im Chorus ein.",
-      "targetText": "Noi votăm în cor."
-    },
-    {
-      "sourceText": "Stimmt ihr dem Antrag zu?",
-      "targetText": "Sunteți de acord cu propunerea?"
-    },
-    {
-      "sourceText": "Sie stimmen beim Konzert harmonisch.",
-      "targetText": "Ei cântă armonios la concert."
-    },
-    {
-      "sourceText": "Ich habe für das Gesetz gestimmt.",
-      "targetText": "Am votat pentru lege."
-    },
-    {
-      "sourceText": "Ich werde im nächsten Jahr für ihn stimmen.",
-      "targetText": "Voi vota pentru el anul viitor."
-    },
-    {
-      "sourceText": "Ich würde stimmen, wenn ich könnte.",
-      "targetText": "Aș vota dacă aș putea."
-    },
-    {
-      "sourceText": "Stimme jetzt!",
-      "targetText": "Votează acum!"
+      "sourceText": "Die Rechnung stimmt.",
+      "targetText": "Nota de plată este corectă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Erinnere dich daran, dass „stimmen“ nicht nur politisch ist, sondern auch musikalisch – wie im Chor."
-    },
-    {
-      "lang": "de",
-      "text": "Merksatz: ‚Bei der Wahl sollst du dich abstimmen, aber beim Singen nicht!‘ So verknüpfst du „vota“ und „stimmen“."
-    },
-    {
-      "lang": "de",
-      "text": "Um „a vota“ zu merken, denke an die Aufregung bei Wahlen, wenn jeder seine Stimme abgeben möchte."
+      "text": "„Adevărat?“ als Frage heißt „Stimmt das?“ oder „Wirklich?“."
     }
   ],
   "media": {

@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-speisekarte",
-  "parent": "ms-ro-meniul-dec99545@bef5c2df0ae5da579ea247690f6b3164",
+  "parent": "ms-ro-meniu-1bd63db1@a66c77a2531e38336e576e899b9b3b73",
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "meniul",
+    "headword": "meniu",
     "genus": "neuter",
     "definition": "O listă sau un document într-un restaurant care arată mâncărurile și băuturile oferite.",
-    "pronunciation": "/meˈni.ul/",
+    "pronunciation": "/meˈni.u/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „meniu“ stammt aus dem Französischen 'menu', das ursprünglich 'detailliert' oder 'fein' bedeutete und vom lateinischen 'minutus' (klein, fein) abgeleitet ist.",
-        "targetText": "Cuvântul românesc „meniu” provine din francezul 'menu', care inițial însemna 'detaliat' sau 'fin', derivat din latinul 'minutus' (mic, fin)."
+        "sourceText": "„meniu“ kommt vom französischen „menu“.",
+        "targetText": "Cuvântul „meniu“ provine din francezul „menu“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „meniuri“, mit Artikel „meniul“."
   },
   "senses": [],
   "relatedWords": [
@@ -80,7 +81,7 @@
     },
     {
       "sourceText": "Auf der Speisekarte stehen viele leckere Spezialitäten.",
-      "targetText": "Pe meniu sunt multe specialități delicioase."
+      "targetText": "În meniu sunt multe specialități delicioase."
     }
   ],
   "learningTips": [
@@ -94,7 +95,7 @@
     },
     {
       "lang": "de",
-      "text": "Das Wort 'Speisekarte' setzt sich aus 'Speise' und 'Karte' zusammen, während 'meniul' vom französischen 'menu' stammt – beide Wörter beziehen sich auf das gleiche Konzept, aber mit unterschiedlicher Herkunft."
+      "text": "Das Wort 'Speisekarte' setzt sich aus 'Speise' und 'Karte' zusammen, während 'meniu' vom französischen 'menu' stammt – beide Wörter beziehen sich auf das gleiche Konzept, aber mit unterschiedlicher Herkunft."
     },
     {
       "lang": "de",

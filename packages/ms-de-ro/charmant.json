@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-charmant",
-  "parent": "ms-ro-charmant-efea6826@dbdc9b1ff739698e3b5d8dafbf0e89ee",
+  "parent": "ms-ro-fermecator-37014ad0@154fd0ec4abdd6baef465442c4b7d933",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "charmant",
-    "definition": "wiederstandsfähig und anziehend, oft in Bezug auf Persönlichkeit oder Verhalten.",
+    "definition": "von gewinnendem Wesen, anziehend",
     "pronunciation": "/ʃaʁˈmant/",
     "etymology": {
       "explanation": {
@@ -33,37 +33,23 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "charmant",
-    "definition": "atrăgător și plăcut, adesea în legătură cu personalitatea sau comportamentul.",
-    "pronunciation": "/ʃarˈmant/",
+    "headword": "fermecător",
+    "definition": "care place și încântă",
+    "pronunciation": "/fer.me.kəˈtor/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „charmant“ ist ein direktes Lehnwort aus dem Französischen und beschreibt, was bezaubernd oder ansprechend ist. Es wird für Menschen oder Dinge verwendet, die ein gewisses Charisma ausstrahlen.",
-        "targetText": "Termenul este un împrumut direct din franceză și descrie ceva fermecător."
+        "sourceText": "„fermecător“ ist im Rumänischen entstanden, aus „a fermeca“ (verzaubern).",
+        "targetText": "Cuvântul „fermecător“ s-a format în română din „a fermeca“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": ""
+    "additional": "Weiblich „fermecătoare“, Mehrzahl „fermecători, fermecătoare“. Dasselbe bedeutet „șarmant“."
   },
-  "senses": [
-    {
-      "gloss": "charmant",
-      "explanation": {
-        "sourceText": "Das Wort beschreibt oft eine positive Ausstrahlung oder Anziehung.",
-        "targetText": "Descrie o atracție plăcută sau o prezență fermecătoare."
-      },
-      "examples": [
-        {
-          "sourceText": "Er ist ein charmantes Beispiel für einen guten Lehrer.",
-          "targetText": "El este un exemplu fermecător pentru un profesor bun."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
-      "sourceText": "anziehen",
-      "targetText": "a atrage"
+      "sourceText": "anziehend",
+      "targetText": "atrăgător"
     },
     {
       "sourceText": "elegant",
@@ -81,51 +67,31 @@
   "antonyms": [
     {
       "sourceText": "abstoßend",
-      "targetText": "nepatetic"
+      "targetText": "respingător"
     }
   ],
   "examples": [
+    {
+      "sourceText": "Er ist sehr charmant.",
+      "targetText": "El este foarte fermecător."
+    },
     {
       "sourceText": "Er hat eine charmante Art, mit Menschen zu sprechen.",
       "targetText": "Are un mod fermecător de a vorbi cu oamenii."
     },
     {
-      "sourceText": "Das charmante Lächeln macht sie besonders.",
-      "targetText": "Zâmbetul său fermecător o face specială."
+      "sourceText": "Sie hat ein charmantes Lächeln.",
+      "targetText": "Ea are un zâmbet fermecător."
     },
     {
       "sourceText": "Charmante Gastgeber machen die Atmosphäre angenehm.",
       "targetText": "Gazdele fermecătoare fac atmosfera plăcută."
-    },
-    {
-      "sourceText": "Das besondere an ihr ist ihr charmantes Wesen.",
-      "targetText": "Ce este deosebit la ea este natura sa fermecătoare."
-    },
-    {
-      "sourceText": "Charmante Musik kann die Stimmung heben.",
-      "targetText": "Muzica fermecătoare poate ridica moralul."
-    },
-    {
-      "sourceText": "Ihr charmantes Auftreten beeindruckte alle.",
-      "targetText": "Apariția ei fermecătoare a impresionat pe toată lumea."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denk an „Charme“: Wer charmant ist, hat einen zusätzlichen „Schimmer“ von Anziehung!"
-    },
-    {
-      "lang": "de",
-      "text": "Die Idee, dass charmante Menschen „verzaubern“, kann dir helfen, die Bedeutung des Wortes zu verstehen."
-    },
-    {
-      "lang": "de",
-      "text": "Um „charmant“ zu behalten, stelle dir jemanden vor, der wie ein „Charmeur“ Gespräche verführt!"
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du an charmante Äffchen denkst, die dir zuzwinkern, wird das „charmant“ viel leichter sein!"
+      "text": "„A fermeca“ heißt „verzaubern“: Wer „fermecător“ ist, verzaubert andere."
     }
   ],
   "media": {

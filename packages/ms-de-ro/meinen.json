@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-meinen",
-  "parent": "ms-ro-a-insemna-064882c5@0d7a4dc1bb0ac44a979be83c22414c2f",
+  "parent": "ms-ro-a-fi-de-parere-a9eb9570@4f9baae1db59040182459fefa8b31b50",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:concepts-abstract",
     "register:neutral",
     "property:state"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "meinen",
-    "definition": "eine Meinung oder Ansicht zu einem bestimmten Thema haben",
+    "definition": "eine bestimmte Meinung haben",
     "pronunciation": "/ˈmaɪ̯nən/",
     "etymology": {
       "explanation": {
@@ -33,62 +33,35 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a însemna",
-    "definition": "a avea o opinie sau o părere despre un anumit subiect",
-    "pronunciation": "/a ɨnˈsem.na/",
+    "headword": "a fi de părere",
+    "definition": "a avea o opinie",
+    "pronunciation": "/a fi de pəˈre.re/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „a însemna“ stammt vom lateinischen „insignare“, was „bedeuten“ oder „meinen“ heißt und drückt Bedeutung oder Meinung aus.",
-        "targetText": "Verbul românesc „a însemna“ provine din latină „insignare“, însemnând „a însemna“ sau „a exprima o opinie“."
+        "sourceText": "„părere“ ist im Rumänischen entstanden, aus „a părea“ (scheinen).",
+        "targetText": "Cuvântul „părere“ s-a format în română din „a părea“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Ein regelmäßiges Verb, das oft verwendet wird, um Meinungen oder Bedeutungen auszudrücken."
+    "additional": "„Was meinst du damit?“ heißt „Ce vrei să spui cu asta?“."
   },
-  "senses": [
-    {
-      "gloss": "Bedeutung haben",
-      "explanation": {
-        "sourceText": "Gebrauch von 'meinen' im Sinne von etwas bedeuten.",
-        "targetText": "Utilizarea verbului „a însemna“ pentru a exprima că ceva are o anumită semnificație."
-      },
-      "examples": [
-        {
-          "sourceText": "Das kann viel für uns meinen.",
-          "targetText": "Asta poate însemna mult pentru noi."
-        }
-      ]
-    },
-    {
-      "gloss": "meinen durch etwas",
-      "explanation": {
-        "sourceText": "Verwendung von 'meinen', um eine Meinung auszudrücken.",
-        "targetText": "Folosirea verbului „a însemna“ pentru a exprima o opinie."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich meine, das ist wichtig.",
-          "targetText": "Eu însemn că asta e important."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Ansicht",
-      "targetText": "perspectivă"
+      "targetText": "părere"
     },
     {
-      "sourceText": "Einsicht",
-      "targetText": "înțelegere"
-    },
-    {
-      "sourceText": "Glaube",
-      "targetText": "credință"
+      "sourceText": "glauben",
+      "targetText": "a crede"
     },
     {
       "sourceText": "Meinung",
       "targetText": "opinie"
+    },
+    {
+      "sourceText": "Standpunkt",
+      "targetText": "punct de vedere"
     }
   ],
   "antonyms": [
@@ -100,65 +73,25 @@
   "examples": [
     {
       "sourceText": "Ich meine, dass es eine gute Idee ist.",
-      "targetText": "Eu însemn că este o idee bună."
-    },
-    {
-      "sourceText": "Meinst du wirklich das?",
-      "targetText": "Înseamnă tu cu adevărat asta?"
+      "targetText": "Sunt de părere că este o idee bună."
     },
     {
       "sourceText": "Er meint, dass es regnen wird.",
-      "targetText": "El înseamnă că va ploua."
+      "targetText": "El este de părere că va ploua."
     },
     {
-      "sourceText": "Wir meinen das Gleiche.",
-      "targetText": "Noi însemnăm același lucru."
+      "sourceText": "Das meine ich auch.",
+      "targetText": "Și eu sunt de aceeași părere."
     },
     {
-      "sourceText": "Meint ihr noch das gleiche?",
-      "targetText": "Încă mai înseamnă ceea ce aveți în minte?"
-    },
-    {
-      "sourceText": "Sie meinen, es wird besser.",
-      "targetText": "Ei înseamnă că va fi mai bine."
-    },
-    {
-      "sourceText": "Ich habe nie gedacht, dass ich das meine.",
-      "targetText": "Niciodată nu am crezut că asta înseamnă."
-    },
-    {
-      "sourceText": "Er meinte, dass alles gut wird.",
-      "targetText": "El însemna că totul va fi bine."
-    },
-    {
-      "sourceText": "Ich werde meinen Standpunkt klar machen.",
-      "targetText": "Voi faceți clar punctul meu de vedere."
-    },
-    {
-      "sourceText": "Ich würde gerne wissen, was du wirklich meinst.",
-      "targetText": "Aș dori să știu ce înseamnă cu adevărat."
-    },
-    {
-      "sourceText": "Meine Meinung solltest du respektieren!",
-      "targetText": "Respectați opinia mea!"
-    },
-    {
-      "sourceText": "Das Gemeinte ist wichtig.",
-      "targetText": "Ceea ce este însemnat e important."
+      "sourceText": "Was meinst du?",
+      "targetText": "Tu ce părere ai?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Merke dir, dass „a însemna“ auch „bedeuten“ heißt – so kannst du es in verschiedenen Kontexten verwenden."
-    },
-    {
-      "lang": "de",
-      "text": "Übe, deine Meinung mit „a însemna“ zu formulieren, um den Gebrauch zu festigen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „meinen“ mit „a însemna“ – beide drücken aus, was etwas bedeutet oder welche Meinung man hat."
+      "text": "Kürzer geht es mit „cred că …“ (ich glaube, dass …)."
     }
   ],
   "media": {

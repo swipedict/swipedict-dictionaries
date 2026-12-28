@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-couchtisch",
-  "parent": "ms-ro-masa-de-cafea-42b4fde7@43e6b8b7621ff6782b4e7f5e5aff0ff5",
+  "parent": "ms-ro-masuta-de-cafea-235df60a@cfb1289d5f378c31d61345bdecd97535",
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:home-living",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "masă de cafea",
+    "headword": "măsuță de cafea",
     "genus": "feminine",
-    "definition": "O masă joasă plasată în fața canapelei, folosită pentru a pune diverse obiecte.",
-    "pronunciation": "/ˈmasə de kaˈfe̯a/",
+    "definition": "masă mică și joasă din fața canapelei",
+    "pronunciation": "/məˈsu.t͡sə de kaˈfe̯a/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „masă de cafea“ ist eine wörtliche Zusammensetzung aus „masă“ (Tisch) und „cafea“ (Kaffee), wobei der Begriff die Funktion des Tisches beschreibt.",
-        "targetText": "Expresia românească „masă de cafea” este o compoziție literală din „masă” (masă) și „cafea” (cafea), descriind funcția mesei."
+        "sourceText": "„măsuță“ ist im Rumänischen entstanden, aus „masă“ (Tisch).",
+        "targetText": "Cuvântul „măsuță“ s-a format în română din „masă“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „măsuțe de cafea“. „Măsuță“ ist die Verkleinerung von „masă“ (Tisch)."
   },
   "senses": [],
   "relatedWords": [
@@ -53,7 +54,7 @@
     },
     {
       "sourceText": "Sofa",
-      "targetText": "sofă"
+      "targetText": "canapea"
     },
     {
       "sourceText": "Tisch",
@@ -61,44 +62,28 @@
     },
     {
       "sourceText": "Wohnzimmer",
-      "targetText": "living"
+      "targetText": "cameră de zi"
     }
   ],
   "antonyms": [],
   "examples": [
     {
       "sourceText": "Der Couchtisch steht vor der Couch.",
-      "targetText": "Masa de cafea este în fața canapelei."
+      "targetText": "Măsuța de cafea este în fața canapelei."
     },
     {
       "sourceText": "Auf dem Couchtisch liegen Bücher und eine Tasse Kaffee.",
-      "targetText": "Pe masa de cafea sunt cărți și o ceașcă de cafea."
+      "targetText": "Pe măsuța de cafea sunt cărți și o ceașcă de cafea."
     },
     {
       "sourceText": "Der Couchtisch ist aus Holz gefertigt.",
-      "targetText": "Masa de cafea este făcută din lemn."
-    },
-    {
-      "sourceText": "Wir stellen Snacks auf den Couchtisch.",
-      "targetText": "Punem gustări pe masa de cafea."
+      "targetText": "Măsuța de cafea este făcută din lemn."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Masă de cafea“ bedeutet wörtlich 'Kaffeetisch' – denk an den Tisch, auf dem man Kaffee und Snacks beim Sitzen auf der Couch ablegt."
-    },
-    {
-      "lang": "de",
-      "text": "Das französische Wort „Couch“ steckt im deutschen „Couchtisch“ – so kannst du die Verbindung zum Möbelstück leichter behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „Couchtisch“ kannst du dir als 'Tisch vor der Couch' merken – im Rumänischen heißt das einfach „masă de cafea“."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du trinkst Kaffee am Tisch vor der Couch – so merkst du dir „masă de cafea“ als rumänisches Wort für Couchtisch."
+      "text": "„Măsuță de cafea“ heißt wörtlich „Kaffeetischchen“, wie das englische „coffee table“."
     }
   ],
   "media": {

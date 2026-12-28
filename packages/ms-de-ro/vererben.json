@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-vererben",
-  "parent": "ms-ro-a-mosteni-4f052793@1e1057b469e594b4a1652101b8077d81",
+  "parent": "ms-ro-a-lasa-mostenire-05939af1@e7f29e01a043f544e02b4fe131f749d0",
   "part_of_speech": "verb",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:people-society",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,81 +32,61 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a moșteni",
-    "definition": "A transmite ceva (de exemplu, bunuri sau trăsături) urmașilor după deces.",
-    "pronunciation": "/a moʃˈteni/",
+    "headword": "a lăsa moștenire",
+    "definition": "a lăsa cuiva averea după moarte",
+    "pronunciation": "/a ləˈsa moʃ.teˈni.re/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a moșteni“ stammt vom lateinischen Verb 'monstrare' ab, das sich im Laufe der Zeit semantisch zu 'a moșteni' entwickelte, was ursprünglich 'zeigen' bedeutete, später aber die Bedeutung 'erben' annahm.",
-        "targetText": "Verbul românesc „a moșteni” provine din verbul latin 'monstrare', care inițial însemna 'a arăta', dar în evoluția sa semantică a ajuns să însemne 'a moșteni'."
+        "sourceText": "„moștenire“ ist im Rumänischen entstanden, aus „a moșteni“ (erben).",
+        "targetText": "Cuvântul „moștenire“ s-a format în română din „a moșteni“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Verb der 1. Konjugation, Partizip: moștenit."
+    "additional": "Wörtlich „als Erbe lassen“. „A moșteni“ heißt umgekehrt „erben“."
   },
   "senses": [],
   "relatedWords": [
     {
       "sourceText": "Besitz",
-      "targetText": "posesiune"
+      "targetText": "avere"
     },
     {
-      "sourceText": "Erbe",
+      "sourceText": "Erbe (das)",
       "targetText": "moștenire"
     },
     {
-      "sourceText": "Nachkomme",
-      "targetText": "urmaș"
+      "sourceText": "Erbe (der)",
+      "targetText": "moștenitor"
     },
     {
-      "sourceText": "vererben (Substantiv)",
-      "targetText": "moștenire"
+      "sourceText": "Testament",
+      "targetText": "testament"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "verlieren",
-      "targetText": "a pierde"
+      "sourceText": "enterben",
+      "targetText": "a dezmoșteni"
     }
   ],
   "examples": [
     {
+      "sourceText": "Mein Großvater hat mir seine Uhr vererbt.",
+      "targetText": "Bunicul mi-a lăsat moștenire ceasul lui."
+    },
+    {
       "sourceText": "Er vererbt sein Haus an seine Kinder.",
-      "targetText": "El își moștenește casa copiilor săi."
+      "targetText": "El le lasă casa moștenire copiilor săi."
     },
     {
       "sourceText": "Sie hat ihr Vermögen an ihre Enkel vererbt.",
-      "targetText": "Ea și-a moștenit averea nepoților."
-    },
-    {
-      "sourceText": "Mein Großvater vererbte mir seine Uhr.",
-      "targetText": "Bunicul meu mi-a moștenit ceasul."
-    },
-    {
-      "sourceText": "Ich werde dir mein Erbe vererben.",
-      "targetText": "Îți voi moșteni averea mea."
-    },
-    {
-      "sourceText": "Vererbe dein Wissen an die nächste Generation!",
-      "targetText": "Moștenește-ți cunoștințele generației următoare!"
+      "targetText": "Ea le-a lăsat averea moștenire nepoților."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'moșteni' klingt wie 'mosten' – stell dir vor, du bekommst den 'most' (Saft) von deinen Eltern, also etwas Wertvolles vererbt."
-    },
-    {
-      "lang": "de",
-      "text": "Denk an das Wort 'Erbe' im Deutschen – 'a moșteni' bedeutet genau das: etwas Wertvolles weitergeben."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir die Konjugation: eu moștenesc, tu moștenești, el/ea moștenește – die Endungen sind typisch für die 1. Konjugation."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'moșteni' mit dem lateinischen Ursprung 'monstrare' (zeigen), als ob dir etwas gezeigt wird, das du übernehmen sollst."
+      "text": "„Las moștenire“ heißt „ich vererbe“, „moștenesc“ heißt „ich erbe“."
     }
   ],
   "media": {

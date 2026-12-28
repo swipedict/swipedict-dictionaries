@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-lanze",
-  "parent": "ms-ro-lancie-7229800f@4bad4f689cde4397368fdf31fb211f20",
+  "parent": "ms-ro-lance-62f71b5d@5779d9be648b4a1c96e27502b9587d02",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:french",
+    "etymology:italian",
     "topic:objects-clothing",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "lancie",
+    "headword": "lance",
     "genus": "feminine",
-    "definition": "O armă lungă și ascuțită folosită în special în Evul Mediu de către cavaleri călare.",
-    "pronunciation": "/lanˈt͡ʃi.e/",
+    "definition": "armă veche, lungă, cu vârf ascuțit",
+    "pronunciation": "/ˈlan.t͡ʃe/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „lancie“ stammt vom lateinischen 'lancea' ab, das eine lange Stoßwaffe bezeichnete und im Mittelalter in vielen europäischen Sprachen übernommen wurde. Ins Rumänische kam das Wort über das Französische, aus „lance“.",
-        "targetText": "Cuvântul românesc „lancie” provine din latină 'lancea', care desemna o armă lungă de împuns și a fost preluat în multe limbi europene în Evul Mediu. Cuvântul a intrat în română pe filieră franceză, din „lance”."
+        "sourceText": "„lance“ kommt vom italienischen „lancia“.",
+        "targetText": "Cuvântul „lance“ provine din italianul „lancia“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „lănci“, mit Artikel „lancea“."
   },
   "senses": [],
   "relatedWords": [
@@ -68,37 +69,21 @@
   "examples": [
     {
       "sourceText": "Die Ritter trugen Lanzen in der Schlacht.",
-      "targetText": "Cavalerii purtau lancii în bătălie."
+      "targetText": "Cavalerii purtau lănci în bătălie."
     },
     {
       "sourceText": "Er stieß mit der Lanze auf den Gegner zu.",
-      "targetText": "A atacat adversarul cu lancie."
+      "targetText": "A atacat adversarul cu lancea."
     },
     {
       "sourceText": "Die Lanze war eine wichtige Waffe im Mittelalter.",
-      "targetText": "Lancie era o armă importantă în Evul Mediu."
-    },
-    {
-      "sourceText": "Im Turnier ritt er mit seiner Lanze gegen den Gegner.",
-      "targetText": "La turneu a călărit cu lancie împotriva adversarului."
+      "targetText": "Lancea era o armă importantă în Evul Mediu."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'lancie' klingt fast wie das deutsche 'Lanze' mit einem weichen 'ci' am Ende – so kannst du die Verbindung leicht behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Erinnere dich an die lateinische Wurzel 'lancea', die in vielen europäischen Sprachen ähnlich klingt – das zeigt die gemeinsame Herkunft."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie die 'Lanze' wie eine lange 'Lanze' (englisch: lance) in die Schlacht sticht – das Wort klingt ähnlich und hilft dir, es zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere einen Ritter, der mit seiner 'lancie' auf einem Pferd reitet – das Bild hilft dir, das Wort lebendig zu behalten."
+      "text": "„Lance“ sieht aus wie „Lanze“, das „c“ spricht man wie „tsch“."
     }
   ],
   "media": {

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-lehrer",
-  "parent": "ms-ro-invatator-d2a3c568@187718a5f98cfc9052a156429b79c965",
+  "parent": "ms-ro-profesor-c5f671bf@760a4441f43ed40a69be3e4ef05d5ffc",
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
-    "etymology:latin",
+    "etymology:french",
     "topic:work-education",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,47 +34,20 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "învățător",
+    "headword": "profesor",
     "genus": "masculine",
-    "definition": "o persoană care transmite cunoștințe sau abilități",
-    "pronunciation": "/ɨn.və.t͡sa.t͡sor/",
+    "definition": "persoană care predă la o școală",
+    "pronunciation": "/proˈfe.sor/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „învățător“ stammt vom lateinischen „instructorem“, was „Lehrer“ bedeutet, abgeleitet von „instruere“ (anleiten, lehren).",
-        "targetText": "Cuvântul românesc „învățător“ provine din latină, de la „instructorem“, care înseamnă „profesor“, derivat din „instruere“ (a instrui)."
+        "sourceText": "„profesor“ kommt vom französischen „professeur“.",
+        "targetText": "Cuvântul „profesor“ provine din francezul „professeur“."
       },
-      "source": "Etymological Dictionaries, Wiktionary"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "„Învățător“ wird häufig für Grundschullehrer verwendet, während „profesor“ für Lehrer an höheren Schulen gebraucht wird."
+    "additional": "Weiblich „profesoară“. In der Grundschule heißt der Lehrer „învățător“."
   },
-  "senses": [
-    {
-      "gloss": "Lehrer",
-      "explanation": {
-        "sourceText": "Das Wort bezieht sich auf eine Person, die in der Ausbildung unterrichtet.",
-        "targetText": "Se referă la o persoană care predă în educație."
-      },
-      "examples": [
-        {
-          "sourceText": "Mein Lehrer ist sehr freundlich.",
-          "targetText": "Învățătorul meu este foarte prietenos."
-        }
-      ]
-    },
-    {
-      "gloss": "Pädagoge",
-      "explanation": {
-        "sourceText": "Ein Lehrer ist auch ein Pädagoge, der Schüler anleitet.",
-        "targetText": "Un învățător este și un educator care ghidează elevii."
-      },
-      "examples": [
-        {
-          "sourceText": "Als Pädagoge hat der Lehrer eine wichtige Rolle.",
-          "targetText": "Ca pedagog, învățătorul are un rol important."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Bildung",
@@ -89,8 +62,8 @@
       "targetText": "școală"
     },
     {
-      "sourceText": "Unterricht",
-      "targetText": "învățământ"
+      "sourceText": "unterrichten",
+      "targetText": "a preda"
     }
   ],
   "antonyms": [
@@ -105,42 +78,18 @@
       "targetText": "Profesorul meu este foarte răbdător."
     },
     {
-      "sourceText": "Lehrer müssen oft weiterbilden.",
-      "targetText": "Învățătorii trebuie să se perfecționeze frecvent."
+      "sourceText": "Unser Lehrer erklärt alles sehr gut.",
+      "targetText": "Profesorul nostru explică totul foarte bine."
     },
     {
-      "sourceText": "Der Lehrer erklärt das Thema ausführlich.",
-      "targetText": "Învățătorul explică subiectul în detaliu."
-    },
-    {
-      "sourceText": "Ich schätze die Unterstützung meines Lehrers.",
-      "targetText": "Apreciez sprijinul învățătorului meu."
-    },
-    {
-      "sourceText": "Lehrer haben oft viele Aufgaben.",
-      "targetText": "Învățătorii au adesea multe sarcini."
-    },
-    {
-      "sourceText": "Die Lehrer engagieren sich für die Schüler.",
-      "targetText": "Învățătorii se implică pentru elevi."
+      "sourceText": "Sie ist Lehrerin.",
+      "targetText": "Ea este profesoară."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Lehrer“ ist für Schüler wie „învățător“ für „elevi“ – diese Wörter gehören zusammen, das hilft beim Merken."
-    },
-    {
-      "lang": "de",
-      "text": "Erinnere dich: „învățător“ enthält „învață“ (lernen) – so findest du leicht die Verbindung."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, dass ein „Lehrer“ dir jeden Tag ein neues „Lernabenteuer“ bringt – „învățător“ ist dein rumänischer Begleiter dabei!"
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du an Lehrer denkst, verbinde es mit „învățare“ – das macht die Bedeutung klar und einprägsam."
+      "text": "Schüler sagen zu ihren Lehrern „domnule profesor“ und „doamnă profesoară“."
     }
   ],
   "media": {

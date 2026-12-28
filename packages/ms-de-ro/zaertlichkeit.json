@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-zaertlichkeit",
-  "parent": "ms-ro-dulceata-5ba5701e@b4eb7c07722f4c456be463d1be274a26",
+  "parent": "ms-ro-tandrete-c4b87e60@9a999417839a63fe1d865ec1870f4aeb",
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:french",
     "topic:emotions-character",
     "register:neutral",
     "property:abstract"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "dulceață",
+    "headword": "tandrețe",
     "genus": "feminine",
-    "definition": "Un sentiment sau o manifestare de blândețe și afecțiune iubitoare față de o persoană.",
-    "pronunciation": "/dulˈt͡ʃe̯atsə/",
+    "definition": "afecțiune blândă față de cineva",
+    "pronunciation": "/tanˈdre.t͡se/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Substantiv „dulceață“ stammt vom lateinischen Wort 'dulcis' ab, das 'süß' bedeutet. Ursprünglich bezeichnete es Süßes oder Lieblichkeit und wurde metaphorisch auf Zärtlichkeit und Sanftheit übertragen.",
-        "targetText": "Substantivul românesc „dulceață” provine din cuvântul latin 'dulcis', care înseamnă 'dulce'. Inițial desemna ceva dulce sau plăcut și a fost folosit metaforic pentru a exprima blândețe și afecțiune."
+        "sourceText": "„tandrețe“ kommt vom französischen „tendresse“.",
+        "targetText": "Cuvântul „tandrețe“ provine din francezul „tendresse“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Nur in der Einzahl. Zärtlich heißt „tandru“."
   },
   "senses": [],
   "relatedWords": [
@@ -76,38 +77,22 @@
   ],
   "examples": [
     {
-      "sourceText": "Die Zärtlichkeit zwischen den beiden war deutlich spürbar.",
-      "targetText": "Dulceața dintre cei doi era clar perceptibilă."
+      "sourceText": "Zärtlichkeit ist wichtig in einer Beziehung.",
+      "targetText": "Tandrețea este importantă într-o relație."
     },
     {
       "sourceText": "Er zeigte viel Zärtlichkeit gegenüber seinem Kind.",
-      "targetText": "El a arătat multă dulceață față de copilul său."
+      "targetText": "El a arătat multă tandrețe față de copilul său."
     },
     {
-      "sourceText": "Zärtlichkeit ist eine wichtige Eigenschaft in einer Beziehung.",
-      "targetText": "Dulceața este o trăsătură importantă într-o relație."
-    },
-    {
-      "sourceText": "Manchmal drückt man Zärtlichkeit durch kleine Gesten aus.",
-      "targetText": "Uneori, dulceața se exprimă prin gesturi mici."
+      "sourceText": "Die Zärtlichkeit zwischen den beiden war deutlich spürbar.",
+      "targetText": "Tandrețea dintre cei doi se simțea clar."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort „dulceață“ bedeutet wörtlich „Süßigkeit“ und hilft dir, Zärtlichkeit als etwas Sanftes und Liebliches zu verstehen."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „dulceață“ klingt ähnlich wie das deutsche „dulden“ – aber hier geht es um etwas viel Angenehmeres: Sanftheit und Liebe."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie Zärtlichkeit wie süßer Honig auf der Seele wirkt – genau wie „dulceață“ im Rumänischen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „dulceață“ mit dem lateinischen Ursprung „dulcis“ (süß), um dir die Bedeutung von Zärtlichkeit als liebevolle Sanftheit besser zu merken."
+      "text": "„Tandru“ heißt „zärtlich“, „tandrețe“ ist die Zärtlichkeit."
     }
   ],
   "media": {

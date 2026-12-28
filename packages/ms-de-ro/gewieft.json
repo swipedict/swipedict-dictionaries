@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-gewieft",
-  "parent": "ms-ro-ispititor-b26f62e9@8c8d1f7caaeadd490d696254f0364028",
+  "parent": "ms-ro-smecher-c75600c8@54827ed1b3119afac7c7c19247b0a6ce",
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:slavic",
+    "etymology:germanic",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,99 +33,57 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "ispititor",
-    "definition": "inteligent și prompt; adesea mit abilitatea de a utiliza condițiile situației",
-    "pronunciation": "/is.piˈti.tor/",
+    "headword": "șmecher",
+    "definition": "isteț, priceput să profite de o situație",
+    "pronunciation": "/ˈʃme.ker/",
     "etymology": {
       "explanation": {
-        "sourceText": "„ispititor“ ist von „a ispiti“ abgeleitet, einem slawischen Lehnverb aus „iskusiti“ (versuchen).",
-        "targetText": "Adjectivul „ispititor” este format de la „a ispiti”, verb de origine slavă, din „iskusiti” („a încerca, a ispiti”)."
+        "sourceText": "„șmecher“ kommt vom deutschen „Schmecker“ (jemand mit feinem Geschmack).",
+        "targetText": "Cuvântul „șmecher“ provine din germanul „Schmecker“, care înseamnă „persoană cu gust rafinat“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Kann oft in Situationen verwendet werden, in denen Klugheit und Geschick gefragt sind."
+    "additional": "Weiblich „șmecheră“, Mehrzahl „șmecheri, șmechere“. Umgangssprachlich."
   },
-  "senses": [
-    {
-      "gloss": "Ispititor",
-      "explanation": {
-        "sourceText": "Beschreibt eine Person, die Herausforderungen schafft oder clever agiert.",
-        "targetText": "Descrie o persoană care creează provocări sau acționează cu istețime."
-      },
-      "examples": [
-        {
-          "sourceText": "Er ist ein ispititor Spieler.",
-          "targetText": "El este un jucător ispititor."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Intelligent",
+      "sourceText": "intelligent",
       "targetText": "inteligent"
     },
     {
-      "sourceText": "Listig",
+      "sourceText": "listig",
       "targetText": "șiret"
     },
     {
-      "sourceText": "Schlau",
+      "sourceText": "schlau",
       "targetText": "isteț"
-    },
-    {
-      "sourceText": "Vorsätzlich",
-      "targetText": "intenționat"
     }
   ],
   "antonyms": [
     {
       "sourceText": "naiv",
-      "targetText": "simplu"
+      "targetText": "naiv"
     }
   ],
   "examples": [
     {
-      "sourceText": "Er handelt immer gewieft und geschickt.",
-      "targetText": "El acționează mereu ispitor și priceput."
-    },
-    {
-      "sourceText": "Sie war gewieft in ihren Entscheidungen.",
-      "targetText": "Ea a fost ispititoare în deciziile ei."
-    },
-    {
-      "sourceText": "Sein gewieftes Handeln hat ihm geholfen.",
-      "targetText": "Acțiunile sale ispitoare l-au ajutat."
-    },
-    {
       "sourceText": "Er ist ein gewiefter Geschäftsmann.",
-      "targetText": "El este un om de afaceri ispititor."
+      "targetText": "Este un om de afaceri șmecher."
     },
     {
-      "sourceText": "Gewiefte Strategien führen oft zum Erfolg.",
-      "targetText": "Strategiile ispititoare duc adesea la succes."
+      "sourceText": "Sie ist gewieft.",
+      "targetText": "Ea este șmecheră."
     },
     {
-      "sourceText": "Seine gewiefte Idee war bahnbrechend.",
-      "targetText": "Ideea sa ispititoare a fost revoluționară."
+      "sourceText": "Das war ein gewiefter Trick.",
+      "targetText": "A fost un truc șmecher."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „ispititor“ klingt wie „ist pititor“ – stell dir jemanden vor, der immer eine Herausforderung ist, um das Wort zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Denke an gewiefte Charaktere in Geschichten, die immer eine Lösung finden."
-    },
-    {
-      "lang": "de",
-      "text": "Erinnere dich daran, dass „ispititor“ oft in Situationen verwendet wird, in denen Klugheit gefragt ist."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „gewieft“ mit „ispititor“ durch die Idee von Cleverness und Herausforderung."
+      "text": "„Șmecher“ kann bewundernd gemeint sein, aber auch „Schlitzohr“ bedeuten."
     }
   ],
   "media": {

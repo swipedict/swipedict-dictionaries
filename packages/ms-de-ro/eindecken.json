@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-eindecken",
-  "parent": "ms-ro-a-acoperi-e0e052f9@d41bc967740e3259fbf5becde8330726",
+  "parent": "ms-ro-a-pune-masa-3c6fe746@3afcf763fb333f049cffe3ba535870cb",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a acoperi",
-    "definition": "a pregăti masa pentru o masă",
-    "pronunciation": "/a a.koˈpe.ri/",
+    "headword": "a pune masa",
+    "definition": "a pregăti masa înainte de mâncare",
+    "pronunciation": "/a ˈpu.ne ˈma.sa/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a acoperi“ stammt vom lateinischen „cooperire“ ab, was „bedecken“ oder „verstecken“ bedeutet und wird auch für das Eindecken verwendet.",
-        "targetText": "Verbul românesc „a acoperi“ derivă din latină, din „cooperire“, care înseamnă a acoperi sau a ascunde."
+        "sourceText": "„masă“ kommt vom lateinischen „mensa“ (Tisch).",
+        "targetText": "Cuvântul „masă“ provine din latinescul „mensa“."
       },
-      "source": "AI, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 4. Konjugation (-i). Wird oft für das Bedecken von Möbeln oder Tischen verwendet."
+    "additional": "Wörtlich „den Tisch stellen“."
   },
   "relatedWords": [
     {
@@ -65,76 +65,33 @@
   ],
   "antonyms": [
     {
-      "sourceText": "abdecken",
-      "targetText": "a descoperi"
+      "sourceText": "abräumen",
+      "targetText": "a strânge masa"
     }
   ],
   "examples": [
     {
       "sourceText": "Ich decke den Tisch ein.",
-      "targetText": "Eu acopăr masa."
-    },
-    {
-      "sourceText": "Deckst du das Bett ein?",
-      "targetText": "Acoperi patul?"
+      "targetText": "Pun masa."
     },
     {
       "sourceText": "Die Kellnerin deckt die Tische ein.",
-      "targetText": "Camerista acoperă mesele."
+      "targetText": "Chelnerița pune mesele."
     },
     {
-      "sourceText": "Wir decken den Garten ein.",
-      "targetText": "Noi acoperim grădina."
-    },
-    {
-      "sourceText": "Deckt ihr die Stühle ein?",
-      "targetText": "Acoperiți scaunele?"
-    },
-    {
-      "sourceText": "Sie decken die Geräte ein.",
-      "targetText": "Ei acoperă aparatele."
-    },
-    {
-      "sourceText": "Ich habe die Stühle eingedeckt.",
-      "targetText": "Am acoperit scaunele."
-    },
-    {
-      "sourceText": "Sie haben den Tisch eingedeckt.",
-      "targetText": "Au acoperit masa."
-    },
-    {
-      "sourceText": "Er deckte die Möbel ein.",
-      "targetText": "El acoperea mobila."
-    },
-    {
-      "sourceText": "Ich werde den Tisch morgen eindecken.",
-      "targetText": "Voi acoperi masa mâine."
-    },
-    {
-      "sourceText": "Ich würde den Garten eindecken, wenn es regnen würde.",
-      "targetText": "Aș acoperi grădina dacă ar ploua."
-    },
-    {
-      "sourceText": "Decke den Tisch ein!",
-      "targetText": "Acoperă masa!"
-    },
-    {
-      "sourceText": "Das eingedeckte Bett sieht schön aus.",
-      "targetText": "Patul acoperit arată bine."
+      "sourceText": "Haben Sie schon eingedeckt?",
+      "targetText": "Ați pus deja masa?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A acoperi“ klingt wie „abdecken“ – denke daran, wie du den Tisch mit Geschirr bedeckst."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, wie du den Tisch mit einer Decke abdeckst – so merkst du dir „a acoperi“ leicht."
+      "text": "„Masă“ heißt „Tisch“ und auch „Mahlzeit“."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-achten",
-  "parent": "ms-ro-a-observa-ca8adfec@73ce1be35722ff11eec726767d36c900",
+  "parent": "ms-ro-a-fi-atent-0e9254f0@7291dd58c076cf6084b5bfafec6810e3",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:french",
+    "etymology:latin",
     "topic:concepts-abstract",
     "register:neutral",
     "property:state"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a observa",
-    "definition": "a fi atent la ceva sau a lua în considerare ceva",
-    "pronunciation": "/a ob.zerˈva/",
+    "headword": "a fi atent",
+    "definition": "a-și îndrepta atenția asupra unui lucru",
+    "pronunciation": "/a fi aˈtent/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das Wort ‚a observa‘ ist vom Lateinischen ‚observare‘ abgeleitet, was ‚beobachten‘ oder ‚einhalten‘ bedeutet. Im Rumänischen hat es sich zu ‚a observa‘ entwickelt, was das gleiche bedeutet. Ins Rumänische kam das Wort über das Französische, aus „observer“.",
-        "targetText": "Verbul românesc „a observa“ provine din latină, de la „observare“, care înseamnă „a privi cu atenție“ sau „a respecta“. Cuvântul a intrat în română pe filieră franceză, din „observer”."
+        "sourceText": "„atent“ kommt vom lateinischen „attentus“ (aufmerksam).",
+        "targetText": "Cuvântul „atent“ provine din latinescul „attentus“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Es wird häufig in einem Kontext verwendet, in dem Aufmerksamkeit oder Wachsamkeit erforderlich ist. Regelmäßiges Verb der 1. Konjugation."
+    "additional": "Mit „la“: „sunt atent la …“. Eine Frau sagt „sunt atentă“."
   },
   "relatedWords": [
     {
@@ -51,12 +51,8 @@
       "targetText": "atenție"
     },
     {
-      "sourceText": "Beachtung",
-      "targetText": "considerație"
-    },
-    {
-      "sourceText": "Sicht",
-      "targetText": "viziune"
+      "sourceText": "aufpassen",
+      "targetText": "a avea grijă"
     },
     {
       "sourceText": "Vorsicht",
@@ -66,71 +62,36 @@
   "antonyms": [
     {
       "sourceText": "ignorieren",
-      "targetText": "neglija"
+      "targetText": "a ignora"
     }
   ],
   "examples": [
     {
       "sourceText": "Ich achte auf die Details.",
-      "targetText": "Eu observ detaliile."
+      "targetText": "Sunt atent la detalii."
     },
     {
-      "sourceText": "Achtest du auf deine Gesundheit?",
-      "targetText": "Observi sănătatea ta?"
+      "sourceText": "Achte auf den Verkehr!",
+      "targetText": "Fii atent la trafic!"
     },
     {
-      "sourceText": "Er achtet immer auf die Uhr.",
-      "targetText": "El observă întotdeauna ceasul."
+      "sourceText": "Er achtet immer auf die Uhrzeit.",
+      "targetText": "El este mereu atent la oră."
     },
     {
-      "sourceText": "Wir achten auf die Verkehrszeichen.",
-      "targetText": "Noi observăm semnele de circulație."
-    },
-    {
-      "sourceText": "Achtet ihr auf die Anweisungen?",
-      "targetText": "Observați instrucțiunile?"
-    },
-    {
-      "sourceText": "Sie achten auf die Umwelt.",
-      "targetText": "Ei observă mediul înconjurător."
-    },
-    {
-      "sourceText": "Ich habe darauf geachtet.",
-      "targetText": "Am observat acest lucru."
-    },
-    {
-      "sourceText": "Sie achtete auf ihre Kinder.",
-      "targetText": "Ea observa copiii ei."
-    },
-    {
-      "sourceText": "Ich werde auf die Warnungen achten.",
-      "targetText": "Voi observa avertizările."
-    },
-    {
-      "sourceText": "Ich würde mehr SO achten, wenn ich die Zeit hätte.",
-      "targetText": "Aș observa mai mult, dacă aș avea timp."
-    },
-    {
-      "sourceText": "Achte darauf!",
-      "targetText": "Observă asta!"
+      "sourceText": "Achtest du auf das Kind?",
+      "targetText": "Ești atent la copil?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a observa“ klingt ähnlich wie das deutsche „achten“ – beide bedeuten aufmerksam sein, also verbinde sie bildlich."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir: „a observa“ enthält das Wort „ob“ – wie im Deutschen „ob“ man auf etwas achtet oder nicht."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du beobachtest (observa) etwas genau, so wie du im Deutschen auf etwas achtest."
+      "text": "„Fii atent!“ heißt „Pass auf!“, wörtlich „Sei aufmerksam!“."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

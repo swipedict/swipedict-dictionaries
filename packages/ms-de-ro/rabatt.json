@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-rabatt",
-  "parent": "ms-ro-reducere-b7d0d7b0@77511ec6526e3844696e47907b8b0a5e",
+  "parent": "ms-ro-reducere-eb6cd858@9dd927f350e28e950d7d350903780342",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:french",
+    "etymology:internal",
     "topic:work-education",
     "register:neutral",
     "property:abstract"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,16 +34,17 @@
   "target": {
     "lang": "ro",
     "headword": "reducere",
-    "genus": "neuter",
+    "genus": "feminine",
     "definition": "O scădere a prețului acordată la cumpărarea unui bun sau serviciu.",
-    "pronunciation": "/reduˈt͡ʃere/",
+    "pronunciation": "/reˈdu.t͡ʃe.re/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „reducere“ stammt vom lateinischen Verb 'reducere' ab, das ‚zurückführen‘ oder ‚herabsetzen‘ bedeutet und im Rumänischen die Bedeutung ‚Preisnachlass‘ angenommen hat. Ins Rumänische kam das Wort über das Französische, aus „réduction“.",
-        "targetText": "Cuvântul românesc „reducere“ provine din verbul latin 'reducere', care înseamnă „a conduce înapoi“ sau „a reduce“, dobândind în română sensul de „scădere a prețului“. Cuvântul a intrat în română pe filieră franceză, din „réduction”."
+        "sourceText": "„reducere“ ist im Rumänischen entstanden, aus „a reduce“ (verringern).",
+        "targetText": "Cuvântul „reducere“ s-a format în română din „a reduce“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „reduceri“."
   },
   "senses": [],
   "relatedWords": [
@@ -91,19 +92,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort „reducere“ klingt ähnlich wie das deutsche Wort „reduzieren“, was dir hilft, die Bedeutung als Preisnachlass zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „Rabatt“ kommt vom französischen „rabattre“ – denk an „zurückschlagen“ des Preises, also eine Preissenkung."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du „reduzierst“ den Preis – genau das bedeutet „reducere“ im Rumänischen."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du beim Einkaufen einen „Rabatt“ bekommst, kannst du dir vorstellen, dass der Preis „reduziert“ wird – das hilft dir, „reducere“ zu erinnern."
+      "text": "In „reducere“ steckt „reduzieren“: Der Preis wird reduziert."
     }
   ],
   "media": {

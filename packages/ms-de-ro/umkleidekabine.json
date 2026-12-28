@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-umkleidekabine",
-  "parent": "ms-ro-cabina-de-proba-cf4ebf12@e4ab19e7b371b6e5f2ff560f5288b3f6",
+  "parent": "ms-ro-cabina-de-proba-625ce62f@ace4ff931252d7756b4d90ecfbb3677a",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,16 +33,16 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "cabina de probă",
+    "headword": "cabină de probă",
     "genus": "feminine",
     "definition": "O cameră mică sau un spațiu în care te poți schimba hainele, de exemplu în magazine sau la piscină.",
-    "pronunciation": "/kaˈbina de ˈprobə/",
+    "pronunciation": "/kaˈbi.nə de ˈpro.bə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „cabina“ stammt vom italienischen 'cabina' ab, das wiederum vom lateinischen 'capanna' (Hütte) abstammt. Die Phrase „de probă“ bedeutet „zum Anprobieren“ und kommt vom lateinischen 'probare' (prüfen, testen). Ins Rumänische kam das Wort über das Französische, aus „cabine“.",
-        "targetText": "Cuvântul românesc „cabina” provine din italianul 'cabina', care la rândul său derivă din latină 'capanna' (colibă). Expresia „de probă” înseamnă „pentru probă” și vine din latinescul 'probare' (a verifica, a testa). Cuvântul a intrat în română pe filieră franceză, din „cabine”."
+        "sourceText": "„cabină“ kommt vom französischen „cabine“.",
+        "targetText": "Cuvântul „cabină“ provine din francezul „cabine“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     }
   },
   "senses": [],
@@ -77,10 +77,6 @@
     {
       "sourceText": "In der Umkleidekabine hängen Haken für die Kleidung.",
       "targetText": "În cabina de probă sunt cârlige pentru haine."
-    },
-    {
-      "sourceText": "Bitte benutze die Umkleidekabine, bevor du schwimmen gehst.",
-      "targetText": "Te rog să folosești cabina de probă înainte să mergi la piscină."
     }
   ],
   "learningTips": [

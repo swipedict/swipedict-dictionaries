@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-midlife-crisis",
-  "parent": "ms-ro-criza-de-mijlocul-vietii-6398f6ed@9c716b059acac701d395fcc4dafd8c09",
+  "parent": "ms-ro-criza-varstei-mijlocii-ce9443ed@c3ed087c7bbe62ea42403eb91e700376",
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:english",
+    "etymology:french",
     "topic:emotions-character",
     "register:neutral",
     "property:abstract"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "criză de mijlocul vieții",
+    "headword": "criza vârstei mijlocii",
     "genus": "feminine",
-    "definition": "O perioadă de criză personală sau îndoială care apare de obicei la mijlocul vieții și este adesea asociată cu o reevaluare a vieții.",
-    "pronunciation": "/ˈkrizə de midʒolˈlul ˈvjet͡ʃii/",
+    "definition": "perioadă de îndoieli la mijlocul vieții",
+    "pronunciation": "/ˈkri.za ˈvɨr.stej mi.ʒloˈt͡ʃij/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „criză de mijlocul vieții“ ist eine direkte Übersetzung des englischen Begriffs und besteht aus 'criză' (aus dem Lateinischen 'crisis') und 'mijlocul vieții' (wörtlich 'Mitte des Lebens'). Ins Rumänische wurde das Wort aus dem Englischen entlehnt, von „midlife crisis“.",
-        "targetText": "Expresia românească „criză de mijlocul vieții” este o traducere directă a termenului englez și este compusă din 'criză' (din latină 'crisis') și 'mijlocul vieții' (literal „mijlocul vieții”). În română cuvântul a fost împrumutat din engleză, din „midlife crisis”."
+        "sourceText": "„criză“ kommt vom französischen „crise“.",
+        "targetText": "Cuvântul „criză“ provine din francezul „crise“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Wörtlich „die Krise des mittleren Alters“."
   },
   "senses": [],
   "relatedWords": [
@@ -72,38 +73,22 @@
   ],
   "examples": [
     {
+      "sourceText": "Er steckt in der Midlife-Crisis.",
+      "targetText": "El trece prin criza vârstei mijlocii."
+    },
+    {
       "sourceText": "Viele Menschen erleben eine Midlife-Crisis zwischen 40 und 50 Jahren.",
-      "targetText": "Mulți oameni experimentează o criză de mijlocul vieții între 40 și 50 de ani."
+      "targetText": "Mulți oameni trec prin criza vârstei mijlocii între 40 și 50 de ani."
     },
     {
       "sourceText": "Die Midlife-Crisis kann zu großen Veränderungen im Leben führen.",
-      "targetText": "Criza de mijlocul vieții poate duce la schimbări majore în viață."
-    },
-    {
-      "sourceText": "Manche kaufen teure Autos während ihrer Midlife-Crisis.",
-      "targetText": "Unii cumpără mașini scumpe în timpul crizei de mijlocul vieții."
-    },
-    {
-      "sourceText": "Die Midlife-Crisis ist oft mit Selbstzweifeln verbunden.",
-      "targetText": "Criza de mijlocul vieții este adesea asociată cu îndoieli de sine."
+      "targetText": "Criza vârstei mijlocii poate duce la schimbări mari în viață."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'criză' klingt ähnlich wie das deutsche 'Krise' und stammt ebenfalls vom lateinischen 'crisis' ab – das macht die Verbindung leicht merkbar."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'mijlocul' bedeutet 'Mitte' und erinnert an 'Mittel' im Deutschen – so kannst du dir den Ausdruck 'criză de mijlocul vieții' als 'Krise der Lebensmitte' merken."
-    },
-    {
-      "lang": "de",
-      "text": "Die englische Herkunft des Begriffs hilft: 'Midlife' = 'mijlocul vieții', 'Crisis' = 'criză'. So kannst du die rumänische Übersetzung leicht ableiten."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du bist in der 'Mitte' deines Lebens ('mijlocul vieții') und erlebst eine 'criză' – so kannst du dir die rumänische Übersetzung gut merken."
+      "text": "„Mijloc“ heißt „Mitte“, „mijlociu“ heißt „mittlerer“."
     }
   ],
   "media": {

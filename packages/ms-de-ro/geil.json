@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-geil",
-  "parent": "ms-ro-excitat-4359a9cb@642711972b050b5a9984dfe3e5fcf98f",
+  "parent": "ms-ro-misto-fbad5c3e@f6db0d24cf771b535a8dd28119d76c7d",
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
-    "etymology:french",
+    "etymology:unknown",
     "topic:emotions-character",
     "register:informal",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "geil",
-    "definition": "Umgangssprachlich: sexuell erregt oder umgangssprachlich auch begeistert, toll, super.",
+    "definition": "Umgangssprachlich: toll, super.",
     "pronunciation": "/ɡaɪ̯l/",
     "etymology": {
       "explanation": {
@@ -32,23 +32,20 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "excitat",
-    "definition": "Sexualmente excitat sau entuziasmat, folosit în limbaj colocvial pentru a exprima entuziasm puternic.",
-    "pronunciation": "/ek.siˈtat/",
+    "headword": "mișto",
+    "definition": "foarte bun, foarte frumos (argou)",
+    "pronunciation": "/miʃˈto/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „excitat“ stammt vom lateinischen Verb 'excitare' ab, was 'erregen' oder 'anregen' bedeutet. Ins Rumänische kam das Wort über das Französische, aus „excité“.",
-        "targetText": "Cuvântul românesc „excitat” provine din verbul latin 'excitare', care înseamnă 'a trezi', 'a stimula' sau 'a excita'. Cuvântul a intrat în română pe filieră franceză, din „excité”."
+        "sourceText": "„mișto“ kommt aus dem Romani, von „mišto“ (gut).",
+        "targetText": "Cuvântul „mișto“ provine din limba romani, de la „mišto“, care înseamnă „bine“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Unveränderlich und sehr umgangssprachlich. „Sexuell erregt“ heißt „excitat“."
   },
   "senses": [],
   "relatedWords": [
-    {
-      "sourceText": "aufgeregt",
-      "targetText": "emoționat"
-    },
     {
       "sourceText": "begeistert",
       "targetText": "entuziasmat"
@@ -58,8 +55,12 @@
       "targetText": "tare"
     },
     {
-      "sourceText": "sexuell erregt",
-      "targetText": "sexually excitat"
+      "sourceText": "super",
+      "targetText": "super"
+    },
+    {
+      "sourceText": "toll",
+      "targetText": "grozav"
     }
   ],
   "antonyms": [
@@ -70,38 +71,22 @@
   ],
   "examples": [
     {
+      "sourceText": "Das Konzert war geil.",
+      "targetText": "Concertul a fost mișto."
+    },
+    {
+      "sourceText": "Geile Musik!",
+      "targetText": "Muzică mișto!"
+    },
+    {
       "sourceText": "Das ist ja total geil!",
-      "targetText": "Asta e chiar tare!"
-    },
-    {
-      "sourceText": "Er war richtig geil auf das Konzert.",
-      "targetText": "Era foarte entuziasmat pentru concert."
-    },
-    {
-      "sourceText": "In der Jugend bedeutet 'geil' oft 'cool' oder 'super'.",
-      "targetText": "La tineri, 'geil' înseamnă adesea 'cool' sau 'super'."
-    },
-    {
-      "sourceText": "Manchmal wird 'geil' auch sexuell verwendet.",
-      "targetText": "'Geil' este folosit uneori și în sens sexual."
+      "targetText": "E super mișto!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche 'geil' hat eine ältere Bedeutung von 'fruchtbar' – ähnlich wie 'excitat' im Sinne von 'erregt' oder 'aktiv'."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'geil' klingt ähnlich wie 'geil' im Deutschen, aber merke dir, dass es in Rumänisch 'excitat' heißt, was auch 'erregt' bedeutet."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, jemand ist so begeistert, dass er 'excited' ist – das hilft dir, 'excitat' zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'excitat' mit dem deutschen Wort 'exzitiert' – beide drücken starke Erregung oder Begeisterung aus."
+      "text": "„Mișto“ sagt man unter Freunden, nicht auf dem Amt."
     }
   ],
   "media": {

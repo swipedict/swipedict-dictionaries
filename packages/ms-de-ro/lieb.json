@@ -1,163 +1,93 @@
 {
   "id": "ms-de-ro-lieb",
-  "parent": "ms-ro-dragoste-e1b7dff1@5cf202d621f25bf7f6c4de3f0a46710c",
-  "part_of_speech": "noun",
+  "parent": "ms-ro-drag-90f8f9ea@d89df5f273c7b213821bfe4f714e7108",
+  "part_of_speech": "adjective",
   "tags": [
     "level:a2",
     "etymology:slavic",
     "topic:emotions-character",
     "register:neutral",
-    "property:abstract"
+    "property:quality"
   ],
   "sourceLanguage": "de",
   "targetLanguage": "ro",
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
-    "headword": "Lieb",
-    "genus": "feminine",
-    "definition": "eine positive, warme Empfindung zu jemandem oder etwas haben",
+    "headword": "lieb",
+    "definition": "Jemand, den man gern hat; auch als Anrede in Briefen.",
     "pronunciation": "/liːb/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das deutsche Wort „Lieb“ leitet sich vom althochdeutschen „liob“ ab, was „liebevoll“ bedeutet.",
-        "targetText": "Substantivul german „Lieb“ provine din althochdeutsch „liob“, însemnând „plin de dragoste“."
+        "sourceText": "Das deutsche Wort „lieb“ leitet sich vom althochdeutschen „liob“ ab, was „liebevoll“ bedeutet.",
+        "targetText": "Adjectivul german „lieb“ provine din vechea germană de sus, de la „liob“, care înseamnă „drag“."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "„Liebe“ ist eines der stärksten Gefühle und wird poetisch verwendet."
+    "additional": "Auch Anrede in Briefen: „Liebe Anna“, „Lieber Ion“."
   },
   "target": {
     "lang": "ro",
-    "headword": "dragoste",
-    "genus": "feminine",
-    "definition": "a avea un sentiment pozitiv și cald față de cineva sau ceva",
-    "pronunciation": "/ˈdra.ɡo.ste/",
+    "headword": "drag",
+    "definition": "pe care îl iubești sau la care ții",
+    "pronunciation": "/draɡ/",
     "etymology": {
       "explanation": {
-        "sourceText": "„dragoste“ ist von „drag“ abgeleitet, aus altkirchenslawisch „dragŭ“ (lieb).",
-        "targetText": "Substantivul „dragoste” este format de la „drag”, împrumutat din slavona veche „dragŭ”."
+        "sourceText": "„drag“ kommt vom altslawischen „dragŭ“ (lieb).",
+        "targetText": "Cuvântul „drag“ provine din slavul vechi „dragŭ“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "„Dragoste“ wird oft in romantischen Kontexten verwendet und gilt als tiefgründige Emotion."
+    "additional": "Weiblich „dragă“, Mehrzahl „dragi“. In Briefen: „Dragă Anna“, „Dragă Ion“."
   },
-  "senses": [
-    {
-      "gloss": "Liebe (Emotion)",
-      "explanation": {
-        "sourceText": "Beschreibt das Gefühl der tiefen Zuneigung.",
-        "targetText": "Descrie sentimentul de afecțiune profundă."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Liebe ist das tiefste Gefühl, das wir haben können.",
-          "targetText": "Dragostea este cel mai profund sentiment pe care îl putem avea."
-        },
-        {
-          "sourceText": "Sie zeigt ihre Liebe durch kleine Gesten.",
-          "targetText": "Ea își arată dragostea prin gesturi mici."
-        }
-      ]
-    },
-    {
-      "gloss": "liebevoll",
-      "explanation": {
-        "sourceText": "Wird auch verwendet, um liebevolle Handlungen zu beschreiben.",
-        "targetText": "Este folosit și pentru a descrie gesturi pline de dragoste."
-      },
-      "examples": [
-        {
-          "sourceText": "Er ist ein liebevoller Mensch.",
-          "targetText": "El este o persoană plină de dragoste."
-        }
-      ]
-    },
-    {
-      "gloss": "zuneigung",
-      "explanation": {
-        "sourceText": "Beschreibt eine ähnliche emotionale Verbindung.",
-        "targetText": "Descrie o legătură emoțională asemănătoare."
-      },
-      "examples": [
-        {
-          "sourceText": "Seine Zuneigung zu ihr ist offensichtlich.",
-          "targetText": "Dragostea lui față de ea este evidentă."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
-    {
-      "sourceText": "Familie",
-      "targetText": "familie"
-    },
     {
       "sourceText": "Freund",
       "targetText": "prieten"
     },
     {
-      "sourceText": "Kind",
-      "targetText": "copil"
+      "sourceText": "gernhaben",
+      "targetText": "a ține la"
     },
     {
       "sourceText": "Liebe",
       "targetText": "dragoste"
+    },
+    {
+      "sourceText": "nett",
+      "targetText": "drăguț"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "hassenswert",
-      "targetText": "ură"
+      "sourceText": "böse",
+      "targetText": "rău"
     }
   ],
   "examples": [
     {
-      "sourceText": "Die Liebe ist das tiefste Gefühl, das wir haben können.",
-      "targetText": "Dragostea este cel mai profund sentiment pe care îl putem avea."
+      "sourceText": "Du bist mir sehr lieb.",
+      "targetText": "Îmi ești foarte drag."
     },
     {
-      "sourceText": "Sie zeigt ihre Liebe durch kleine Gesten.",
-      "targetText": "Ea își arată dragostea prin gesturi mici."
+      "sourceText": "Liebe Anna!",
+      "targetText": "Dragă Anna!"
     },
     {
-      "sourceText": "Liebe kennt keine Grenzen.",
-      "targetText": "Dragostea nu cunoaște limite."
-    },
-    {
-      "sourceText": "Seine Liebe zu den Tieren ist bemerkenswert.",
-      "targetText": "Dragostea lui pentru animale este remarcabilă."
-    },
-    {
-      "sourceText": "Ich glaube an die Macht der Liebe.",
-      "targetText": "Cred în puterea dragostei."
-    },
-    {
-      "sourceText": "Liebe ist der Schlüssel zum Glück.",
-      "targetText": "Dragostea este cheia fericirii."
+      "sourceText": "Meine lieben Freunde!",
+      "targetText": "Dragii mei prieteni!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Dragoste“ klingt weich und melodisch – stell dir vor, es ist ein Liebeslied, das dein Herz berührt."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „drag“ in „dragoste“ bedeutet ‚lieb‘ – beide drücken Zuneigung aus."
-    },
-    {
-      "lang": "de",
-      "text": "Denke daran, dass „dragoste“ oft in romantischen Geschichten vorkommt – so bleibt es lebendig."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „Liebe“ mit „dragoste“ durch eigene Gefühle, nicht nur durch Übersetzung."
+      "text": "„Dragul meu“ und „draga mea“ heißen „mein Lieber“ und „meine Liebe“."
     }
   ],
   "media": {

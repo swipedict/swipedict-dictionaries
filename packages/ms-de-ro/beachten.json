@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-beachten",
-  "parent": "ms-ro-a-observa-ca8adfec@73ce1be35722ff11eec726767d36c900",
+  "parent": "ms-ro-a-respecta-e9df79c2@06eddb9670885f4bc7df69411ea7515e",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a observa",
-    "definition": "a fi atent la ceva sau a lua în considerare",
-    "pronunciation": "/a obˈzer.va/",
+    "headword": "a respecta",
+    "definition": "a ține seama de o regulă sau de o indicație",
+    "pronunciation": "/a res.pekˈta/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das Wort „a observa“ entstammt vom lateinischen „observare“, das „beobachten“ oder „darauf achten“ bedeutet. Der Ursprung liegt im „ob-“, was „über“ oder „hinüber“ bedeutet, und „servare“, was „bewahren“ oder „aufpassen“ bedeutet. Ins Rumänische kam das Wort über das Französische, aus „observer“.",
-        "targetText": "Cuvântul românesc „a observa“ provine din latinul „observare“, care înseamnă „a privi cu atenție“ sau „a lua în considerare“. Cuvântul a intrat în română pe filieră franceză, din „observer”."
+        "sourceText": "„a respecta“ kommt vom französischen „respecter“.",
+        "targetText": "Verbul „a respecta“ provine din francezul „respecter“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Häufig verwendet im Kontext von Anweisungen oder Beobachtungen. Das Wort kann auch in wissenschaftlichen oder formellen Kontexten verwendet werden."
+    "additional": "Dasselbe Verb heißt auch „respektieren“ und „einhalten“."
   },
   "relatedWords": [
     {
@@ -66,75 +66,36 @@
   "antonyms": [
     {
       "sourceText": "ignorieren",
-      "targetText": "neglija"
+      "targetText": "a ignora"
     }
   ],
   "examples": [
     {
-      "sourceText": "Ich beachte die Hinweise sorgfältig.",
-      "targetText": "Eu observ cu atenție instrucțiunile."
+      "sourceText": "Ich beachte die Hinweise.",
+      "targetText": "Respect indicațiile."
     },
     {
-      "sourceText": "Beachtest du die Fristen?",
-      "targetText": "Observi termenele?"
+      "sourceText": "Beachten Sie bitte die Frist.",
+      "targetText": "Vă rog să respectați termenul."
     },
     {
       "sourceText": "Sie beachtet die Vorschriften.",
-      "targetText": "Ea observă reglementările."
+      "targetText": "Ea respectă reglementările."
     },
     {
-      "sourceText": "Wir beachten die Sicherheitsbestimmungen.",
-      "targetText": "Noi observăm reglementările de siguranță."
-    },
-    {
-      "sourceText": "Beachtet ihr die Regeln?",
-      "targetText": "Observați regulile?"
-    },
-    {
-      "sourceText": "Sie beachten die Vorschläge.",
-      "targetText": "Ei observă propunerile."
-    },
-    {
-      "sourceText": "Ich habe die Änderungen beachtet.",
-      "targetText": "Am observat modificările."
-    },
-    {
-      "sourceText": "Er beachtete die Warnungen nicht.",
-      "targetText": "El nu observa avertizările."
-    },
-    {
-      "sourceText": "Ich werde die Anleitung beachten.",
-      "targetText": "Voi observa manualul."
-    },
-    {
-      "sourceText": "Ich würde das Dokument beachten, falls du mir es zeigst.",
-      "targetText": "Aș observa documentul dacă mi-l arăți."
-    },
-    {
-      "sourceText": "Beachte die Details!",
-      "targetText": "Observă detaliile!"
-    },
-    {
-      "sourceText": "Alle beachteten Vorschläge wurden umgesetzt.",
-      "targetText": "Toate sugestiile observate au fost implementate."
+      "sourceText": "Beachte die Verkehrsregeln!",
+      "targetText": "Respectă regulile de circulație!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Beachten“ und „a observa“ sind Kognaten – beide bedeuten aufmerksam sein oder etwas genau ansehen."
-    },
-    {
-      "lang": "de",
-      "text": "Denk daran: Wenn du etwas beachtest, schaust du genau hin – das gilt auch für „a observa“ im Rumänischen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „a observa“ mit dem englischen „to observe“ – beide bedeuten beobachten oder beachten."
+      "text": "„A respecta regulile“ heißt „die Regeln beachten“, wörtlich „die Regeln respektieren“."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

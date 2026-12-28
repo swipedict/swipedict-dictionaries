@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-termin",
-  "parent": "ms-ro-termin-efafba9c@f05e2c6d97fbd592e6f3ac2316ce42a7",
+  "parent": "ms-ro-programare-0960a76e@fd7fc82c42fd13c667625465e249dea7",
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:time-numbers",
     "register:neutral",
     "property:concrete"
@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Termin",
     "genus": "masculine",
-    "definition": "Ein festgelegter Zeitpunkt oder eine Frist für ein Ereignis, eine Verabredung oder eine Verpflichtung.",
+    "definition": "Eine vereinbarte Zeit, zum Beispiel beim Arzt oder Friseur.",
     "pronunciation": "/tɛrˈmiːn/",
     "etymology": {
       "explanation": {
@@ -33,77 +33,57 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "termin",
-    "genus": "neuter",
-    "definition": "Un moment stabilit sau o dată limită pentru un eveniment, o întâlnire sau o obligație.",
-    "pronunciation": "/terˈmin/",
+    "headword": "programare",
+    "genus": "feminine",
+    "definition": "oră stabilită dinainte, de exemplu la medic",
+    "pronunciation": "/pro.ɡraˈma.re/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „termin” wurde aus dem Lateinischen 'terminus' entlehnt, das 'Grenze' oder 'Endpunkt' bedeutet. Es wird im Rumänischen für festgelegte Zeitpunkte oder Fristen verwendet.",
-        "targetText": "Cuvântul românesc „termin” este împrumutat din latină, de la 'terminus', care înseamnă 'graniță' sau 'punct final'. Este folosit pentru a desemna momente sau termene stabilite."
+        "sourceText": "„programare“ ist im Rumänischen entstanden, aus „a programa“ (planen).",
+        "targetText": "Cuvântul „programare“ s-a format în română din „a programa“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Mehrzahl „programări“. Eine Frist heißt „termen“, ein Treffen „întâlnire“."
   },
   "senses": [],
   "relatedWords": [
+    {
+      "sourceText": "Arzt",
+      "targetText": "medic"
+    },
     {
       "sourceText": "Datum",
       "targetText": "dată"
     },
     {
-      "sourceText": "Frist",
-      "targetText": "termen"
+      "sourceText": "Kalender",
+      "targetText": "calendar"
     },
     {
-      "sourceText": "Verabredung",
-      "targetText": "întâlnire"
-    },
-    {
-      "sourceText": "Zeitpunkt",
-      "targetText": "moment"
+      "sourceText": "Uhrzeit",
+      "targetText": "oră"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Unbestimmtheit",
-      "targetText": "incertitudine"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich habe einen Termin beim Arzt morgen.",
-      "targetText": "Am un termin la doctor mâine."
+      "targetText": "Am o programare la doctor mâine."
     },
     {
-      "sourceText": "Der Termin für die Abgabe der Arbeit ist nächste Woche.",
-      "targetText": "Termenul pentru predarea lucrării este săptămâna viitoare."
+      "sourceText": "Ich brauche einen Termin.",
+      "targetText": "Am nevoie de o programare."
     },
     {
-      "sourceText": "Bitte halten Sie den Termin ein.",
-      "targetText": "Vă rog să respectați termenul."
-    },
-    {
-      "sourceText": "Wir müssen einen neuen Termin vereinbaren.",
-      "targetText": "Trebuie să stabilim un nou termin."
+      "sourceText": "Kann ich den Termin verschieben?",
+      "targetText": "Pot să amân programarea?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'termin' klingt fast genauso wie im Deutschen – das hilft dir, es dir leicht zu merken!"
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'termin' wird im Rumänischen genauso verwendet wie im Deutschen, also kannst du es oft direkt übernehmen – das macht das Lernen einfacher!"
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, ein 'Termin' ist wie eine 'Termin'grenze, die du nicht überschreiten darfst – so wie das lateinische 'terminus' ursprünglich 'Grenze' bedeutete."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du an einen Kalender denkst, kannst du dir vorstellen, dass jeder 'termin' ein festgelegter Punkt ist, der wie ein 'Terminus' (Endpunkt) markiert ist."
+      "text": "Am Telefon: „Aș vrea să fac o programare.“ (Ich möchte einen Termin machen.)"
     }
   ],
   "media": {

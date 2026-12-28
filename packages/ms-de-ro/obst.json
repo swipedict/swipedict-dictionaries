@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-obst",
-  "parent": "ms-ro-fruct-5ae43a1d@930563c75871cf6ba07b174e561fbc58",
+  "parent": "ms-ro-fructe-37e82926@7958e7667679225d612ed6559c4cc98a",
   "part_of_speech": "noun",
   "tags": [
     "level:a1",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "fruct",
+    "headword": "fructe",
     "genus": "neuter",
     "definition": "Partea comestibilă a unei plante, de obicei dulce sau acrișoară.",
-    "pronunciation": "/frukt/",
+    "pronunciation": "/ˈfruk.te/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „fruct“ stammt vom lateinischen 'fructus' ab, was 'Ertrag' oder 'Frucht' bedeutet.",
-        "targetText": "Cuvântul românesc „fruct” provine din latinul 'fructus', care înseamnă 'rod' sau 'fruct'."
+        "sourceText": "„fructe“ kommt vom lateinischen „fructus“ (Frucht, Ertrag).",
+        "targetText": "Cuvântul „fructe“ provine din latinescul „fructus“, care înseamnă „rod“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Einzahl „fruct“, Mehrzahl „fructe“."
   },
   "senses": [],
   "relatedWords": [
@@ -86,19 +87,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'fruct' klingt ähnlich wie das deutsche 'Frucht', was das Lernen erleichtert."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'fruct' kommt direkt aus dem Lateinischen, was viele rumänische Wörter gemeinsam haben."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir, dass Obst in Rumänien oft frisch und süß ist – das Wort 'fruct' klingt dabei frisch und klar."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie du einen Apfel (măr) isst – das hilft dir, das Wort 'fruct' mit Obst zu verbinden."
+      "text": "„Fructe“ ist Mehrzahl. Eine einzelne Frucht ist „un fruct“."
     }
   ],
   "media": {

@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-ihr",
-  "parent": "ms-ro-al-vostru-069afda5@df261c90c65a157e1a0a35c3e7a280af",
+  "parent": "ms-ro-voi-10ab6253@889264fd5ad3bc11c1315f66c552bfd4",
   "part_of_speech": "pronoun",
   "tags": [
     "level:a2",
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "ihr",
-    "definition": "Possessivbegleiter der zweiten Person Plural: gehört euch.",
+    "definition": "Persönliches Fürwort der zweiten Person Mehrzahl: mehrere Menschen, mit denen man spricht.",
     "pronunciation": "/iːɐ̯/",
     "etymology": {
       "explanation": {
@@ -32,64 +32,60 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "al vostru",
-    "definition": "Pronume posesiv de persoana a doua plural: care vă aparține.",
-    "pronunciation": "/al ˈvos.tru/",
+    "headword": "voi",
+    "definition": "pronume pentru mai multe persoane cărora le vorbim",
+    "pronunciation": "/voj/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „al vostru“ geht auf lateinisch „voster“ (klassisch „vester“) zurück, mit dem Possessivartikel „al“.",
-        "targetText": "Românescul „al vostru” provine din latinescul „voster” (clasic „vester”), precedat de articolul posesiv „al”."
+        "sourceText": "„voi“ kommt vom lateinischen „vos“ (ihr).",
+        "targetText": "Cuvântul „voi“ provine din latinescul „vos“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Meist lässt man „voi“ weg: „veniți“ heißt schon „ihr kommt“."
   },
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "unser",
-      "targetText": "al nostru"
+      "sourceText": "du",
+      "targetText": "tu"
     },
     {
-      "sourceText": "dein",
-      "targetText": "al tău"
+      "sourceText": "ich",
+      "targetText": "eu"
     },
     {
-      "sourceText": "ihr",
-      "targetText": "voi"
-    }
-  ],
-  "antonyms": [
+      "sourceText": "sie",
+      "targetText": "ei"
+    },
     {
-      "sourceText": "unser",
-      "targetText": "al nostru"
+      "sourceText": "wir",
+      "targetText": "noi"
     }
   ],
+  "antonyms": [],
   "examples": [
     {
-      "sourceText": "Das ist euer Zimmer.",
-      "targetText": "Aceasta este camera voastră."
+      "sourceText": "Kommt ihr mit?",
+      "targetText": "Veniți și voi?"
     },
     {
-      "sourceText": "Eure Freunde sind hier.",
-      "targetText": "Prietenii voștri sunt aici."
+      "sourceText": "Was macht ihr heute?",
+      "targetText": "Ce faceți voi astăzi?"
     },
     {
-      "sourceText": "Ist der Wagen eurer?",
-      "targetText": "Mașina este a voastră?"
+      "sourceText": "Ihr seid zu spät.",
+      "targetText": "Voi ați întârziat."
     },
     {
-      "sourceText": "Euer Haus ist schön.",
-      "targetText": "Casa voastră este frumoasă."
+      "sourceText": "Habt ihr Hunger?",
+      "targetText": "Vă este foame?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Formen: al vostru, a voastră, ai voștri, ale voastre."
-    },
-    {
-      "lang": "de",
-      "text": "Nicht verwechseln mit „al lor“ = ihr (von ihnen, 3. Person Plural)."
+      "text": "„Voi“ ist „ihr“. Das höfliche „Sie“ heißt „dumneavoastră“."
     }
   ],
   "media": {

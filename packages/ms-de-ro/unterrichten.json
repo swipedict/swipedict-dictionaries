@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-unterrichten",
-  "parent": "ms-ro-a-invata-63032e43@d4d5cd86972ae270f9425167a65b3bb1",
+  "parent": "ms-ro-a-preda-22487cc1@e2964006ed8e7993047134f8586ea31c",
   "part_of_speech": "verb",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:slavic",
     "topic:work-education",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a învăța",
-    "definition": "a transmite cunoștințe sau abilități",
-    "pronunciation": "/a ɨn.vaˈtsa/",
+    "headword": "a preda",
+    "definition": "a învăța pe alții o materie",
+    "pronunciation": "/a preˈda/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das Wort „a învăța“ leitet sich vom lateinischen „invitare“ ab, was so viel wie „einladen“ bedeutet. In rumänischer Sprache hat es sich zur Bedeutung „unterrichten“ entwickelt, die den Prozess des Wissens- und Fähigkeitsübertragung beschreibt.",
-        "targetText": "Verbul românesc „a învăța“ provine din latinescul „invitare“ (a invita), evoluând spre sensul de a transmite cunoștințe și abilități."
+        "sourceText": "„a preda“ kommt vom altslawischen „prĕdati“ (übergeben).",
+        "targetText": "Verbul „a preda“ provine din slavul vechi „prĕdati“, care înseamnă „a transmite“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Häufig verwendet in Schulen und Universitäten, um den Bildungsprozess zu beschreiben."
+    "additional": "Konjugation: „predau, predai, predă“. „A preda“ heißt auch „abgeben“."
   },
   "relatedWords": [
     {
@@ -55,12 +55,12 @@
       "targetText": "profesor"
     },
     {
-      "sourceText": "Schüler",
-      "targetText": "elev"
+      "sourceText": "Schule",
+      "targetText": "școală"
     },
     {
-      "sourceText": "Studium",
-      "targetText": "studiu"
+      "sourceText": "Schüler",
+      "targetText": "elev"
     }
   ],
   "antonyms": [
@@ -71,46 +71,31 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich unterrichte die Schüler täglich.",
-      "targetText": "Eu învăț elevii zilnic."
+      "sourceText": "Ich unterrichte Deutsch.",
+      "targetText": "Predau germana."
     },
     {
       "sourceText": "Unterrichtest du auch Mathe?",
-      "targetText": "Învățai și matematică?"
+      "targetText": "Predai și matematică?"
     },
     {
-      "sourceText": "Die Lehrerin unterrichtet die Klasse.",
-      "targetText": "Învățătoarea învață clasa."
+      "sourceText": "Sie unterrichtet an einer Grundschule.",
+      "targetText": "Ea predă la o școală primară."
     },
     {
-      "sourceText": "Wir unterrichten neue Methoden.",
-      "targetText": "Noi învățăm metode noi."
-    },
-    {
-      "sourceText": "Unterrichtet ihr auch online?",
-      "targetText": "Învățați și online?"
-    },
-    {
-      "sourceText": "Sie unterrichten sehr effektiv.",
-      "targetText": "Ei învață foarte eficient."
+      "sourceText": "Wer unterrichtet euch?",
+      "targetText": "Cine vă predă?"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A învăța“ klingt wie „in-via-tar“ – stelle dir einen Lehrer vor, der dich „einlädt“, Wissen aufzunehmen."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir die Präsensendungen: -ez (ich), -ești (du), -ează (er/sie/es) – ähnlich wie deutsche Verbendungen."
-    },
-    {
-      "lang": "de",
-      "text": "Übe Sätze wie „Eu învăț“ (Ich unterrichte) und „Eu am învățat“ (Ich habe unterrichtet), um die Formen zu festigen."
+      "text": "Der Schüler lernt („învață“), der Lehrer unterrichtet („predă“)."
     }
   ],
   "media": {
     "images": [],
     "audio": []
-  }
+  },
+  "senses": []
 }

@@ -1,6 +1,6 @@
 {
   "id": "ms-de-ro-uebel-sein",
-  "parent": "ms-ro-a-fi-rau-00547adb@68df5a1ff4de07b57e0dffdb1bf122a2",
+  "parent": "ms-ro-a-i-fi-rau-7978fbd9@2903ec550425ef5c0a9fe38a54934522",
   "part_of_speech": "phrase",
   "tags": [
     "level:a2",
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,16 +32,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a fi rău",
-    "definition": "A se simți rău sau a avea senzații de greață ori disconfort fizic.",
-    "pronunciation": "/a fi rəu/",
+    "headword": "a-i fi rău",
+    "definition": "a avea o stare de greață",
+    "pronunciation": "/a.i fi rəw/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adjektiv 'rău' stammt direkt vom lateinischen Wort 'rău' (ursprünglich 'malus' im Lateinischen, aber 'rău' ist eine Weiterentwicklung aus dem Lateinischen vulgär), das 'schlecht' oder 'böse' bedeutet.",
-        "targetText": "Adjectivul românesc „rău” provine direct din latină vulgară, fiind o evoluție a cuvântului latin 'malus', însemnând 'rău' sau 'neplăcut'."
+        "sourceText": "„rău“ kommt vom lateinischen „reus“ (angeklagt).",
+        "targetText": "Cuvântul „rău“ provine din latinescul „reus“, care înseamnă „acuzat“."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
-    }
+      "source": "DEX (dexonline.ro)"
+    },
+    "additional": "Immer mit Fürwort: „mi-e rău, ți-e rău, îi e rău“. „Sunt rău“ hieße „ich bin böse“."
   },
   "senses": [],
   "relatedWords": [
@@ -70,38 +71,26 @@
   ],
   "examples": [
     {
-      "sourceText": "Mir ist übel nach dem Essen.",
-      "targetText": "Mă simt rău după ce am mâncat."
+      "sourceText": "Mir ist übel.",
+      "targetText": "Mi-e rău."
     },
     {
-      "sourceText": "Ich bin heute Morgen übel gewesen.",
-      "targetText": "Am fost rău în această dimineață."
+      "sourceText": "Ist dir übel?",
+      "targetText": "Ți-e rău?"
+    },
+    {
+      "sourceText": "Nach dem Essen war ihr übel.",
+      "targetText": "După masă i-a fost rău."
     },
     {
       "sourceText": "Wenn dir übel ist, solltest du dich hinlegen.",
-      "targetText": "Dacă te simți rău, ar trebui să te întinzi."
-    },
-    {
-      "sourceText": "Sie fühlt sich übel und hat Kopfschmerzen.",
-      "targetText": "Ea se simte rău și are dureri de cap."
+      "targetText": "Dacă ți-e rău, ar trebui să te întinzi."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche 'übel' und das rumänische 'rău' sind beide von lateinisch/germanischen Wurzeln geprägt und drücken negative Zustände aus – so kannst du sie leicht verknüpfen."
-    },
-    {
-      "lang": "de",
-      "text": "Das rumänische 'rău' klingt ähnlich wie das deutsche Wort 'rau', aber mit einem weichen 'r' am Anfang – denk daran, dass 'rău' für 'übel sein' steht."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir: 'übel sein' = 'a fi rău'. Das Verb 'a fi' bedeutet 'sein', also ist die Phrase eine einfache Kopplung von Zustand und Gefühl."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du fühlst dich so schlecht, dass du 'rau' (rău) drauf bist – das hilft dir, das Wort 'rău' mit Übelkeit oder Unwohlsein zu verbinden."
+      "text": "Nach demselben Muster: „mi-e frig“ (mir ist kalt), „mi-e foame“ (ich habe Hunger)."
     }
   ],
   "media": {
