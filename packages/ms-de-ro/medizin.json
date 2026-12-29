@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:a2",
-    "etymology:french",
+    "etymology:latin",
     "topic:body-health",
     "register:neutral",
     "property:abstract"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -37,30 +37,17 @@
     "headword": "medicină",
     "genus": "feminine",
     "definition": "Știința care se ocupă cu sănătatea și procesul de vindecare al oamenilor.",
-    "pronunciation": "/mediˈt͡ʃɨ.nə/",
+    "pronunciation": "/me.diˈt͡ʃi.nə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „medicină“ stammt ebenfalls vom lateinischen „medicina“ ab und bezeichnet die Wissenschaft der Heilung. Ins Rumänische kam das Wort über das Französische, aus „médecine“.",
-        "targetText": "Cuvântul românesc „medicină“ provine din latină „medicina“ și desemnează știința vindecării. Cuvântul a intrat în română pe filieră franceză, din „médecine”."
+        "sourceText": "„medicină“ kommt vom lateinischen „medicina“ (Heilkunst).",
+        "targetText": "„Medicină” provine din latinescul „medicina” (arta vindecării)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
     "additional": "„Medicină“ bezieht sich auf die allgemein akzeptierte Praxis der menschlichen Gesundheit."
   },
   "senses": [
-    {
-      "gloss": "Medikament",
-      "explanation": {
-        "sourceText": "Auch für die Arznei.",
-        "targetText": "De asemenea, pentru medicament."
-      },
-      "examples": [
-        {
-          "sourceText": "Das Medikament wirkt gut.",
-          "targetText": "Medicamentul acționează bine."
-        }
-      ]
-    },
     {
       "gloss": "Medizin (Heilung)",
       "explanation": {
@@ -69,8 +56,8 @@
       },
       "examples": [
         {
-          "sourceText": "Die Medizin des Arztes war effektiv.",
-          "targetText": "Medicina medicului a fost eficientă."
+          "sourceText": "Die Medizin hat große Fortschritte gemacht.",
+          "targetText": "Medicina a făcut progrese mari."
         }
       ]
     }
@@ -109,8 +96,8 @@
       "targetText": "El studiază medicina la universitate."
     },
     {
-      "sourceText": "Diese Medizin ist sehr wirksam.",
-      "targetText": "Această medicină este foarte eficientă."
+      "sourceText": "Die moderne Medizin ist sehr wirksam.",
+      "targetText": "Medicina modernă este foarte eficientă."
     },
     {
       "sourceText": "Die Medizin entwickelt sich ständig weiter.",
@@ -121,8 +108,8 @@
       "targetText": "El este un medic celebru."
     },
     {
-      "sourceText": "Ich benötige Medizin für meine Allergie.",
-      "targetText": "Am nevoie de medicină pentru alergia mea."
+      "sourceText": "Die Medizin kann bei meiner Allergie helfen.",
+      "targetText": "Medicina poate ajuta în cazul alergiei mele."
     }
   ],
   "learningTips": [
@@ -132,15 +119,11 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir: Obwohl die Aussprache anders ist, helfen beide Wörter Menschen gesund zu bleiben."
+      "text": "Vorsicht: „medicină“ ist das Fach. Eine Arznei heißt „medicament“."
     },
     {
       "lang": "de",
-      "text": "Stelle dir vor, wie Medizin eine Brücke zwischen Deutsch und Rumänisch bildet."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „medizinisch“ mit Gesundheit und Heilung in beiden Sprachen."
+      "text": "Der Arzt heißt „medic“, ein Medizinstudent umgangssprachlich „medicinist“."
     }
   ],
   "media": {

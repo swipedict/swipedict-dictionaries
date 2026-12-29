@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -67,7 +67,7 @@
       },
       "examples": [
         {
-          "sourceText": "Ich schenke dir ein Geschenk.",
+          "sourceText": "Ich mache dir ein Geschenk.",
           "targetText": "Îți dăruiesc un cadou."
         }
       ]
@@ -125,11 +125,11 @@
     },
     {
       "sourceText": "Wir schenken unserer besten Freundin Blumen.",
-      "targetText": "Noi dăruim florile prietenei noastre cele mai bune."
+      "targetText": "Noi îi dăruim flori celei mai bune prietene."
     },
     {
       "sourceText": "Schenkt ihr eurer Lehrerin einen Apfel?",
-      "targetText": "Îi dăruiți dascălului vostru un măr?"
+      "targetText": "Îi dăruiți profesoarei voastre un măr?"
     },
     {
       "sourceText": "Sie schenken ihren Gästen zahlreiche Geschenke.",
@@ -140,7 +140,7 @@
       "targetText": "Ți-am dăruit un cadou surpriză."
     },
     {
-      "sourceText": "Er schenkte seiner Freundin oft Spielzeuge.",
+      "sourceText": "Er schenkte seiner Freundin oft Spielzeug.",
       "targetText": "El dăruia adesea jucării prietenei sale."
     },
     {
@@ -148,8 +148,8 @@
       "targetText": "Îți voi dărui o cană frumoasă."
     },
     {
-      "sourceText": "Ich würde dir ein Geschenk kaufen, wenn ich Zeit hätte.",
-      "targetText": "Ți-aș cumpăra un cadou dacă aș avea timp."
+      "sourceText": "Ich würde dir etwas schenken, wenn ich Zeit hätte.",
+      "targetText": "Ți-aș dărui ceva dacă aș avea timp."
     },
     {
       "sourceText": "Schenke mir eine schöne Handarbeit!",
@@ -159,15 +159,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Schenken“ und „a dărui“ sind leicht zu verbinden, da beide Begriffe das Geben ohne Gegenleistung ausdrücken."
+      "text": "„Dar“ heißt Gabe, Geschenk und steckt in „a dărui“. Im Alltag sagt man zum Geschenk meist „cadou“."
     },
     {
       "lang": "de",
-      "text": "Denke daran, dass „dărui“ oft mit persönlichen Gefühlen verbunden ist – es ist eine herzliche Art des Schenkens!"
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir den Satz: „Dacă îi dăruiesc cadouri, o să îmi mulțumească!“ – so verknüpfst du das Verb mit einer Alltagssituation."
+      "text": "Gegenwart mit -esc: eu dăruiesc, tu dăruiești, el dăruiește."
     }
   ],
   "media": {

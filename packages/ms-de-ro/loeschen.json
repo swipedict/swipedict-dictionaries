@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "löschen",
-    "definition": "etwas entfernen, tilgen oder auslöschen, insbesondere in Bezug auf Daten oder Feuer",
+    "definition": "etwas entfernen oder tilgen, zum Beispiel Daten oder Text; ein Feuer löschen heißt „a stinge“",
     "pronunciation": "/ˈlœʃən/",
     "etymology": {
       "explanation": {
@@ -34,8 +34,8 @@
   "target": {
     "lang": "ro",
     "headword": "a șterge",
-    "definition": "a elimina, a șterge sau a stinge, în special în legătură cu datele sau focul",
-    "pronunciation": "/a ˈʃterʒe/",
+    "definition": "a elimina sau a face să dispară, de exemplu date sau un text",
+    "pronunciation": "/a ˈʃter.d͡ʒe/",
     "etymology": {
       "explanation": {
         "sourceText": "„A șterge“ provine din latină, din verbul „sternere“ care înseamnă „a întinde“ sau „a îndepărta“, evoluând în sensul de a elimina sau a șterge.",
@@ -43,7 +43,7 @@
       },
       "source": "Etymological Dictionaries, Wiktionary"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Gerne in bildlichen Bedeutungen und in der Informatik verwendet, wie das Löschen von Dateien oder Konzepten."
+    "additional": "Verb der 3. Konjugation (-e). Gerne in bildlichen Bedeutungen und in der Informatik verwendet, wie das Löschen von Dateien oder Konzepten."
   },
   "senses": [
     {
@@ -159,11 +159,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Löschen“ und „a șterge“ klingen unterschiedlich, aber beide werden oft für das Entfernen von Daten verwendet – denk an das Löschen von Dateien auf dem Computer."
+      "text": "„A șterge“ heißt auch abwischen: „a șterge praful“ ist Staub wischen. Ein Feuer löschen heißt dagegen „a stinge“."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass „a șterge“ regelmäßig konjugiert wird, anders als „löschen“ im Deutschen."
+      "text": "Präsens: „șterg“, „ștergi“, „șterge“. Das Partizip ist „șters“: „am șters“ heißt „ich habe gelöscht“."
     },
     {
       "lang": "de",

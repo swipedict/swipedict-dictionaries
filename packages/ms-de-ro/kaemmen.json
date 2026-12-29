@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "kämmen",
-    "definition": "Haar durch eine Kämme oder Bürste in Ordnung bringen",
+    "definition": "Haare mit einem Kamm oder einer Bürste in Ordnung bringen",
     "pronunciation": "/ˈkɛmən/",
     "etymology": {
       "explanation": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a pieptăna",
     "definition": "a aranja părul cu un pieptene sau cu o perie",
-    "pronunciation": "/a pjeˈptə.nə/",
+    "pronunciation": "/a pjep.təˈna/",
     "etymology": {
       "explanation": {
         "sourceText": "Das Verb „a pieptăna“ kommt vom moldauischen „piaptăn“, was „Kamm“ bedeutet, das selbst aus dem lateinischen „pecten“ (Kamm) stammt.",
@@ -43,7 +43,7 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation, verwendet für Haare und andere Gegenstände, die entwirrt werden."
+    "additional": "Regelmäßiges Verb der 1. Konjugation (-a), verwendet für Haare und andere Gegenstände, die entwirrt werden."
   },
   "senses": [
     {
@@ -55,7 +55,7 @@
       "examples": [
         {
           "sourceText": "Sie kämmen die Puppen.",
-          "targetText": "Ei pieptănă păpușile."
+          "targetText": "Ei piaptănă păpușile."
         }
       ]
     },
@@ -72,7 +72,7 @@
         },
         {
           "sourceText": "Er kämmt das Mädchen.",
-          "targetText": "El îi pieptănă fata."
+          "targetText": "El piaptănă fata."
         }
       ]
     }
@@ -112,19 +112,19 @@
     },
     {
       "sourceText": "Er kämmt das Mädchen.",
-      "targetText": "El îi pieptănă fata."
+      "targetText": "El piaptănă fata."
     },
     {
       "sourceText": "Wir kämmen uns vor dem Schlafen.",
       "targetText": "Ne pieptănăm înainte de culcare."
     },
     {
-      "sourceText": "Kämmt ihr schnell!",
-      "targetText": "Pieptănați repede!"
+      "sourceText": "Kämmt euch schnell!",
+      "targetText": "Pieptănați-vă repede!"
     },
     {
       "sourceText": "Sie kämmen die Puppen.",
-      "targetText": "Ei pieptănă păpușile."
+      "targetText": "Ei piaptănă păpușile."
     },
     {
       "sourceText": "Ich habe mir die Haare gekämmt.",
@@ -144,17 +144,17 @@
     },
     {
       "sourceText": "Kämme dein Haar!",
-      "targetText": "Pieptănă-ți părul!"
+      "targetText": "Piaptănă-ți părul!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Pieptăna“ kommt von „piaptăn“ (Kamm) – denk an den Kamm, wenn du das Wort hörst."
+      "text": "Der Kamm heißt „pieptene“ – daran erkennst du „a pieptăna“."
     },
     {
       "lang": "de",
-      "text": "Verbinde „pieptăna“ mit dem lateinischen „pecten“ (Kamm), um die Herkunft zu merken."
+      "text": "Achtung Vokalwechsel: eu pieptăn, tu piepteni, aber el piaptănă."
     }
   ],
   "media": {

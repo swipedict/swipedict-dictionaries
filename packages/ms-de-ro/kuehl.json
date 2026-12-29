@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:concepts-abstract",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,11 +34,11 @@
     "lang": "ro",
     "headword": "răcoros",
     "definition": "Care descrie o temperatură moderată, plăcută sau scăzută, nici caldă, nici fierbinte.",
-    "pronunciation": "/rəˈko.ros/",
+    "pronunciation": "/rə.koˈros/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adjektiv „răcoros“ stammt vom lateinischen Verb 'recorrere' ab, das 'wieder laufen' bedeutet, hier übertragen im Sinne von 'frisch, kühl' durch die Vorstellung von bewegter Luft oder Wasser.",
-        "targetText": "Adjectivul românesc „răcoros” derivă din verbul latin 'recorrere', care înseamnă 'a alerga din nou', folosit metaforic pentru a exprima prospețimea sau răcoarea, prin ideea de aer sau apă în mișcare."
+        "sourceText": "„răcoros“ wurde im Rumänischen aus „răcoare“ (Kühle) und der Endung „-os“ gebildet.",
+        "targetText": "„Răcoros” este format în română din „răcoare” și sufixul „-os”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -75,37 +75,33 @@
   "examples": [
     {
       "sourceText": "Das Wasser im See ist im Frühling noch kühl.",
-      "targetText": "Apa din lac este încă răcoros primăvara."
+      "targetText": "Apa din lac este încă răcoroasă primăvara."
     },
     {
       "sourceText": "Ich mag es, wenn das Zimmer kühl bleibt.",
-      "targetText": "Îmi place când camera rămâne răcoros."
+      "targetText": "Îmi place când camera rămâne răcoroasă."
     },
     {
       "sourceText": "Ein kühler Wind wehte durch die Straßen.",
       "targetText": "Un vânt răcoros bătea pe străzi."
     },
     {
-      "sourceText": "Nach dem Sport fühlte er sich kühl und erfrischt.",
-      "targetText": "După sport, s-a simțit răcoros și revigorat."
+      "sourceText": "Nach dem Sport fühlte sich seine Haut kühl an.",
+      "targetText": "După sport, pielea lui era răcoroasă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche 'kühl' und das englische 'cool' sind verwandt. Das rumänische 'răcoros' kommt vom lateinischen 'recorrere' – denk an 'wieder laufen', also frische Luft, die dich kühlt."
+      "text": "Darin steckt „răcoare“ (Kühle), verwandt mit „rece“ (kalt) und „a răci“ (abkühlen)."
     },
     {
       "lang": "de",
-      "text": "Das Wort 'răcoros' klingt wie 'racoare', das rumänische Wort für 'Kühle' oder 'Frische'. So kannst du dir die Bedeutung leicht merken."
+      "text": "Formen: „răcoros, răcoroasă, răcoroși, răcoroase“."
     },
     {
       "lang": "de",
       "text": "Merke dir: 'răcoros' endet auf '-os', ein typisches rumänisches Adjektivsuffix, das dir hilft, es als Adjektiv zu erkennen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie eine 'racoare' (kühle Brise) dich an einem heißen Tag erfrischt – das hilft dir, 'răcoros' mit 'kühl' zu verbinden."
     }
   ],
   "media": {

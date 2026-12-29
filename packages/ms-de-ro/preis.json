@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -57,7 +57,7 @@
       "examples": [
         {
           "sourceText": "Der Marktpreis für Gemüse ist gestiegen.",
-          "targetText": "Prețul pieței pentru legume a crescut."
+          "targetText": "Prețul de piață al legumelor a crescut."
         }
       ]
     },
@@ -69,7 +69,7 @@
       },
       "examples": [
         {
-          "sourceText": "Der Tagespreis für die Veranstaltung ist 50 Euro.",
+          "sourceText": "Der Preis für die heutige Veranstaltung ist 50 Euro.",
           "targetText": "Prețul pentru evenimentul de astăzi este 50 de euro."
         }
       ]
@@ -132,15 +132,11 @@
     },
     {
       "lang": "de",
-      "text": "Denk an das „Schnäppchen jagen“ – einen guten Preis zu finden macht Spaß und hilft dir, „preț“ zu behalten."
+      "text": "Mehrzahl: „prețuri“, bestimmte Form „prețul“. Sächlich: „un preț“, „două prețuri“."
     },
     {
       "lang": "de",
-      "text": "Stell dir ein Preisschild vor, das „preț“ zeigt – so kannst du dir das Wort leicht merken."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „preț“ mit „Wert“ und „Preis“, um die Bedeutung beim Einkaufen oder Verhandeln zu verstehen."
+      "text": "„Cât costă?“ fragt nach dem Preis, „la preț redus“ heißt „zum reduzierten Preis“."
     }
   ],
   "media": {

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -60,28 +60,15 @@
       ]
     },
     {
-      "gloss": "steigend",
+      "gloss": "sich erhöhen",
       "explanation": {
-        "sourceText": "Das Verb beschreibt auch die steigende Qualität oder den Fortschritt.",
-        "targetText": "Verbul descrie și creșterea calității sau progresul."
+        "sourceText": "Das Verb beschreibt auch Preise, Zahlen oder Temperaturen, die höher werden.",
+        "targetText": "Verbul descrie și prețuri, numere sau temperaturi care cresc."
       },
       "examples": [
         {
           "sourceText": "Die Preise steigen.",
           "targetText": "Prețurile urcă."
-        }
-      ]
-    },
-    {
-      "gloss": "Ufer",
-      "explanation": {
-        "sourceText": "Für 'Ufer' verwendet man 'mal' (sächlich).",
-        "targetText": "Pentru „mal“ (țărm) se folosește substantivul neutru."
-      },
-      "examples": [
-        {
-          "sourceText": "Das Boot liegt an der Bank.",
-          "targetText": "Barca este pe mal."
         }
       ]
     }
@@ -140,26 +127,26 @@
       "targetText": "Am urcat treptele."
     },
     {
-      "sourceText": "Er stieg oft hier auf.",
+      "sourceText": "Er stieg oft hier hinauf.",
       "targetText": "El urca adesea aici."
     },
     {
-      "sourceText": "Ich werde die Leiter steigen.",
+      "sourceText": "Ich werde die Leiter hinaufsteigen.",
       "targetText": "Voi urca scara."
     },
     {
-      "sourceText": "Steig jetzt!",
+      "sourceText": "Steig jetzt ein!",
       "targetText": "Urcă acum!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Steigen“ und „a urca“ bedeuten beide ‚nach oben gehen‘. Denk an das Bild, wie du eine Treppe (scări) hinaufsteigst (urci)."
+      "text": "„A urca“ passt auch fürs Einsteigen: „urc în tren“ (ich steige in den Zug). Gegenteil: „a coborî“."
     },
     {
       "lang": "de",
-      "text": "Merke dir den Satz: „Urc și eu, dar nu mai pot!“ (Ich steige auch, aber ich kann nicht mehr!) – so bleibt „a urca“ im Kopf."
+      "text": "Gegenwart: eu urc, tu urci, el urcă."
     }
   ],
   "media": {

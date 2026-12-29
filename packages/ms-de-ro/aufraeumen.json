@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "aufräumen",
-    "definition": "Ordnung schaffen, indem man etwas wegräumt oder aufräumt",
+    "definition": "Ordnung schaffen, indem man Dinge an ihren Platz räumt",
     "pronunciation": "/ˈaʊ̯fˌʁɔʏ̯mən/",
     "etymology": {
       "explanation": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a face ordine",
     "definition": "a crea ordine mutând sau curățând lucruri",
-    "pronunciation": "/a ˈfa.tʃe ˈor.di.ne/",
+    "pronunciation": "/a ˈfa.t͡ʃe ˈor.di.ne/",
     "etymology": {
       "explanation": {
         "sourceText": "Der Ausdruck „a face ordine“ bezieht sich direkt auf die Handlung des Aufräumens. „Ordine“ stammt vom lateinischen „ordinem“, was „Ordnung“ bedeutet. Die Assoziation zwischen Ordnung und der Handlung des Aufräumens ist in den meisten Kulturen universell.",
@@ -136,25 +136,21 @@
     },
     {
       "sourceText": "Das aufgeräumte Zimmer ist schön.",
-      "targetText": "Camera făcută ordine e frumoasă."
+      "targetText": "Camera în care s-a făcut ordine e frumoasă."
     },
     {
-      "sourceText": "Aufräumend, hörte ich nicht zu.",
-      "targetText": "Facând ordine, nu am ascultat."
+      "sourceText": "Während ich aufräumte, habe ich nicht zugehört.",
+      "targetText": "Făcând ordine, nu am ascultat."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Beachte, dass „aufräumen“ oft mit einem direkten Objekt verwendet wird, z.B. „Ich räume das Zimmer auf“ – ähnlich im Rumänischen."
+      "text": "Der Raum steht mit „în“: „Fac ordine în cameră.“ – wörtlich „Ich mache Ordnung im Zimmer“."
     },
     {
       "lang": "de",
-      "text": "Denke bei „aufräumen“ nicht nur an das physische Aufräumen, sondern auch an mentale Ordnung – so merkst du dir die Bedeutung besser."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir die Eselsbrücke: „Ordnung schaffen“ ist wie „auf die Ordnung aufräumen“ – das hilft beim Verstehen von „a face ordine“."
+      "text": "„a face“: eu fac, tu faci, el face. „Fă ordine!“ heißt „Räum auf!“."
     }
   ],
   "media": {

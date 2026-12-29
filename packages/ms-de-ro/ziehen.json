@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a trage",
     "definition": "a se mișca într-o direcție specifică sau a atrage ceva",
-    "pronunciation": "/a traˈɡe/",
+    "pronunciation": "/a ˈtra.d͡ʒe/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische Verb „a trage“ stammt aus dem lateinischen „tragere“, was „ziehen“ bedeutet, und ist mit anderen romanischen Sprachen verwandt. Es beschreibt das Ziehen oder Bewegen von etwas durch Kraftanwendung.",
@@ -43,7 +43,7 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb der 3. Konjugation. Weitgehend verwendet in physischen und metaphorischen Kontexten, z.B. „jemanden ziehen“. Es hat eine enge Beziehung zu „a purta“ (tragen)."
+    "additional": "Verb der 3. Konjugation (-e). Weitgehend verwendet in physischen und metaphorischen Kontexten, z.B. „jemanden ziehen“. Es hat eine enge Beziehung zu „a purta“ (tragen)."
   },
   "senses": [
     {
@@ -54,7 +54,7 @@
       },
       "examples": [
         {
-          "sourceText": "Ich ziehe den Mantel an.",
+          "sourceText": "Ich ziehe den Mantel zu mir.",
           "targetText": "Eu trag paltonul spre mine."
         }
       ]
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich ziehe die Stifte heraus.",
-          "targetText": "Eu scot pixurile."
+          "sourceText": "Ich ziehe den Stuhl näher heran.",
+          "targetText": "Trag scaunul mai aproape."
         }
       ]
     },
@@ -80,8 +80,8 @@
       },
       "examples": [
         {
-          "sourceText": "Er zieht die Aufmerksamkeit auf sich.",
-          "targetText": "El atrage atenția asupra sa."
+          "sourceText": "Er zieht die Gardinen zur Seite.",
+          "targetText": "El trage perdelele într-o parte."
         }
       ]
     }
@@ -116,7 +116,7 @@
       "targetText": "Eu trag căruța."
     },
     {
-      "sourceText": "Zieht du die Tür auf?",
+      "sourceText": "Ziehst du die Tür auf?",
       "targetText": "Tragi ușa?"
     },
     {
@@ -128,7 +128,7 @@
       "targetText": "Noi tragem perdelele."
     },
     {
-      "sourceText": "Zieht ihr das Pferd an?",
+      "sourceText": "Zieht ihr das Pferd?",
       "targetText": "Trageți calul?"
     },
     {
@@ -148,8 +148,8 @@
       "targetText": "El trăgea frânghia în fiecare zi."
     },
     {
-      "sourceText": "Ich hatte die Leine schon gezogen, bevor du ankamst.",
-      "targetText": "Trasem lanțul înainte să vii."
+      "sourceText": "Ich hatte die Kette schon gezogen, bevor du ankamst.",
+      "targetText": "Trăsesem deja lanțul înainte să vii."
     },
     {
       "sourceText": "Ich werde den Schrank ziehen.",
@@ -168,20 +168,20 @@
       "targetText": "Este necesar să tragi frânghia."
     },
     {
-      "sourceText": "Ziehe die Rekorde!",
-      "targetText": "Trage recordele!"
+      "sourceText": "Zieh den Schlitten!",
+      "targetText": "Trage sania!"
     },
     {
       "sourceText": "Ziehen Sie die Vorhänge!",
       "targetText": "Trageți perdelele!"
     },
     {
-      "sourceText": "Das gezogene Bild ist interessant.",
-      "targetText": "Imaginea trasă este interesantă."
+      "sourceText": "Der von Pferden gezogene Wagen ist schwer.",
+      "targetText": "Căruța trasă de cai este grea."
     },
     {
-      "sourceText": "Das Bild ist gezogen worden.",
-      "targetText": "Imaginea a fost trasă."
+      "sourceText": "Der Wagen ist von Pferden gezogen worden.",
+      "targetText": "Căruța a fost trasă de cai."
     },
     {
       "sourceText": "Indem er das Seil zog, führte er die Bewegung durch.",
@@ -191,15 +191,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Verb „a trage“ klingt ähnlich wie das deutsche „tragen“ – stelle dir vor, du ziehst etwas, während du es trägst, so merkst du dir die Bedeutung!"
+      "text": "Falscher Freund: „a trage“ heißt ziehen, nicht tragen. Tragen heißt „a purta“ oder „a duce“."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass „trage“ im Rumänischen das Verb „ziehen“ bedeutet, nicht „tragen“ – der Klang hilft dir, die Bewegung zu visualisieren."
+      "text": "„ge“ klingt wie „dsche“: TRA-dsche. Partizip: „tras“."
     },
     {
       "lang": "de",
-      "text": "Stelle dir vor, du ziehst an einem Seil (trage), das dich zu deinem Ziel bringt – so verbindest du das Wort mit Bewegung und Richtung."
+      "text": "„a trage“ heißt auch schießen: „a trage cu arcul“ = mit dem Bogen schießen."
     }
   ],
   "media": {

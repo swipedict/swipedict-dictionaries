@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich gehe ins Museum.",
-          "targetText": "Mă duc la muzeu."
+          "sourceText": "Ich besichtige das Museum.",
+          "targetText": "Vizitez muzeul."
         }
       ]
     },
@@ -144,8 +144,8 @@
       "targetText": "El vizita noua clădire în fiecare zi."
     },
     {
-      "sourceText": "Ich werde das Konzert morgen besichtigen.",
-      "targetText": "Voi vizita concertul mâine."
+      "sourceText": "Ich werde morgen die Festung besichtigen.",
+      "targetText": "Voi vizita cetatea mâine."
     },
     {
       "sourceText": "Ich würde das Schloss besichtigen, wenn ich Zeit hätte.",

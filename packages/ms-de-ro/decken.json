@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "decken",
-    "definition": "einen Tisch für eine Mahlzeit vorbereiten oder mit einem Tuch oder einer Decke etwas abdecken",
+    "definition": "etwas mit einem Tuch, einer Decke oder Ähnlichem bedecken; den Tisch decken heißt „a pune masa“",
     "pronunciation": "/ˈdɛkən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a acoperi",
-    "definition": "a pregăti o masă sau a acoperi ceva cu o pânză sau o pătură",
+    "definition": "a pune ceva peste un lucru, ca să fie ascuns sau protejat",
     "pronunciation": "/a a.ko.peˈri/",
     "etymology": {
       "explanation": {
@@ -54,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich decke das Geheimnis.",
-          "targetText": "Eu acopăr secretul."
+          "sourceText": "Ich verdecke das Loch.",
+          "targetText": "Acopăr gaura."
         }
       ]
     },
@@ -73,28 +73,15 @@
       ]
     },
     {
-      "gloss": "Sich um etw. kümmern",
+      "gloss": "den Tisch decken (a pune masa)",
       "explanation": {
-        "sourceText": "Das Wort kann auch im übertragenen Sinne verwendet werden.",
-        "targetText": "Poate fi folosit și în sens figurat, pentru a arăta grijă față de ceva."
+        "sourceText": "Für den Esstisch sagt man „a pune masa“, nicht „a acoperi masa“.",
+        "targetText": "Pentru masa de mâncare se spune „a pune masa”, nu „a acoperi masa”."
       },
       "examples": [
         {
-          "sourceText": "Ich kümmere mich um die Gäste.",
-          "targetText": "Mă ocup de oaspeți."
-        }
-      ]
-    },
-    {
-      "gloss": "Vorbereiten",
-      "explanation": {
-        "sourceText": "'Vorbereiten' ist eine häufige Verwendung, wenn man etwas für eine Mahlzeit oder ein Ereignis 'deckt'.",
-        "targetText": "Se folosește frecvent pentru pregătirea mesei sau a unui eveniment."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich decke das Frühstück.",
-          "targetText": "Eu acopăr micul dejun."
+          "sourceText": "Ich decke den Tisch für das Frühstück.",
+          "targetText": "Pun masa pentru micul dejun."
         }
       ]
     }
@@ -102,7 +89,7 @@
   "relatedWords": [
     {
       "sourceText": "Besteck",
-      "targetText": "tăiș"
+      "targetText": "tacâmuri"
     },
     {
       "sourceText": "Serviette",
@@ -125,11 +112,11 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich decke den Tisch für das Abendessen.",
-      "targetText": "Eu acopăr masa pentru cină."
+      "sourceText": "Ich decke den Tisch mit einer Folie ab.",
+      "targetText": "Acopăr masa cu o folie."
     },
     {
-      "sourceText": "Ich habe das Buch mit einem Tuch gedeckt.",
+      "sourceText": "Ich habe das Buch mit einem Tuch zugedeckt.",
       "targetText": "Am acoperit cartea cu o cârpă."
     },
     {
@@ -137,22 +124,22 @@
       "targetText": "Voi acoperi piscina în timpul iernii."
     },
     {
-      "sourceText": "Ich würde den Tisch decken, wenn du kommst.",
+      "sourceText": "Ich würde den Tisch zudecken, wenn du kommen würdest.",
       "targetText": "Aș acoperi masa dacă ai veni."
     },
     {
-      "sourceText": "Decke das Bett!",
+      "sourceText": "Deck das Bett zu!",
       "targetText": "Acoperă patul!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a acoperi“ kommt vom lateinischen „cooperire“ – stell dir vor, wie du etwas gemeinsam abdeckst, um es zu schützen!"
+      "text": "Gegenwart: eu acopăr, tu acoperi, el acoperă. „Acoperiș“ ist das Dach."
     },
     {
       "lang": "de",
-      "text": "Denke daran, dass „decken“ sowohl das physische Abdecken als auch das metaphorische Bedecken von Informationen oder Gefühlen bedeutet. Es ist ein vielseitiges Wort!"
+      "text": "Den Tisch decken heißt nicht „a acoperi masa“, sondern „a pune masa“."
     }
   ],
   "media": {

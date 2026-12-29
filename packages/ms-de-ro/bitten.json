@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich stelle eine Anfrage.",
-          "targetText": "Fac o cerere."
+          "sourceText": "Ich habe eine Bitte an dich.",
+          "targetText": "Am o rugăminte la tine."
         }
       ]
     },
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich brauche Hilfe.",
-          "targetText": "Am nevoie de ajutor."
+          "sourceText": "Ich bitte dich um Hilfe.",
+          "targetText": "Te rog să mă ajuți."
         }
       ]
     }
@@ -100,19 +100,19 @@
   "examples": [
     {
       "sourceText": "Ich bitte um deine Unterstützung.",
-      "targetText": "Te rog pentru ajutorul tău."
+      "targetText": "Te rog să mă susții."
     },
     {
       "sourceText": "Bittest du mich um einen Gefallen?",
-      "targetText": "Mă rogi pentru un favor?"
+      "targetText": "Mă rogi să-ți fac o favoare?"
     },
     {
       "sourceText": "Er bittet höflich um Informationen.",
-      "targetText": "El roagă politicos pentru informații."
+      "targetText": "El roagă politicos să primească informații."
     },
     {
       "sourceText": "Wir bitten um Geduld.",
-      "targetText": "Vă rugăm pentru răbdare."
+      "targetText": "Vă rugăm să aveți răbdare."
     },
     {
       "sourceText": "Bittet ihr mich, es zu tun?",
@@ -120,19 +120,19 @@
     },
     {
       "sourceText": "Sie bitten um ein Treffen.",
-      "targetText": "Ei roagă pentru o întâlnire."
+      "targetText": "Ei roagă să aibă o întrevedere."
     },
     {
       "sourceText": "Ich habe ihn um Hilfe gebeten.",
-      "targetText": "L-am rugat pentru ajutor."
+      "targetText": "L-am rugat să mă ajute."
     },
     {
       "sourceText": "Er bat um Entschuldigung.",
-      "targetText": "El a rugat pentru scuze."
+      "targetText": "El a rugat să fie iertat."
     },
     {
       "sourceText": "Ich werde um deine Meinung bitten.",
-      "targetText": "Te voi ruga pentru părerea ta."
+      "targetText": "Te voi ruga să-ți spui părerea."
     },
     {
       "sourceText": "Bitte hilf mir!",
@@ -142,11 +142,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a ruga“ klingt ähnlich wie das deutsche „Rogate“ (bitten) – denk an höfliches Bitten oder Anflehen."
+      "text": "„Rogate“, der Bittsonntag, und „a ruga“ gehen beide auf lateinisch „rogare“ (bitten) zurück."
     },
     {
       "lang": "de",
-      "text": "Verbinde „a ruga“ mit dem lateinischen „rogare“ – so merkst du dir, dass es um eine höfliche Bitte geht."
+      "text": "„Te rog“ heißt „bitte“, „vă rog“ sagst du höflich oder zu mehreren. Nach „a ruga“ folgt oft „să“."
     }
   ],
   "media": {

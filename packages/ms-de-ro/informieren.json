@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "informieren",
-    "definition": "jemanden über etwas Bescheid geben oder informieren",
+    "definition": "jemandem Auskunft oder eine Mitteilung über etwas geben",
     "pronunciation": "/ɪnˈfɔʁmiːʁən/",
     "etymology": {
       "explanation": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a informa",
     "definition": "a da informații cu privire la ceva",
-    "pronunciation": "/a inˈfor.ma/",
+    "pronunciation": "/a in.forˈma/",
     "etymology": {
       "explanation": {
         "sourceText": "Verbul „a informa“ stammt vom lateinischen „informare“ ab und bedeutet, jemandem Wissen oder Nachrichten zu übermitteln. Ins Rumänische kam das Wort über das Französische, aus „informer“.",
@@ -54,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Die Erklärung war klar.",
-          "targetText": "Explicația a fost clară."
+          "sourceText": "Er hat uns klar über die Regeln informiert.",
+          "targetText": "Ne-a informat clar despre reguli."
         }
       ]
     },
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich habe eine gute Nachricht.",
-          "targetText": "Am o veste bună."
+          "sourceText": "Sie hat mich über die gute Nachricht informiert.",
+          "targetText": "M-a informat despre vestea cea bună."
         }
       ]
     }
@@ -116,10 +116,10 @@
     },
     {
       "sourceText": "Informiert ihr die anderen über die Änderungen?",
-      "targetText": "Informați-i pe ceilalți despre modificări?"
+      "targetText": "Îi informați pe ceilalți despre modificări?"
     },
     {
-      "sourceText": "Sie (Pl.) informieren die Gruppe über den Fortschritt.",
+      "sourceText": "Sie informieren die Gruppe über den Fortschritt.",
       "targetText": "Ei informează grupul despre progres."
     },
     {
@@ -139,12 +139,12 @@
       "targetText": "V-am informat înainte să ajungeți."
     },
     {
-      "sourceText": "Ich werde die Daten schnellstmöglich informieren.",
-      "targetText": "Voi informa datele cât mai curând posibil."
+      "sourceText": "Ich werde das Team schnellstmöglich informieren.",
+      "targetText": "Voi informa echipa cât mai curând posibil."
     },
     {
-      "sourceText": "Er wird die Ergebnisse später informieren.",
-      "targetText": "El o să informeze rezultatele mai târziu."
+      "sourceText": "Er wird später über die Ergebnisse informieren.",
+      "targetText": "El o să informeze mai târziu despre rezultate."
     },
     {
       "sourceText": "Ich würde dich informieren, wenn ich könnte.",
@@ -167,8 +167,8 @@
       "targetText": "Persoanele informate știu."
     },
     {
-      "sourceText": "Die Daten sind jetzt informiert.",
-      "targetText": "Datele sunt acum informate."
+      "sourceText": "Die Leute sind jetzt informiert.",
+      "targetText": "Oamenii sunt acum informați."
     },
     {
       "sourceText": "Während ich die Gruppe informierte, stellte ich viele Fragen.",
@@ -182,15 +182,11 @@
     },
     {
       "lang": "de",
-      "text": "Humor hilft: Stell dir vor, du informierst Katzen über ihr Futter!"
+      "text": "Die Information heißt „informație“, Mehrzahl „informații“."
     },
     {
       "lang": "de",
-      "text": "Merke dir die Endung „-ez“ in der 1. Person Präsens und die Bedeutung von „inform“."
-    },
-    {
-      "lang": "de",
-      "text": "Übe Sätze, in denen du jemanden informierst – das festigt die Verwendung."
+      "text": "Präsens mit „-ez“: eu informez, tu informezi, el informează."
     }
   ],
   "media": {

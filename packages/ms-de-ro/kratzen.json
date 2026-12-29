@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "kratzen",
-    "definition": "eine schmerzhafte oder störende Berührung mit einer scharfen Kante oder einer Körperstelle verursachen",
+    "definition": "mit etwas Spitzem oder Scharfem über eine Oberfläche oder die Haut fahren und Spuren hinterlassen",
     "pronunciation": "/ˈkʁat͡sən/",
     "etymology": {
       "explanation": {
@@ -34,8 +34,8 @@
   "target": {
     "lang": "ro",
     "headword": "a zgâria",
-    "definition": "a provoca o atingere dureroasă sau neplăcută cu o margine ascuțită sau o parte a corpului",
-    "pronunciation": "/a zɡɨˈri.a/",
+    "definition": "a face urme pe o suprafață sau pe piele cu ceva ascuțit",
+    "pronunciation": "/a zɡɨ.riˈa/",
     "etymology": {
       "explanation": {
         "sourceText": "Vom slawischen Verb „zgariti“ abstammend, bedeutet es „kratzen“ oder „schrammen“ und ist in mehreren romanischen Sprachen ähnlich.",
@@ -54,7 +54,7 @@
       },
       "examples": [
         {
-          "sourceText": "Ich kratze die Wand ab.",
+          "sourceText": "Ich zerkratze die Wände.",
           "targetText": "Zgârii pereții."
         }
       ]
@@ -67,7 +67,7 @@
       },
       "examples": [
         {
-          "sourceText": "Er kratzt seinen Juckreiz.",
+          "sourceText": "Vor lauter Jucken kratzt er sich wund.",
           "targetText": "El se zgârie de mâncărime."
         }
       ]
@@ -99,7 +99,7 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich kratze mir den Kopf.",
+      "sourceText": "Ich zerkratze mir den Kopf.",
       "targetText": "Mă zgârii pe cap."
     },
     {
@@ -107,7 +107,7 @@
       "targetText": "El zgâria peretele."
     },
     {
-      "sourceText": "Ich werde am Auto kratzen.",
+      "sourceText": "Ich werde das Auto zerkratzen.",
       "targetText": "Voi zgâria mașina."
     },
     {
@@ -118,11 +118,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das „zg“ in „zgâria“ klingt wie das deutsche „kr“ in „kratzen“ – so kannst du die Wörter klanglich verbinden."
+      "text": "Bei Juckreiz „kratzt man sich“ mit „a se scărpina“. „A zgâria“ hinterlässt Kratzer."
     },
     {
       "lang": "de",
-      "text": "Stelle dir vor, du bist ein Kätzchen, das sich überall kratzen muss – so merkst du dir „a zgâria“ als das Verb für Kratzen."
+      "text": "Präsens: eu zgârii, tu zgârii, el zgârie: „Pisica zgârie“ (Die Katze kratzt)."
     }
   ],
   "media": {

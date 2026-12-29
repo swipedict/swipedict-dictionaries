@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -80,8 +80,8 @@
       },
       "examples": [
         {
-          "sourceText": "Er klopfte sanft auf die Schulter.",
-          "targetText": "El a bătut ușor pe umăr."
+          "sourceText": "Er klopfte ihm sanft auf die Schulter.",
+          "targetText": "L-a bătut ușor pe umăr."
         }
       ]
     }
@@ -112,12 +112,12 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich klopfe an die Tür.",
+      "sourceText": "Es klopft an der Tür.",
       "targetText": "Bate la ușă."
     },
     {
       "sourceText": "Klopfst du zur Begrüßung?",
-      "targetText": "Bati pentru salut?"
+      "targetText": "Bați pentru salut?"
     },
     {
       "sourceText": "Er klopft auf den Tisch.",
@@ -132,8 +132,8 @@
       "targetText": "Bateți la ușă, vă rog?"
     },
     {
-      "sourceText": "Sie klopfen auf die Schulter.",
-      "targetText": "Ei bat pe umăr."
+      "sourceText": "Sie klopfen ihm auf die Schulter.",
+      "targetText": "Ei îl bat pe umăr."
     },
     {
       "sourceText": "Ich habe an die Tür geklopft.",
@@ -151,11 +151,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Ein Merksatz: „Ich schlage an die Tür, damit man mich hört“ – so verbindest du „bate“ mit Klopfen."
+      "text": "Präsens: eu bat, tu bați, el bate. Das Partizip ist „bătut“."
     },
     {
       "lang": "de",
-      "text": "Merke dir „a bate“ durch das Geräusch des Klopfens – stell dir vor, wie jemand an die Tür „bătut“."
+      "text": "„A bate“ heißt auch „schlagen“ und „besiegen“: „L-am bătut la șah“ (Ich habe ihn im Schach besiegt)."
     }
   ],
   "media": {

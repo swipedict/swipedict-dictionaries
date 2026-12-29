@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "AI",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "klatschen",
-    "definition": "mit den Händen zusammenstoßen, um einen schallenden Ton zu erzeugen",
+    "definition": "die Handflächen aneinanderschlagen, um ein Geräusch zu erzeugen",
     "pronunciation": "/ˈklat͡ʃən/",
     "etymology": {
       "explanation": {
@@ -33,13 +33,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a aplauza",
+    "headword": "a aplauda",
     "definition": "a lovi palmele una de cealaltă pentru a produce un sunet",
-    "pronunciation": "/a aplaˈu̯za/",
+    "pronunciation": "/a a.pla.uˈda/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a aplauza“ ist vom französischen „applaudir“ abgeleitet, dessen Ursprung wiederum im lateinischen „applaudere“ liegt, was „hände zusammenbringen oder ein Geräusch erzeugen“ bedeutet.",
-        "targetText": "Verbul românesc „a aplauza“ provine din francezul „applaudir“, derivat din latină „applaudere“ („a bate din palme“)."
+        "sourceText": "„a aplauda“ kommt vom französischen „applaudir“ (klatschen).",
+        "targetText": "„A aplauda” provine din franțuzescul „applaudir”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -47,7 +47,7 @@
   },
   "senses": [
     {
-      "gloss": "Aplaus",
+      "gloss": "Beifall klatschen",
       "explanation": {
         "sourceText": "Wie im Deutschen: Ausdruck von Zustimmung oder Freude.",
         "targetText": "Ca în germană: expresie a aprobării sau bucuriei."
@@ -67,7 +67,7 @@
       },
       "examples": [
         {
-          "sourceText": "Die Schauspielerin erhielt viel Klatschen.",
+          "sourceText": "Die Schauspielerin erhielt viel Applaus.",
           "targetText": "Actrița a primit multe aplauze."
         }
       ]
@@ -80,7 +80,7 @@
       },
       "examples": [
         {
-          "sourceText": "Nach dem Konzert gab es lange Klatschen.",
+          "sourceText": "Nach dem Konzert gab es langen Applaus.",
           "targetText": "După concert au fost aplauze îndelungate."
         }
       ]
@@ -89,7 +89,7 @@
   "relatedWords": [
     {
       "sourceText": "Applaus",
-      "targetText": "aplaudă"
+      "targetText": "aplauze"
     },
     {
       "sourceText": "Feier",
@@ -113,15 +113,15 @@
   "examples": [
     {
       "sourceText": "Ich klatsche für die Vorstellung.",
-      "targetText": "Eu aplaud pentru spectacol."
+      "targetText": "Eu aplaud spectacolul."
     },
     {
       "sourceText": "Ich habe für die Darbietung geklatscht.",
-      "targetText": "Am aplauzat pentru prestație."
+      "targetText": "Am aplaudat prestația."
     },
     {
       "sourceText": "Ich werde laut klatschen.",
-      "targetText": "Voi aplauza tare."
+      "targetText": "Voi aplauda tare."
     },
     {
       "sourceText": "Klatsche für das Team!",
@@ -131,11 +131,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A aplauza“ klingt wie „Applaus“ – so merkst du dir, dass es ums Klatschen und Beifall geht!"
+      "text": "Das Verb heißt „a aplauda“: eu aplaud, tu aplauzi, el aplaudă."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, wie du laut klatschst („aplauze“) und damit deine Freude zeigst – das verbindet Klang und Bedeutung."
+      "text": "„Aplauze“ heißt „Applaus“, „a bate din palme“ heißt „in die Hände klatschen“."
     }
   ],
   "media": {

@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:nature-environment",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -37,11 +37,11 @@
     "headword": "uscat",
     "genus": "masculine",
     "definition": "fără umiditate; nu este umed",
-    "pronunciation": "/us'kat/",
+    "pronunciation": "/usˈkat/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „uscat“ ist vom lateinischen „siccus“, was „trocken“ bedeutet, abgeleitet. Das Wort wird auch für verschiedene Kontexte verwendet, sei es in Bezug auf Lebensmittel oder klimatischen Bedingungen.",
-        "targetText": "Cuvântul românesc „uscat“ derivă din latină „siccus“, însemnând „uscat“, folosit în contexte variate."
+        "sourceText": "„uscat“ ist das Partizip von „a usca“ (trocknen), aus lateinisch „exsucare“.",
+        "targetText": "„Uscat” vine de la „a usca”, din latinescul „exsucare” (a stoarce)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -56,8 +56,8 @@
       },
       "examples": [
         {
-          "sourceText": "Er hat einen trockenen Humor.",
-          "targetText": "El are un umor uscat."
+          "sourceText": "Er hat eine trockene Kehle.",
+          "targetText": "Are gâtul uscat."
         }
       ]
     },
@@ -83,7 +83,7 @@
       "examples": [
         {
           "sourceText": "Es wird heute trocken sein.",
-          "targetText": "Va fi astăzi uscat."
+          "targetText": "Astăzi vremea va fi uscată."
         }
       ]
     }
@@ -126,34 +126,30 @@
       "targetText": "Frunzele uscate foșneau sub picioarele mele."
     },
     {
-      "sourceText": "Ein trockener Witz macht niemanden zum Lachen.",
-      "targetText": "O glumă uscată nu îi face pe nimeni să râdă."
+      "sourceText": "Trockenes Holz brennt gut.",
+      "targetText": "Lemnul uscat arde bine."
     },
     {
-      "sourceText": "Die Luft in dieser Stunde ist trocken und warm.",
-      "targetText": "Aerul în această oră este uscat și cald."
+      "sourceText": "Um diese Zeit ist die Luft trocken und warm.",
+      "targetText": "La această oră, aerul este uscat și cald."
     },
     {
-      "sourceText": "Der trockene See hat viele Fische getötet.",
+      "sourceText": "Der ausgetrocknete See hat viele Fische getötet.",
       "targetText": "Lacul uscat a ucis mulți pești."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Trocken“ und „uscat“ sind ähnlich, denke an einen heißen, trockenen Tag!"
+      "text": "Formen: uscat, uscată, uscați, uscate."
     },
     {
       "lang": "de",
-      "text": "Eine witzige Vorstellung: Stell dir einen Fisch in einem trockenen See vor – wie traurig wäre das!"
+      "text": "„a usca“ heißt trocknen; „uscător de păr“ ist der Föhn."
     },
     {
       "lang": "de",
-      "text": "Lerne, die Bedeutung von „uscat“ in verschiedenen Kontexten zu verwenden, von Klima bis Humor!"
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere, wie du ausgetrocknete Pflanzen siehst und assoziiere „uscat“ damit!"
+      "text": "Trockener Humor heißt „umor sec“, trockener Wein „vin sec“."
     }
   ],
   "media": {

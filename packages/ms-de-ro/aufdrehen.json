@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a desface",
     "definition": "a deschide ceva prin rotire",
-    "pronunciation": "/a desˈfa.ke/",
+    "pronunciation": "/a desˈfa.t͡ʃe/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische „a desface“ stammt vom lateinischen „disfacere“, zusammengesetzt aus „dis-“ (weg) und „facere“ (machen), und bedeutet „etwas öffnen oder auseinandernehmen“.",
@@ -43,7 +43,7 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb der 4. Konjugation (-i). Wird häufig verwendet, um das Öffnen von Behältern oder Verpackungen zu beschreiben."
+    "additional": "Verb der 3. Konjugation (-e): eu desfac, tu desfaci, el desface; „am desfăcut“. Wird häufig verwendet, um das Öffnen von Behältern oder Verpackungen zu beschreiben."
   },
   "senses": [
     {
@@ -60,14 +60,14 @@
       ]
     },
     {
-      "gloss": "Ventilator aufdrehen",
+      "gloss": "auseinandernehmen",
       "explanation": {
-        "sourceText": "Das Erhöhen der Lüftergeschwindigkeit durch Drehen des Reglers.",
-        "targetText": "Mărirea vitezei ventilatorului prin rotirea regulatorului."
+        "sourceText": "Mit „a desface“ sagt man auch, dass man ein Gerät in seine Teile zerlegt.",
+        "targetText": "„A desface” înseamnă și a demonta un aparat în părțile lui."
       },
       "examples": [
         {
-          "sourceText": "Wir drehen den Ventilator auf.",
+          "sourceText": "Wir bauen den Ventilator auseinander.",
           "targetText": "Noi desfacem ventilatorul."
         }
       ]
@@ -120,19 +120,19 @@
       "targetText": "Desfaci robinetul?"
     },
     {
-      "sourceText": "Er dreht den Regler auf.",
+      "sourceText": "Er baut den Regler auseinander.",
       "targetText": "El desface regulatorul."
     },
     {
-      "sourceText": "Wir drehen den Ventilator auf.",
+      "sourceText": "Wir bauen den Ventilator auseinander.",
       "targetText": "Noi desfacem ventilatorul."
     },
     {
-      "sourceText": "Dreht ihr das Radio auf?",
+      "sourceText": "Nehmt ihr das Radio auseinander?",
       "targetText": "Desfaceți radio-ul?"
     },
     {
-      "sourceText": "Sie (Pl.) drehen die Tür auf.",
+      "sourceText": "Sie machen die Tür auf.",
       "targetText": "Ei desfac ușa."
     },
     {
@@ -140,11 +140,11 @@
       "targetText": "Am desfăcut sticla."
     },
     {
-      "sourceText": "Sie haben das Radio aufgedreht.",
+      "sourceText": "Sie haben das Radio auseinandergenommen.",
       "targetText": "Au desfăcut radioul."
     },
     {
-      "sourceText": "Er drehte die Lüftung auf.",
+      "sourceText": "Er nahm die Lüftung auseinander.",
       "targetText": "El desfăcea ventilația."
     },
     {
@@ -153,15 +153,15 @@
     },
     {
       "sourceText": "Ich werde die Flasche morgen aufdrehen.",
-      "targetText": "Voi desfăcea sticla mâine."
+      "targetText": "Voi desface sticla mâine."
     },
     {
-      "sourceText": "Sie wird die Tür aufdrehen.",
+      "sourceText": "Sie wird die Tür aufmachen.",
       "targetText": "Ea o să desfacă ușa."
     },
     {
       "sourceText": "Ich würde die Flasche aufdrehen, wenn ich könnte.",
-      "targetText": "Aș desfăcea sticla dacă aș putea."
+      "targetText": "Aș desface sticla dacă aș putea."
     },
     {
       "sourceText": "Es ist notwendig, dass du den Wasserhahn aufdrehst.",
@@ -169,45 +169,37 @@
     },
     {
       "sourceText": "Dreh die Flasche auf!",
-      "targetText": "Desfacă sticla!"
+      "targetText": "Desfă sticla!"
     },
     {
-      "sourceText": "Dreht die Geräte auf!",
+      "sourceText": "Nehmt die Geräte auseinander!",
       "targetText": "Desfaceți echipamentele!"
     },
     {
-      "sourceText": "Die aufgedrehte Flasche ist geschlossen.",
-      "targetText": "Sticla desfăcută este închisă."
+      "sourceText": "Die aufgedrehte Flasche ist leer.",
+      "targetText": "Sticla desfăcută este goală."
     },
     {
-      "sourceText": "Die Tür ist jetzt aufgedreht.",
+      "sourceText": "Die Tür ist jetzt offen.",
       "targetText": "Ușa este acum desfăcută."
     },
     {
       "sourceText": "Während ich die Flasche aufdrehte, fiel sie mir aus der Hand.",
-      "targetText": "Desfăcând sticla, m-a scăpat din mână."
+      "targetText": "Desfăcând sticla, mi-a scăpat din mână."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an „aufdrehen“ wie an eine Flasche, die du öffnest – die Bewegung ist wichtig!"
+      "text": "„a desface“ heißt „aufmachen, lösen“: „a desface o sticlă“, „a desface șireturile“ (Schnürsenkel)."
     },
     {
       "lang": "de",
-      "text": "Mache kleine Gesten während du sprichst: Öffne imaginär alle Flaschen und beschreibe ihre Anwendungsfälle!"
+      "text": "Das Radio lauter drehen heißt „a da mai tare“, Wasser aufdrehen meist „a da drumul la apă“."
     },
     {
       "lang": "de",
-      "text": "Rhythmisiere das Wort „desface“ – das erklärt das Konzept des Öffnens vereinfacht und macht das Lernen leichter!"
-    },
-    {
-      "lang": "de",
-      "text": "Übe, alltägliche Aktivitäten mit diesem Wort zu beschreiben. Es hilft dir, es im Gedächtnis zu behalten!"
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde das Bild des Öffnens mit verschiedenen Objekten, um Assoziationen zu stärken!"
+      "text": "Unregelmäßig: „eu desfac, tu desfaci“, Befehl „desfă!“, Partizip „desfăcut“."
     }
   ],
   "media": {

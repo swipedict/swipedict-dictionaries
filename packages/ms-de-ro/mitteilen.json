@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Die Botschaft wurde empfangen.",
-          "targetText": "Mesajul a fost primit."
+          "sourceText": "Die Botschaft wurde mitgeteilt.",
+          "targetText": "Mesajul a fost comunicat."
         }
       ]
     },
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich gebe dir die Nachricht.",
-          "targetText": "Îți dau știrea."
+          "sourceText": "Ich teile dir die Nachricht mit.",
+          "targetText": "Îți comunic știrea."
         }
       ]
     }
@@ -106,10 +106,6 @@
     {
       "lang": "de",
       "text": "Übe Sätze wie „Eu comunic“ (Ich teile mit), um die Verwendung im Alltag zu festigen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde das deutsche „mitteilen“ mit dem rumänischen „a comunica“ – beide bedeuten, Informationen zu teilen oder bekanntzugeben."
     }
   ],
   "media": {

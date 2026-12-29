@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Bau",
     "genus": "masculine",
-    "definition": "eine Struktur oder ein Gebäude errichten oder herstellen",
+    "definition": "Das Errichten eines Gebäudes; auch das Gebäude selbst.",
     "pronunciation": "/baʊ/",
     "etymology": {
       "explanation": {
@@ -36,8 +36,8 @@
     "lang": "ro",
     "headword": "construcție",
     "genus": "feminine",
-    "definition": "a ridica sau a crea o structură sau o clădire",
-    "pronunciation": "/konstrukˈtsi.e/",
+    "definition": "Ridicarea unei clădiri; și clădirea însăși.",
+    "pronunciation": "/konˈstruk.t͡si.e/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische Wort „construcție“ stammt vom lateinischen „constructio“, was „Aufbau“ oder „Errichtung“ bedeutet. Ins Rumänische kam das Wort über das Französische, aus „construction“.",
@@ -115,7 +115,7 @@
   "examples": [
     {
       "sourceText": "Der Bau des neuen Hauses hat begonnen.",
-      "targetText": "Construcția noului case a început."
+      "targetText": "Construcția noii case a început."
     },
     {
       "sourceText": "Wir müssen den Bau bis Ende des Jahres abschließen.",
@@ -145,15 +145,11 @@
     },
     {
       "lang": "de",
-      "text": "In Rumänien sieht man oft Bauprojekte im Fernsehen – das Wort „construcție“ wird dir so vertraut."
+      "text": "Weiblich, anders als „der Bau“: „o construcție“, Mehrzahl „construcții“."
     },
     {
       "lang": "de",
-      "text": "Stell dir eine Baustelle vor, auf der ein großes Gebäude entsteht – so merkst du dir „construcție“."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du Bauprojekte in deiner Stadt siehst, verbinde sie mit dem Wort „construcție“."
+      "text": "„im Bau“ heißt „în construcție“: „Casa este în construcție.“"
     }
   ],
   "media": {

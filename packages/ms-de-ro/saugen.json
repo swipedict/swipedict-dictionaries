@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "saugen",
-    "definition": "mit einem Sauger oder einer ähnlichen Vorrichtung etwas aufnehmen",
+    "definition": "eine Flüssigkeit oder Luft einziehen, zum Beispiel mit dem Mund oder einem Gerät",
     "pronunciation": "/ˈzaʊ̯ɡn̩/",
     "etymology": {
       "explanation": {
@@ -33,17 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a sug",
-    "definition": "a ridica sau a capta ceva cu ajutorul unui aparat de suctiune",
-    "pronunciation": "/a suɡ/",
+    "headword": "a suge",
+    "definition": "a trage un lichid sau aer, de exemplu cu gura sau cu un aparat",
+    "pronunciation": "/a ˈsu.d͡ʒe/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb „a sug“ stammt vom lateinischen „sugere“ ab, was „saugen“ bedeutet. Es ist historisch verwurzelt in der Beschreibung einer Handlung, bei der Flüssigkeit oder Luft durch einen Sog aufgenommen wird.",
-        "targetText": "Verbul românesc „a sug“ derivă din latinul „sugere“, care înseamnă „a aspira“. Este folosit pentru a descrie acțiunea de a prelua lichide sau aer prin supt."
+        "sourceText": "„a suge“ ist aus dem lateinischen „sugere“ (saugen) ererbt.",
+        "targetText": "„A suge” este moștenit din latinescul „sugere” (a suge)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Das Verb wird häufig in Zusammenhang mit Tieren (z.B. einem Kalb, das an der Zitze saugt) und mit Staubsaugern verwendet. Auch in einem übertragenen Sinn kann es „ausnutzen“ bedeuten."
+    "additional": "Das Verb wird häufig in Zusammenhang mit Tieren (z.B. einem Kalb, das an der Zitze saugt) und mit Pumpen verwendet. Staubsaugen heißt dagegen „a da cu aspiratorul“."
   },
   "relatedWords": [
     {
@@ -71,12 +71,12 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich sauge das Wasser auf.",
+      "sourceText": "Ich sauge das Wasser ein.",
       "targetText": "Eu sug apa."
     },
     {
       "sourceText": "Saugt der Staubsauger gut?",
-      "targetText": "Sugă bine aspiratorul?"
+      "targetText": "Suge bine aspiratorul?"
     },
     {
       "sourceText": "Die Pflanze saugt Wasser aus der Erde.",
@@ -88,7 +88,7 @@
     },
     {
       "sourceText": "Saugt ihr das Puddingpulver durch den Strohhalm?",
-      "targetText": "Sugăți pulberea de budincă prin pai?"
+      "targetText": "Sugeți pulberea de budincă prin pai?"
     },
     {
       "sourceText": "Die Babys saugen an ihren Flaschen.",
@@ -96,19 +96,19 @@
     },
     {
       "sourceText": "Ich habe das Wasser aufgesogen.",
-      "targetText": "Am sugerat apa."
+      "targetText": "Am supt apa."
     },
     {
-      "sourceText": "Er saugte jeden Morgen mit dem Staubsauger.",
-      "targetText": "El sugea în fiecare dimineață cu aspiratorul."
+      "sourceText": "Er saugte jeden Morgen am Daumen.",
+      "targetText": "El își sugea degetul în fiecare dimineață."
     },
     {
       "sourceText": "Ich werde das Wasser aufsaugen.",
-      "targetText": "Voi sugera apa."
+      "targetText": "Voi suge apa."
     },
     {
       "sourceText": "Ich würde das Wasser aufsaugen, wenn ich eine Pumpe hätte.",
-      "targetText": "Aș sugera apa dacă aș avea o pompă."
+      "targetText": "Aș suge apa dacă aș avea o pompă."
     },
     {
       "sourceText": "Sauge die Luft ein!",
@@ -118,15 +118,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a sug“ klingt fast wie das deutsche „saugen“ – stell dir vor, wie ein Kalb an der Zitze saugt, um die Verbindung zu merken."
+      "text": "„A suge“ und „saugen“ sind verwandt. Formen: eu sug, tu sugi, el suge; „am supt“ (ich habe gesaugt)."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass „a sug“ auch „ausnutzen“ bedeuten kann – stell dir vor, jemand saugt alle Vorteile aus einer Situation heraus."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere einen Staubsauger (aspirator), der alles aufsaugt – so kannst du „a sug“ mit Saugen verbinden."
+      "text": "Staubsaugen heißt „a da cu aspiratorul“, nicht „a suge“."
     }
   ],
   "media": {

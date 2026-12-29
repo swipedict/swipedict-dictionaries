@@ -4,7 +4,7 @@
   "part_of_speech": "conjunction",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:time-numbers",
     "register:neutral",
     "property:abstract"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,13 +32,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "înainte ca",
+    "headword": "înainte să",
     "definition": "O conjuncție care indică faptul că o acțiune se întâmplă înaintea alteia.",
-    "pronunciation": "/ɨnˈainte ka/",
+    "pronunciation": "/ɨ.naˈin.te sə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Die rumänische Phrase „înainte ca“ besteht aus dem Adverb 'înainte' (vorwärts, vorher) und der Konjunktion 'ca' (dass), beide vom Lateinischen abgeleitet.",
-        "targetText": "Expresia românească „înainte ca” este formată din adverbul 'înainte' (în față, înainte) și conjuncția 'ca' (că), ambele derivate din latină."
+        "sourceText": "„înainte să“ ist im Rumänischen aus „înainte“ (vorher) und „să“ gebildet.",
+        "targetText": "„Înainte să” este format în română din „înainte” și „să”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -71,37 +71,33 @@
   "examples": [
     {
       "sourceText": "Bevor ich esse, wasche ich mir die Hände.",
-      "targetText": "Înainte ca să mănânc, îmi spăl mâinile."
+      "targetText": "Înainte să mănânc, îmi spăl mâinile."
     },
     {
       "sourceText": "Bevor du gehst, musst du das Fenster schließen.",
-      "targetText": "Înainte ca să pleci, trebuie să închizi fereastra."
+      "targetText": "Înainte să pleci, trebuie să închizi fereastra."
     },
     {
       "sourceText": "Bevor es dunkel wird, sollten wir nach Hause gehen.",
-      "targetText": "Înainte ca să se întunece, ar trebui să mergem acasă."
+      "targetText": "Înainte să se întunece, ar trebui să mergem acasă."
     },
     {
       "sourceText": "Bevor du antwortest, denk gut nach.",
-      "targetText": "Înainte ca să răspunzi, gândește-te bine."
+      "targetText": "Înainte să răspunzi, gândește-te bine."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Bevor du etwas tust, sag dir: 'Ich gehe IN ANTE (in Acht) – also 'înainte' – um vorbereitet zu sein."
+      "text": "Nach „înainte“ folgt „să“ mit dem Verb: „înainte să plec“ – bevor ich gehe."
     },
     {
       "lang": "de",
-      "text": "Das rumänische 'înainte' klingt wie 'in acht' – stell dir vor, du gibst jemandem Achtung, bevor etwas passiert."
+      "text": "Vor einem Nomen heißt „vor“ „înainte de“: „înainte de masă“ (vor dem Essen)."
     },
     {
       "lang": "de",
-      "text": "Die Konjunktion 'ca' im Rumänischen entspricht oft dem deutschen 'dass' – zusammen mit 'înainte' ergibt das 'bevor'."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir: 'bevor' zeigt eine Handlung vor einer anderen an – ähnlich wie 'înainte ca' im Rumänischen, das 'vor dass' bedeutet."
+      "text": "Steht das Subjekt dazwischen, kommt „ca“ dazu: „înainte ca trenul să plece“ – bevor der Zug abfährt."
     }
   ],
   "media": {

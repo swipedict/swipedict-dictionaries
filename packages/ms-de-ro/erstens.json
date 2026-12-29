@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "erstens",
-    "definition": "etwas überreichen oder abliefern",
+    "definition": "an erster Stelle (in einer Aufzählung)",
     "pronunciation": "/ˈɛʁstns/",
     "etymology": {
       "explanation": {
@@ -34,8 +34,8 @@
   "target": {
     "lang": "ro",
     "headword": "în primul rând",
-    "definition": "a preda sau a livra ceva",
-    "pronunciation": "/ɨn ˈprimul rɨnd/",
+    "definition": "în primul loc, într-o enumerare",
+    "pronunciation": "/ɨn ˈpri.mul rɨnd/",
     "etymology": {
       "explanation": {
         "sourceText": "Die Wendung „în primul rând“ bedeutet wörtlich „an erster Stelle“ und wird verwendet, um den ersten Punkt in einer Reihenfolge zu betonen.",
@@ -71,7 +71,7 @@
   ],
   "examples": [
     {
-      "sourceText": "Erstens, müssen wir das Problem identifizieren.",
+      "sourceText": "Erstens müssen wir das Problem identifizieren.",
       "targetText": "În primul rând, trebuie să identificăm problema."
     },
     {
@@ -82,19 +82,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an die erste Position bei einem Wettlauf, um dich an „în primul rând“ zu erinnern."
+      "text": "Wörtlich heißt „în primul rând“ „in erster Reihe“: „rând“ ist die Reihe."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du stehst an der ersten Station eines Zuges – so verknüpfst du „erstens“ mit „în primul rând“."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „erstens“ mit dem Bild einer großen Zahl „1“ auf einem Schild – so merkst du dir, dass es den ersten Punkt in einer Liste markiert."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „erstens“ mit einem wichtigen ersten Schritt – zähle deine Schritte und beginne mit „1“!"
+      "text": "„zweitens“ heißt „în al doilea rând“, „drittens“ „în al treilea rând“."
     }
   ],
   "media": {

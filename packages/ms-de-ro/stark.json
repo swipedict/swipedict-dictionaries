@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:a2",
-    "etymology:french",
+    "etymology:internal",
     "topic:concepts-abstract",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,14 +33,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "fort",
-    "genus": "masculine",
+    "headword": "puternic",
     "definition": "intens în forță sau capacitate; robust",
-    "pronunciation": "/fort/",
+    "pronunciation": "/puˈter.nik/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „fort“ stammt vom lateinischen Adjektiv „fortis“ ab, das ‚stark‘ oder ‚kräftig‘ bedeutet und in romanischen Sprachen weit verbreitet ist. Ins Rumänische kam das Wort über das Französische, aus „fort“.",
-        "targetText": "Cuvântul românesc „fort“ provine din adjectivul latin „fortis“, care înseamnă „puternic“ sau „tare“ și este răspândit în limbile romanice. Cuvântul a intrat în română pe filieră franceză, din „fort”."
+        "sourceText": "„puternic“ ist im Rumänischen aus „putere“ (Kraft) und der Endung „-nic“ gebildet.",
+        "targetText": "„Puternic” este format în română din „putere” și sufixul „-nic”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -81,7 +80,7 @@
     },
     {
       "sourceText": "Das Gebäude ist aus starkem Material.",
-      "targetText": "Clădirea este din material puternic."
+      "targetText": "Clădirea este dintr-un material rezistent."
     },
     {
       "sourceText": "Er zeigt starke Emotionen.",
@@ -89,7 +88,7 @@
     },
     {
       "sourceText": "Die Medizin hat starke Wirkungen.",
-      "targetText": "Medicina are efecte puternice."
+      "targetText": "Medicamentul are efecte puternice."
     },
     {
       "sourceText": "Wir brauchen starke Argumente.",
@@ -99,19 +98,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort „stark“ klingt ähnlich wie das rumänische „fort“ – beide bedeuten ‚kräftig‘. Denke an einen starken Fort (Festung) als Bild!"
+      "text": "Formen: „puternic, puternică, puternici, puternice“. Betont wird das „er“: pu-TER-nic."
     },
     {
       "lang": "de",
-      "text": "Das Wort „fort“ klingt wie das deutsche Wort „fort“ (weg), aber hier bedeutet es Stärke – merke dir den Gegensatz, um es besser zu behalten."
+      "text": "Von „putere“ (Kraft, Macht) abgeleitet. Die Kraft heißt auch „forță“."
     },
     {
       "lang": "de",
-      "text": "Verbinde „stark“ mit dem Bild eines starken Bären (‚stark wie ein Bär‘) und stelle dir vor, wie dieser Bär eine Festung (fort) bewacht."
-    },
-    {
-      "lang": "de",
-      "text": "Wiederhole den Satz: „Ich bin stark und fort“ – so verknüpfst du die deutsche und rumänische Bedeutung spielerisch."
+      "text": "Starker Kaffee ist „cafea tare“, nicht „cafea puternică“."
     }
   ],
   "media": {

@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:a2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:nature-environment",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "glatt",
-    "definition": "Oberfläche ohne Unebenheiten, besonders bei Eis oder anderen glatten Materialien.",
+    "definition": "So glatt, dass man leicht ausrutscht, zum Beispiel durch Eis.",
     "pronunciation": "/ɡlat/",
     "etymology": {
       "explanation": {
@@ -32,13 +32,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "neted",
-    "definition": "Care are o suprafață fără denivelări, alunecos, mai ales referitor la gheață sau alte suprafețe fine.",
-    "pronunciation": "/neˈted/",
+    "headword": "alunecos",
+    "definition": "Pe care se alunecă ușor, de exemplu din cauza gheții.",
+    "pronunciation": "/a.lu.neˈkos/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adjektiv „neted“ stammt vom lateinischen Wort 'nitidus' ab, das 'glänzend' oder 'sauber' bedeutet und sich im Rumänischen zu 'neted' entwickelte, mit der Bedeutung 'glatt, eben'.",
-        "targetText": "Adjectivul românesc „neted” provine din latinescul 'nitidus', care înseamnă 'strălucitor' sau 'curat', evoluând în română cu sensul de 'neted, uniform'."
+        "sourceText": "„alunecos“ ist im Rumänischen aus „a aluneca“ (rutschen) und der Endung „-os“ gebildet.",
+        "targetText": "„Alunecos” este format în română din „a aluneca” și sufixul „-os”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -54,8 +54,8 @@
       "targetText": "strălucitor"
     },
     {
-      "sourceText": "rutschig",
-      "targetText": "alunecos"
+      "sourceText": "ausrutschen",
+      "targetText": "a aluneca"
     },
     {
       "sourceText": "weich",
@@ -79,37 +79,33 @@
   "examples": [
     {
       "sourceText": "Die Straße ist heute glatt wegen des Eises.",
-      "targetText": "Drumul este astăzi neted din cauza gheții."
+      "targetText": "Drumul este astăzi alunecos din cauza gheții."
     },
     {
-      "sourceText": "Vorsicht, der Boden ist glatt und rutschig.",
-      "targetText": "Atenție, podeaua este netedă și alunecoasă."
+      "sourceText": "Vorsicht, der Boden ist nass und glatt.",
+      "targetText": "Atenție, podeaua este udă și alunecoasă."
     },
     {
-      "sourceText": "Das Eis auf dem See ist glatt und glänzend.",
-      "targetText": "Gheața pe lac este netedă și strălucitoare."
+      "sourceText": "Das Eis auf dem See ist sehr glatt.",
+      "targetText": "Gheața de pe lac este foarte alunecoasă."
     },
     {
       "sourceText": "Nach dem Regen war der Weg glatt und schwer zu begehen.",
-      "targetText": "După ploaie, drumul era neted și greu de parcurs."
+      "targetText": "După ploaie, drumul era alunecos și greu de parcurs."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'neted' klingt ähnlich wie 'net' im Englischen, was 'sauber' bedeutet – beides vermittelt eine glatte, saubere Oberfläche."
+      "text": "„Alunecos“ heißt „rutschig“. Für „glatt“ im Sinn von „eben“ sagt man „neted“."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass 'neted' vom lateinischen 'nitidus' kommt, das 'glänzend' heißt – also etwas, das glatt und glänzend ist."
+      "text": "Formen: „alunecos, alunecoasă, alunecoși, alunecoase“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, wie eine glatte Eisfläche so 'neted' (wie 'nett' + 'ed') aussieht – sauber und ohne Unebenheiten."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du an glatte Oberflächen denkst, stell dir vor, wie man auf 'neted' (glatt) Eis leicht ausrutschen kann."
+      "text": "Das Verb dazu ist „a aluneca“: „Am alunecat pe gheață.“ – Ich bin auf dem Eis ausgerutscht."
     }
   ],
   "media": {

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -55,7 +55,7 @@
       "examples": [
         {
           "sourceText": "Ich spüle das Geschirr.",
-          "targetText": "Eu spal vesela."
+          "targetText": "Eu spăl vesela."
         }
       ]
     },
@@ -100,14 +100,14 @@
   "examples": [
     {
       "sourceText": "Ich spüle das Geschirr.",
-      "targetText": "Eu spal vesela."
+      "targetText": "Eu spăl vesela."
     },
     {
       "sourceText": "Spülst du das Besteck?",
       "targetText": "Speli tacâmurile?"
     },
     {
-      "sourceText": "Er spült den Tisch.",
+      "sourceText": "Er wäscht den Tisch ab.",
       "targetText": "El spală masa."
     },
     {
@@ -123,15 +123,15 @@
       "targetText": "Ajutoarele spală oalele."
     },
     {
-      "sourceText": "Ich habe die Wäsche gespült.",
+      "sourceText": "Ich habe die Wäsche gewaschen.",
       "targetText": "Am spălat rufele."
     },
     {
-      "sourceText": "Er spülte jeden Tag die Küche.",
+      "sourceText": "Er putzte jeden Tag die Küche.",
       "targetText": "El spăla în fiecare zi bucătăria."
     },
     {
-      "sourceText": "Ich werde die Fenster spülen.",
+      "sourceText": "Ich werde die Fenster waschen.",
       "targetText": "Voi spăla ferestrele."
     },
     {
@@ -147,22 +147,18 @@
       "targetText": "Vesela spălată este curată."
     },
     {
-      "sourceText": "Sie spülend, unterhielten sich.",
-      "targetText": "Spălând, se discutau."
+      "sourceText": "Beim Spülen unterhielten sie sich.",
+      "targetText": "În timp ce spălau, stăteau de vorbă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke daran, dass „spăla“ immer mit Wasser verbunden ist – stelle dir vor, wie Wasser alles reinigt."
+      "text": "Gegenwart mit Vokalwechsel: eu spăl, tu speli, el spală."
     },
     {
       "lang": "de",
-      "text": "Verbinde „spăla“ mit dem Bild von sauberem Geschirr – je mehr du spülst, desto sauberer wird alles."
-    },
-    {
-      "lang": "de",
-      "text": "Verknüpfe „spăla“ mit frischem Obst und Gemüse, die du wäschst – so bleibt das Wort lebendig."
+      "text": "„A se spăla“ heißt sich waschen: „Mă spăl pe mâini“ (Ich wasche mir die Hände)."
     }
   ],
   "media": {

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "YourNameOrHandle",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -59,7 +59,7 @@
         },
         {
           "sourceText": "Das Hähnchen brät eine Stunde im Rohr.",
-          "targetText": "Puiul se coace / se frige o oră la cuptor."
+          "targetText": "Puiul se frige o oră la cuptor."
         }
       ]
     },
@@ -76,7 +76,7 @@
         },
         {
           "sourceText": "Das Fleisch wird kurz angebraten.",
-          "targetText": "Carnea se prăjește puțin (se rumenește)."
+          "targetText": "Carnea se prăjește puțin."
         }
       ]
     }
@@ -128,19 +128,19 @@
     },
     {
       "sourceText": "Bratkartoffeln sind eine beliebte Beilage.",
-      "targetText": "Cartofii prăjiți (rondele) sunt o garnitură populară."
+      "targetText": "Cartofii prăjiți sunt o garnitură populară."
     },
     {
-      "sourceText": "Sie brät das Hähnchen im Backofen knusprig.",
-      "targetText": "Ea coace puiul crocant la cuptor."
+      "sourceText": "Sie brät das Hähnchen in der Pfanne knusprig.",
+      "targetText": "Ea prăjește puiul în tigaie până devine crocant."
     },
     {
       "sourceText": "Das Fleisch muss von allen Seiten gut gebraten werden.",
-      "targetText": "Carnea trebuie bine prăjită / friptă pe toate părțile."
+      "targetText": "Carnea trebuie bine prăjită pe toate părțile."
     },
     {
-      "sourceText": "In der Pfanne brutzelt das Schnitzel.",
-      "targetText": "În tigaie sfârâie șnițelul."
+      "sourceText": "Das Schnitzel brät in der Pfanne.",
+      "targetText": "Șnițelul se prăjește în tigaie."
     },
     {
       "sourceText": "Für den Sonntagsbraten braucht man Zeit.",
@@ -150,11 +150,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das ‚pr‘ am Anfang von ‚prăji‘ erinnert an ‚Pfanne‘ – so kannst du die Bedeutung leichter behalten."
+      "text": "Gegenwart: eu prăjesc, tu prăjești, el prăjește. „Cartofi prăjiți“ sind Pommes oder Bratkartoffeln."
     },
     {
       "lang": "de",
-      "text": "Denke an 'Bratpfanne' – die Pfanne, in der du 'prăjești' (brätst)."
+      "text": "„Friptură“ ist der Braten. Das Wort gehört zu „a frige“ (braten, grillen)."
     },
     {
       "lang": "de",

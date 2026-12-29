@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a cădea",
     "definition": "a veni dintr-o poziție mai înaltă; a ajunge într-o poziție inferioară",
-    "pronunciation": "/a kæˈdea/",
+    "pronunciation": "/a kəˈde̯a/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische „a cădea“ stammt vom lateinischen „cadere“ ab, was „fallen“ bedeutet. Es wird sowohl physisch als auch metaphorisch verwendet.",
@@ -67,21 +67,21 @@
       },
       "examples": [
         {
-          "sourceText": "Er ist bei der Prüfung gefallen.",
+          "sourceText": "Er ist bei der Prüfung durchgefallen.",
           "targetText": "El a căzut la examen."
         }
       ]
     },
     {
-      "gloss": "verliebt sein (in jemanden fallen)",
+      "gloss": "sich vergucken (a-i cădea cu tronc)",
       "explanation": {
-        "sourceText": "Metapher für das Verlieben in jemanden.",
-        "targetText": "Metaforă pentru a te îndrăgosti de cineva."
+        "sourceText": "Feste Wendung: „a-i cădea cu tronc cuiva“ – jemandem sehr gut gefallen.",
+        "targetText": "Expresie fixă: „a-i cădea cu tronc cuiva” – a-i plăcea foarte mult."
       },
       "examples": [
         {
-          "sourceText": "Ich bin in dich gefallen.",
-          "targetText": "Am căzut în dragoste cu tine."
+          "sourceText": "Ich habe mich in dich verguckt.",
+          "targetText": "Mi-ai căzut cu tronc."
         }
       ]
     }
@@ -128,8 +128,8 @@
       "targetText": "Noi cădem în groapă."
     },
     {
-      "sourceText": "Fällt ihr bei der Prüfung?",
-      "targetText": "Cadeți la examen?"
+      "sourceText": "Fallt ihr bei der Prüfung durch?",
+      "targetText": "Cădeți la examen?"
     },
     {
       "sourceText": "Sie fallen nicht auf den Trick herein.",
@@ -141,15 +141,15 @@
     },
     {
       "sourceText": "Er fiel vom Stuhl.",
-      "targetText": "El cădea de pe scaun."
+      "targetText": "El a căzut de pe scaun."
     },
     {
       "sourceText": "Ich werde fallen.",
       "targetText": "Voi cădea."
     },
     {
-      "sourceText": "Ich würde fallen, wenn nicht.",
-      "targetText": "Aș cădea, dacă nu."
+      "sourceText": "Ich würde fallen, wenn du mich nicht hältst.",
+      "targetText": "Aș cădea, dacă nu m-ai ține."
     },
     {
       "sourceText": "Falle nicht!",
@@ -159,15 +159,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „fallen“ und das rumänische „a cădea“ sind Kognaten. Denk an das Bild eines fallenden Blattes, um die Bedeutung zu verankern."
+      "text": "„Am căzut“ heißt „Ich bin gefallen“ – im Rumänischen wird das mit „haben“ gebildet."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass „a cădea“ auch in vielen Redewendungen vorkommt, z.B. „a cădea în capcană“ – lerne solche Ausdrücke für mehr Sprachgefühl."
+      "text": "„a cădea în capcană“ heißt „in die Falle gehen“, „a cădea de acord“ „sich einigen“."
     },
     {
       "lang": "de",
-      "text": "Übe Konjunktivformen wie „Eu aș cădea“ (Ich würde fallen) und „El ar cădea“ (Er würde fallen), um die Grammatik zu festigen."
+      "text": "„eu cad, tu cazi, el cade, noi cădem“: Das d wird vor i zu z."
     }
   ],
   "media": {

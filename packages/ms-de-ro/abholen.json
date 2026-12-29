@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -76,7 +76,7 @@
     },
     {
       "sourceText": "Holst du das Paket ab?",
-      "targetText": "Ieși să iei pachetul?"
+      "targetText": "Iei pachetul?"
     },
     {
       "sourceText": "Er holt dich um 6 Uhr ab.",
@@ -99,7 +99,7 @@
       "targetText": "Am luat pachetul."
     },
     {
-      "sourceText": "Er holte mich ab nach der Schule.",
+      "sourceText": "Er holte mich nach der Schule ab.",
       "targetText": "El m-a luat după școală."
     },
     {
@@ -111,22 +111,22 @@
       "targetText": "Ia-mă!"
     },
     {
-      "sourceText": "Abholend, wartete ich auf dich.",
-      "targetText": "Luând, te-am așteptat."
+      "sourceText": "Ich habe auf dich gewartet, um dich abzuholen.",
+      "targetText": "Te-am așteptat ca să te iau."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Abholen“ und „a lua“ sind eng verbunden: Beide bedeuten „nehmen“ oder „mitnehmen“. Denk an „Ich nehme dich mit“ = „Te iau“."
+      "text": "„a lua“ ist unregelmäßig: eu iau, tu iei, el ia, noi luăm, voi luați, ei iau."
     },
     {
       "lang": "de",
-      "text": "Merke dir den Satz „Ich hole dich ab“ – „Te iau“ – so verknüpfst du die Bedeutung direkt mit der Alltagssituation."
+      "text": "Allein heißt „a lua“ einfach „nehmen“: „Iau autobuzul.“ bedeutet „Ich nehme den Bus.“"
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du „nimmst“ (lua) jemanden mit dem Auto ab – das hilft dir, „a lua“ als „abholen“ zu behalten."
+      "text": "„Ich komme dich abholen“ heißt „Vin să te iau.“ – wörtlich „Ich komme, dass ich dich nehme“."
     }
   ],
   "media": {

@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "fahren",
-    "definition": "sich mit einem Fahrzeug bewegen oder einen Ort erreichen",
+    "definition": "ein Fahrzeug selbst lenken; als Mitfahrer sagt man „a merge cu …“",
     "pronunciation": "/ˈfaːʁən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a conduce",
-    "definition": "a se deplasa cu un vehicul sau a ajunge într-un loc",
+    "definition": "a șofa, a dirija un vehicul",
     "pronunciation": "/a konˈdu.tʃe/",
     "etymology": {
       "explanation": {
@@ -72,26 +72,26 @@
   "examples": [
     {
       "sourceText": "Ich fahre jeden Tag zur Arbeit.",
-      "targetText": "Eu conduc în fiecare zi la muncă."
+      "targetText": "Eu conduc în fiecare zi până la muncă."
     },
     {
       "sourceText": "Fährst du morgen nach Berlin?",
-      "targetText": "Conduci mâine la Berlin?"
+      "targetText": "Conduci mâine până la Berlin?"
     },
     {
-      "sourceText": "Er fährt mit dem Zug.",
-      "targetText": "El conduce cu trenul."
+      "sourceText": "Er fährt den Zug.",
+      "targetText": "El conduce trenul."
     },
     {
       "sourceText": "Wir fahren am Wochenende ans Meer.",
-      "targetText": "Noi conducem în weekend la mare."
+      "targetText": "Noi conducem în weekend până la mare."
     },
     {
-      "sourceText": "Fahrt ihr mit dem Auto?",
-      "targetText": "Conduceți cu mașina?"
+      "sourceText": "Fahrt ihr das Auto selbst?",
+      "targetText": "Conduceți voi mașina?"
     },
     {
-      "sourceText": "Sie fahren oft in die Berge.",
+      "sourceText": "Sie fahren oft in den Bergen.",
       "targetText": "Ei conduc adesea în munți."
     },
     {
@@ -99,12 +99,12 @@
       "targetText": "Am condus acasă."
     },
     {
-      "sourceText": "Er fuhr früher oft nach Deutschland.",
+      "sourceText": "Er ist früher oft in Deutschland Auto gefahren.",
       "targetText": "El conducea adesea în Germania."
     },
     {
       "sourceText": "Ich werde nach Paris fahren.",
-      "targetText": "Voi conduce la Paris."
+      "targetText": "Voi conduce până la Paris."
     },
     {
       "sourceText": "Ich würde fahren, wenn ich Zeit hätte.",
@@ -118,7 +118,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „fahren“ und das rumänische „a conduce“ sind keine direkten Kognaten, aber beide bedeuten ‚mit einem Fahrzeug bewegen‘. Denk an „conducere“ als ‚führen‘, was das Lenken eines Fahrzeugs gut beschreibt."
+      "text": "Ohne selbst zu lenken heißt „fahren“ „a merge cu“: „Merg cu trenul“ – „Ich fahre mit dem Zug“."
     },
     {
       "lang": "de",
@@ -126,7 +126,7 @@
     },
     {
       "lang": "de",
-      "text": "Übe die Konjugation laut: „Eu conduc“ (ich fahre), „El conduce“ (er fährt), um die unregelmäßigen Formen zu verinnerlichen."
+      "text": "„eu conduc, tu conduci, el conduce“; Partizip „condus“: „Am condus toată noaptea.“"
     }
   ],
   "media": {
