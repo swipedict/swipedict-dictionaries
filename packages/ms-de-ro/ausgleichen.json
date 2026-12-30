@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a echilibra",
     "definition": "a aduce ceva într-o stare de echilibru sau a soluționa o diferență",
-    "pronunciation": "/a ekiˈli.bra/",
+    "pronunciation": "/a e.ki.liˈbra/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische Verb „a echilibra“ stammt vom Substantiv „echilibru“, das aus dem lateinischen „aequilibrium“ („Gleichgewicht“) entlehnt wurde. Es bedeutet, etwas ins Gleichgewicht zu bringen oder auszugleichen.",
@@ -60,15 +60,15 @@
       ]
     },
     {
-      "gloss": "ausgleichen (Finanz)",
+      "gloss": "ausgleichen (Finanzen)",
       "explanation": {
         "sourceText": "Im finanziellen Sinne, um Einnahmen und Ausgaben auszugleichen.",
-        "targetText": "În sens financiar, a compensa veniturile și cheltuielile."
+        "targetText": "În sens financiar, a echilibra veniturile și cheltuielile."
       },
       "examples": [
         {
-          "sourceText": "Wir müssen die Verluste ausgleichen.",
-          "targetText": "Trebuie să compensăm pierderile."
+          "sourceText": "Wir müssen den Haushalt ausgleichen.",
+          "targetText": "Trebuie să echilibrăm bugetul."
         }
       ]
     }
@@ -103,8 +103,8 @@
       "targetText": "Eu echilibrez costurile."
     },
     {
-      "sourceText": "Gleichst du noch die Rechnungen aus?",
-      "targetText": "Echilibrezi încă facturile?"
+      "sourceText": "Gleichst du noch die Konten aus?",
+      "targetText": "Mai echilibrezi conturile?"
     },
     {
       "sourceText": "Er gleicht die Unterschiede aus.",
@@ -142,11 +142,7 @@
     },
     {
       "lang": "de",
-      "text": "Das deutsche „ausgleichen“ bedeutet, etwas gleich zu machen – denke an „gleich“ in „echilibra“, um die Verbindung zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere eine Waage, die du mit „a echilibra“ ins Gleichgewicht bringst – so bleibt das Wort im Gedächtnis."
+      "text": "In „echilibru“ stecken lateinisch „aequus“ (gleich) und „libra“ (Waage)."
     }
   ],
   "media": {

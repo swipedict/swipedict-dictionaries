@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a porunci",
     "definition": "a da o instrucțiune sau un ordin cuiva",
-    "pronunciation": "/pɔ.runˈtʃi/",
+    "pronunciation": "/a po.runˈt͡ʃi/",
     "etymology": {
       "explanation": {
         "sourceText": "„a porunci“ stammt aus altkirchenslawisch „porǫčiti“ (anvertrauen, befehlen).",
@@ -54,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Er gibt eine Anweisung.",
-          "targetText": "El dă o instrucțiune."
+          "sourceText": "Er befiehlt es.",
+          "targetText": "El poruncește asta."
         }
       ]
     },
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Er befehlt seine Truppen.",
-          "targetText": "El dă ordin trupelor sale."
+          "sourceText": "Er befiehlt seinen Truppen anzugreifen.",
+          "targetText": "El le poruncește trupelor să atace."
         }
       ]
     }
@@ -111,7 +111,7 @@
       "targetText": "El le poruncește bărbaților să atace."
     },
     {
-      "sourceText": "Wir befehlen die Truppen, vorzurücken.",
+      "sourceText": "Wir befehlen den Truppen, vorzurücken.",
       "targetText": "Noi poruncim trupelor să înainteze."
     },
     {
@@ -127,7 +127,7 @@
       "targetText": "I-am poruncit să plece."
     },
     {
-      "sourceText": "Er befahl den Soldaten, ruhig zu bleiben.",
+      "sourceText": "Er befahl den Soldaten immer wieder, ruhig zu bleiben.",
       "targetText": "El le poruncea soldaților să stea liniștiți."
     },
     {
@@ -135,18 +135,18 @@
       "targetText": "Îi voi porunci să aștepte."
     },
     {
-      "sourceText": "Befiehl den Kindern, zu hören!",
+      "sourceText": "Befiehl den Kindern, zuzuhören!",
       "targetText": "Poruncește copiilor să asculte!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Befehlen“ und „a porunci“ sind typisch für autoritäre Situationen. Denk an militärische Befehle, um die Verbindung zu stärken."
+      "text": "Wie im Deutschen steht die Person im Dativ: „Îi poruncesc să vină“ (Ich befehle ihm zu kommen)."
     },
     {
       "lang": "de",
-      "text": "Merke dir die Konjugation: `Eu poruncesc` (ich befehle), `Am poruncit` (ich habe befohlen), `Voi porunci` (ich werde befehlen). So bleibt die Form im Gedächtnis."
+      "text": "Formen: eu poruncesc, tu poruncești, el poruncește. „Cele zece porunci“ sind die Zehn Gebote."
     }
   ],
   "media": {

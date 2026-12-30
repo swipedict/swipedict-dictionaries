@@ -1,0 +1,102 @@
+{
+  "id": "ms-de-ro-rosa",
+  "parent": "ms-ro-roz-1f614ac0@0547b9f2f10058b12607e8cc95ca383c",
+  "part_of_speech": "adjective",
+  "tags": [
+    "level:a1",
+    "etymology:french",
+    "topic:concepts-abstract",
+    "register:neutral",
+    "property:quality"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "rosa",
+    "definition": "Von der Farbe eines hellen Rots, wie viele Rosen.",
+    "pronunciation": "/ˈʁoːza/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „rosa“ kommt vom lateinischen „rosa“ (Rose).",
+        "targetText": "Cuvântul german „rosa” provine din latinescul „rosa” (trandafir)."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "roz",
+    "definition": "Care are culoarea roșu-deschis, ca unii trandafiri.",
+    "pronunciation": "/roz/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„roz“ kommt vom französischen „rose“ (rosa).",
+        "targetText": "„Roz” provine din franțuzescul „rose”."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "rot",
+      "targetText": "roșu"
+    },
+    {
+      "sourceText": "lila",
+      "targetText": "mov"
+    },
+    {
+      "sourceText": "weiß",
+      "targetText": "alb"
+    },
+    {
+      "sourceText": "Farbe",
+      "targetText": "culoare"
+    }
+  ],
+  "antonyms": [],
+  "examples": [
+    {
+      "sourceText": "Sie trägt ein rosa Kleid.",
+      "targetText": "Ea poartă o rochie roz."
+    },
+    {
+      "sourceText": "Die Wände sind rosa.",
+      "targetText": "Pereții sunt roz."
+    },
+    {
+      "sourceText": "Ich möchte die rosa Blumen.",
+      "targetText": "Aș vrea florile roz."
+    },
+    {
+      "sourceText": "Rosa ist ihre Lieblingsfarbe.",
+      "targetText": "Roz este culoarea ei preferată."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "„Roz“ ändert sich nie: „un pantof roz“, „o rochie roz“, „flori roz“. Im Deutschen ist „rosa“ genauso unveränderlich."
+    },
+    {
+      "lang": "de",
+      "text": "Das „z“ ist weich und stimmhaft, wie das „s“ in „Rose“."
+    },
+    {
+      "lang": "de",
+      "text": "Die Rose heißt dagegen „trandafir“."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

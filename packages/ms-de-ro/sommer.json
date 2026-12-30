@@ -1,0 +1,109 @@
+{
+  "id": "ms-de-ro-sommer",
+  "parent": "ms-ro-vara-8501671f@649afd0a91426c7f3806da3b421e2071",
+  "part_of_speech": "noun",
+  "tags": [
+    "level:a1",
+    "etymology:latin",
+    "topic:time-numbers",
+    "register:neutral",
+    "property:concrete"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "Sommer",
+    "genus": "masculine",
+    "definition": "Die wärmste Jahreszeit, zwischen Frühling und Herbst.",
+    "pronunciation": "/ˈzɔmɐ/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „Sommer“ kommt vom althochdeutschen „sumar“.",
+        "targetText": "Cuvântul german „Sommer” provine din vechea germană înaltă, de la „sumar”."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "vară",
+    "genus": "feminine",
+    "definition": "Anotimpul cel mai cald, între primăvară și toamnă.",
+    "pronunciation": "/ˈva.rə/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„vară“ kommt vom lateinischen „vera“, einer Form von „ver“ (Frühling).",
+        "targetText": "„Vară” provine din latinescul „vera”, de la „ver” (primăvară)."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "Frühling",
+      "targetText": "primăvară"
+    },
+    {
+      "sourceText": "Herbst",
+      "targetText": "toamnă"
+    },
+    {
+      "sourceText": "Winter",
+      "targetText": "iarnă"
+    },
+    {
+      "sourceText": "Urlaub",
+      "targetText": "concediu"
+    }
+  ],
+  "antonyms": [
+    {
+      "sourceText": "Winter",
+      "targetText": "iarnă"
+    }
+  ],
+  "examples": [
+    {
+      "sourceText": "Im Sommer fahren wir ans Meer.",
+      "targetText": "Vara mergem la mare."
+    },
+    {
+      "sourceText": "Der Sommer ist hier sehr heiß.",
+      "targetText": "Vara este foarte cald aici."
+    },
+    {
+      "sourceText": "Letzten Sommer war ich in Bukarest.",
+      "targetText": "Vara trecută am fost la București."
+    },
+    {
+      "sourceText": "Die Kinder haben im Sommer lange Ferien.",
+      "targetText": "Copiii au vara o vacanță lungă."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "„Im Sommer“ heißt einfach „vara“, ohne ein Wort für „im“."
+    },
+    {
+      "lang": "de",
+      "text": "„Vară“ heißt auch „Cousine“, der Cousin ist „văr“. Aus dem Zusammenhang ist es meist klar."
+    },
+    {
+      "lang": "de",
+      "text": "„La vară“ heißt „im kommenden Sommer“, „vara trecută“ „letzten Sommer“."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

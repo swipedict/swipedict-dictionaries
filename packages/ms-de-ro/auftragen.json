@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "auftragen",
-    "definition": "jemandem eine Aufgabe oder einen Auftrag geben",
+    "definition": "Eine Schicht wie Farbe, Creme oder Lack auf eine Oberfläche bringen.",
     "pronunciation": "/ˈaʊ̯fˌtʁaːɡn̩/",
     "etymology": {
       "explanation": {
@@ -34,8 +34,8 @@
   "target": {
     "lang": "ro",
     "headword": "a aplica",
-    "definition": "a da cuiva o sarcină sau un mandat",
-    "pronunciation": "/a aˈpli.ka/",
+    "definition": "A pune un strat de vopsea, cremă sau lac pe o suprafață.",
+    "pronunciation": "/a a.pliˈka/",
     "etymology": {
       "explanation": {
         "sourceText": "Das Verb „a aplica“ kommt vom lateinischen „applicare“, was „anzuwenden, anbringen“ bedeutet. Es beschreibt die Handlung des Anbringens oder Aufbringens von etwas. Ins Rumänische kam das Wort über das Französische, aus „appliquer“.",
@@ -45,34 +45,7 @@
     },
     "additional": "Häufig in technischen, kosmetischen und medizinischen Zusammenhängen verwendet."
   },
-  "senses": [
-    {
-      "gloss": "Aufgabe",
-      "explanation": {
-        "sourceText": "Das bedeutet eine zu erfüllende Aufgabe.",
-        "targetText": "Înseamnă o sarcină care trebuie îndeplinită."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich habe eine Aufgabe aufgetragen.",
-          "targetText": "Am dat o sarcină."
-        }
-      ]
-    },
-    {
-      "gloss": "auftragender",
-      "explanation": {
-        "sourceText": "Eine Person, die den Auftrag gibt.",
-        "targetText": "O persoană care dă sarcina."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Auftraggeber hat mich beauftragt.",
-          "targetText": "Împuternicitul m-a însărcinat."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Aufgabe",
@@ -116,7 +89,7 @@
     },
     {
       "sourceText": "Tragt ihr die Folie auf?",
-      "targetText": "Aplicati folia?"
+      "targetText": "Aplicați folia?"
     },
     {
       "sourceText": "Sie tragen das Material auf.",
@@ -131,7 +104,7 @@
       "targetText": "Au aplicat uleiul."
     },
     {
-      "sourceText": "Er trug die Schicht auf.",
+      "sourceText": "Er war gerade dabei, die Schicht aufzutragen.",
       "targetText": "El aplica stratul."
     },
     {
@@ -160,29 +133,29 @@
     },
     {
       "sourceText": "Tragt auf!",
-      "targetText": "Aplicati!"
+      "targetText": "Aplicați!"
     },
     {
-      "sourceText": "Das aufgetragene Material ist schon trocknen.",
+      "sourceText": "Das aufgetragene Material ist schon trocken.",
       "targetText": "Materialul aplicat este deja uscat."
     },
     {
-      "sourceText": "Auftragend, konnte er nicht aufhören.",
+      "sourceText": "Beim Auftragen konnte er nicht aufhören.",
       "targetText": "Aplicând, nu a putut să se oprească."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „aplica“ wird auch für Bewerbungen verwendet – denk daran, dass du „etwas aufträgst“ oder „anwendest“."
+      "text": "„A aplica“ heißt auch „anwenden“ und umgangssprachlich „sich bewerben“: „a aplica pentru un post“."
     },
     {
       "lang": "de",
-      "text": "Merke dir: „auftragen“ kann sowohl eine Schicht auftragen als auch eine Aufgabe übertragen – das rumänische „a aplica“ passt perfekt dazu."
+      "text": "Eine Aufgabe auftragen heißt nicht „a aplica“, sondern „a însărcina“ oder „a da o sarcină“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, wie du Farbe aufträgst – so kannst du die Bedeutung von „auftragen“ und „a aplica“ gut verbinden."
+      "text": "Formen: eu aplic, tu aplici, el aplică. „Das Auftragen“ heißt „aplicarea“."
     }
   ],
   "media": {

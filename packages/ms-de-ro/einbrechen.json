@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "gloss": "hineinbrechen",
+      "gloss": "gewaltsam eindringen",
       "explanation": {
         "sourceText": "Beschreibt das gewaltsame Eindringen in einen Ort.",
         "targetText": "Descrie pătrunderea forțată într-un loc."
@@ -68,7 +68,7 @@
       "examples": [
         {
           "sourceText": "Sie brachen in das Hotelzimmer ein.",
-          "targetText": "Au spart în camera de hotel."
+          "targetText": "Au spart camera de hotel."
         }
       ]
     }
@@ -100,61 +100,61 @@
   "examples": [
     {
       "sourceText": "Ich breche in das Haus ein.",
-      "targetText": "Eu sparg în casă."
+      "targetText": "Eu sparg casa."
     },
     {
       "sourceText": "Brichst du in die Wohnung ein?",
-      "targetText": "Spargi în apartament?"
+      "targetText": "Spargi apartamentul?"
     },
     {
       "sourceText": "Der Dieb bricht in das Geschäft ein.",
-      "targetText": "Hoțul sparge în magazin."
+      "targetText": "Hoțul sparge magazinul."
     },
     {
       "sourceText": "Wir brechen in das Auto ein.",
-      "targetText": "Noi spargem în mașină."
+      "targetText": "Noi spargem mașina."
     },
     {
-      "sourceText": "Brechet ihr in das Büro ein?",
-      "targetText": "Spargeți în birou?"
+      "sourceText": "Brecht ihr in das Büro ein?",
+      "targetText": "Spargeți biroul?"
     },
     {
       "sourceText": "Sie brechen in die Garage ein.",
-      "targetText": "Ei sparg în garaj."
+      "targetText": "Ei sparg garajul."
     },
     {
-      "sourceText": "Ich habe in das Haus eingebrochen.",
-      "targetText": "Am spart în casă."
+      "sourceText": "Ich bin in das Haus eingebrochen.",
+      "targetText": "Am spart casa."
     },
     {
-      "sourceText": "Sie haben in die Wohnung eingebrochen.",
-      "targetText": "Au spart în apartament."
+      "sourceText": "Sie sind in die Wohnung eingebrochen.",
+      "targetText": "Au spart apartamentul."
     },
     {
       "sourceText": "Er brach in das Auto ein.",
-      "targetText": "El sparge în mașină."
+      "targetText": "El a spart mașina."
     },
     {
       "sourceText": "Ich werde in das Büro einbrechen.",
-      "targetText": "Voi sparge în birou."
+      "targetText": "Voi sparge biroul."
     },
     {
       "sourceText": "Ich würde einbrechen, wenn ich den Zugang hätte.",
       "targetText": "Aș sparge, dacă aș avea acces."
     },
     {
-      "sourceText": "Brech ein!",
+      "sourceText": "Brich ein!",
       "targetText": "Sparge!"
     },
     {
-      "sourceText": "Der eingebrochene Wertgegenstand fehlt.",
-      "targetText": "Obiectul spart lipsește."
+      "sourceText": "Nach dem Einbruch fehlen Wertsachen.",
+      "targetText": "După ce au spart casa, lipsesc obiecte de valoare."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Einbrechen“ hat eine negative Bedeutung – verbinde das mit „a sparge“, um die Bedeutung klar zu behalten."
+      "text": "„A sparge“ heißt auch zerbrechen: „am spart un pahar“. Der Einbrecher ist „spărgătorul“."
     },
     {
       "lang": "de",

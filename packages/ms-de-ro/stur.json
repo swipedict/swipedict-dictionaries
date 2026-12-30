@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,26 +33,25 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "îndărătnic",
+    "headword": "încăpățânat",
     "genus": "masculine",
-    "definition": "încăpățânat și inflexibil, nefiind dispus să facă compromisuri",
-    "pronunciation": "/ɨn.də.rɨtˈnik/",
+    "definition": "care ține cu orice preț la părerea lui și nu este dispus să facă compromisuri",
+    "pronunciation": "/ɨŋ.kə.pə.t͡sɨˈnat/",
     "etymology": {
       "explanation": {
-        "sourceText": "„îndărătnic“ ist von „îndărăt“ abgeleitet, aus lateinisch „de retro“ (von hinten).",
-        "targetText": "Adjectivul „îndărătnic” este format de la „îndărăt”, moștenit din latinescul „de retro” („din spate”)."
+        "sourceText": "„încăpățânat“ ist von „a se încăpățâna“ gebildet, das aus „în“ (in) und „căpățână“ (Schädel) besteht.",
+        "targetText": "„Încăpățânat” este format de la „a se încăpățâna”, din „în” și „căpățână”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "Wird oft verwendet, um Menschen zu beschreiben, die nicht leicht zu überzeugen sind."
+    }
   },
   "relatedWords": [
     {
-      "sourceText": "Eigensinn",
-      "targetText": "voință proprie"
+      "sourceText": "Dickkopf",
+      "targetText": "căpățână"
     },
     {
-      "sourceText": "Hartnäckig",
+      "sourceText": "hartnäckig",
       "targetText": "tenace"
     },
     {
@@ -60,14 +59,14 @@
       "targetText": "încăpățânare"
     },
     {
-      "sourceText": "Unerbittlich",
+      "sourceText": "unerbittlich",
       "targetText": "necruțător"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "flexibel",
-      "targetText": "adaptabil"
+      "sourceText": "nachgiebig",
+      "targetText": "maleabil"
     }
   ],
   "examples": [
@@ -99,19 +98,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Stur“ klingt wie „stur“ im Deutschen – stelle dir einen starren Baum vor, der sich nicht bewegt."
+      "text": "In „încăpățânat“ steckt „căpățână“ (Schädel): ein Dickschädel."
     },
     {
       "lang": "de",
-      "text": "Das rumänische „îndărătnic“ klingt etwas kompliziert, aber denke an „îndărătnic“ als jemanden, der stur an seiner Meinung festhält."
+      "text": "Formen: „încăpățânat, încăpățânată, încăpățânați, încăpățânate“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, wie jemand mit starkem Willen (stur) wie ein Fels in der Brandung steht."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „stur“ mit dem Bild eines Esel, der nicht vom Fleck kommt – so merkst du dir die Bedeutung."
+      "text": "„Încăpățânat ca un măgar“ heißt „stur wie ein Esel“ – das Bild gibt es in beiden Sprachen."
     }
   ],
   "media": {

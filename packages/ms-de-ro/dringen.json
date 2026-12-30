@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a pătrunde",
     "definition": "a aplica o forță sau o presiune pentru a intra în ceva sau a obține ceva",
-    "pronunciation": "/a pəˈtrundɛ/",
+    "pronunciation": "/a pəˈtrun.de/",
     "etymology": {
       "explanation": {
         "sourceText": "Leitet sich ab vom lateinischen „patrundere“, was „eindringen, durchdringen“ bedeutet und verwandt ist mit dem französischen „pénétrer“ und dem italienischen „penetrarе“.",
@@ -45,34 +45,7 @@
     },
     "additional": "Verb der 3. Konjugation (-e). Wird häufig verwendet, um den Prozess des Eindringens in einen Raum oder in Informationen zu beschreiben."
   },
-  "senses": [
-    {
-      "gloss": "Dringendes Eindringen",
-      "explanation": {
-        "sourceText": "Im Sinne von dringend eintreten.",
-        "targetText": "În sensul de a intra urgent."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich dringe in das Thema ein.",
-          "targetText": "Eu pătrund în subiect."
-        }
-      ]
-    },
-    {
-      "gloss": "Sich durchsetzen",
-      "explanation": {
-        "sourceText": "Eindringen in eine Diskussion oder Meinungsbildung.",
-        "targetText": "A se impune într-o discuție sau dezbatere."
-      },
-      "examples": [
-        {
-          "sourceText": "Er dringt argumentativ in die Diskussion ein.",
-          "targetText": "El pătrunde argumentativ în discuție."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Druck",
@@ -103,7 +76,7 @@
       "targetText": "Eu pătrund în grup."
     },
     {
-      "sourceText": "Dringst du in das Zimmer?",
+      "sourceText": "Dringst du in das Zimmer ein?",
       "targetText": "Pătrunzi în cameră?"
     },
     {
@@ -131,14 +104,14 @@
       "targetText": "Voi pătrunde în proiect."
     },
     {
-      "sourceText": "Dringe in die Diskussion!",
+      "sourceText": "Dringe in die Diskussion ein!",
       "targetText": "Pătrunde în discuție!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „dringen“ und das rumänische „pătrunde“ drücken beide das Eindringen aus – stelle dir vor, wie du durch eine Tür gehst, um das Wort zu merken."
+      "text": "„A pătrunde“ gehört zur 3. Konjugation: „eu pătrund, tu pătrunzi“, Partizip „pătruns“."
     },
     {
       "lang": "de",

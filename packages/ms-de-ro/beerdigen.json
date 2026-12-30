@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,8 +34,8 @@
   "target": {
     "lang": "ro",
     "headword": "a îngropa",
-    "definition": "a pune la odihnă pe cineva care a decedat într-un mormânt",
-    "pronunciation": "/ɨŋˈɡro.pa/",
+    "definition": "a pune într-un mormânt pe cineva care a decedat",
+    "pronunciation": "/a ɨŋ.ɡroˈpa/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische Verb „a îngropa“ stammt vom Substantiv „groapă“ (Grube), das mit dem slawischen „grob“ (Grab) verwandt ist und den Akt des Begrabens bezeichnet.",
@@ -45,34 +45,7 @@
     },
     "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Häufig verwendet, um den Beerdigungsprozess zu beschreiben."
   },
-  "senses": [
-    {
-      "gloss": "Beerdigung",
-      "explanation": {
-        "sourceText": "'A îngropa' bezieht sich auch auf den gesamten Prozess der Beerdigung.",
-        "targetText": "„A îngropa“ se referă și la întregul proces al înmormântării."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Beerdigung fand am Montag statt.",
-          "targetText": "Înmormântarea a avut loc luni."
-        }
-      ]
-    },
-    {
-      "gloss": "Beerdigungsritus",
-      "explanation": {
-        "sourceText": "Der Akt der Beerdigung umfasst auch bestimmte Rituale.",
-        "targetText": "Actul de îngropare include și anumite ritualuri."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Beerdigungsritus wurde von der Familie festgelegt.",
-          "targetText": "Ritualul înmormântării a fost stabilit de familie."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Bestattung",
@@ -100,7 +73,7 @@
   "examples": [
     {
       "sourceText": "Ich beerdige meinen Großvater.",
-      "targetText": "Eu îngrop bunicul meu."
+      "targetText": "Eu îl îngrop pe bunicul meu."
     },
     {
       "sourceText": "Beerdigst du jemanden im Familienkreis?",
@@ -124,19 +97,19 @@
     },
     {
       "sourceText": "Ich habe meinen Freund beerdigt.",
-      "targetText": "Am îngropat prietenul meu."
+      "targetText": "L-am îngropat pe prietenul meu."
     },
     {
       "sourceText": "Er beerdigte seine Mutter vor zwei Jahren.",
-      "targetText": "El îngropa mama lui acum doi ani."
+      "targetText": "Și-a îngropat mama acum doi ani."
     },
     {
       "sourceText": "Ich werde ihn beerdigen.",
-      "targetText": "Voi îngropa pe el."
+      "targetText": "Îl voi îngropa."
     },
     {
       "sourceText": "Beerdige die Tiere im Garten!",
-      "targetText": "Îngropă animalele în grădină!"
+      "targetText": "Îngroapă animalele în grădină!"
     }
   ],
   "learningTips": [
@@ -146,7 +119,7 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir die Konjugation von „a îngropa“: `Eu îngrop` (ich beerdige), `Am îngropat` (ich habe beerdigt), `Voi îngropa` (ich werde beerdigen). So kannst du die Formen leicht verbinden."
+      "text": "Formen: eu îngrop, tu îngropi, el îngroapă. „Ich habe beerdigt“ heißt „am îngropat“."
     }
   ],
   "media": {

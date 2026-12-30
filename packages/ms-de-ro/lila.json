@@ -1,0 +1,102 @@
+{
+  "id": "ms-de-ro-lila",
+  "parent": "ms-ro-mov-a09610ec@24b427b69adaa19d12f8a686a21c1866",
+  "part_of_speech": "adjective",
+  "tags": [
+    "level:a1",
+    "etymology:french",
+    "topic:concepts-abstract",
+    "register:neutral",
+    "property:quality"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "lila",
+    "definition": "Von der Farbe zwischen Rot und Blau, wie Flieder.",
+    "pronunciation": "/ˈliːla/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „lila“ kommt über das französische „lilas“ (Flieder) aus dem Arabischen.",
+        "targetText": "Cuvântul german „lila” provine din franțuzescul „lilas” (liliac), de origine arabă."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "mov",
+    "definition": "Care are o culoare între roșu și albastru, ca liliacul.",
+    "pronunciation": "/mov/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„mov“ kommt vom französischen „mauve“ (malvenfarben).",
+        "targetText": "„Mov” provine din franțuzescul „mauve”."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "rosa",
+      "targetText": "roz"
+    },
+    {
+      "sourceText": "blau",
+      "targetText": "albastru"
+    },
+    {
+      "sourceText": "rot",
+      "targetText": "roșu"
+    },
+    {
+      "sourceText": "Farbe",
+      "targetText": "culoare"
+    }
+  ],
+  "antonyms": [],
+  "examples": [
+    {
+      "sourceText": "Der Pullover ist lila.",
+      "targetText": "Puloverul este mov."
+    },
+    {
+      "sourceText": "Sie hat lila Blumen gekauft.",
+      "targetText": "A cumpărat flori mov."
+    },
+    {
+      "sourceText": "Ich suche eine lila Tasche.",
+      "targetText": "Caut o geantă mov."
+    },
+    {
+      "sourceText": "Der Himmel wird am Abend manchmal lila.",
+      "targetText": "Seara, cerul devine uneori mov."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "„Mov“ ändert sich nie: „un pulover mov“, „o geantă mov“, „flori mov“."
+    },
+    {
+      "lang": "de",
+      "text": "Rumänisch kennt auch „lila“, im Alltag sagt man aber meist „mov“."
+    },
+    {
+      "lang": "de",
+      "text": "Der Flieder, nach dem „lila“ benannt ist, heißt „liliac“. Dasselbe Wort bedeutet auch „Fledermaus“."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

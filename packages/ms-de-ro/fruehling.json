@@ -1,0 +1,109 @@
+{
+  "id": "ms-de-ro-fruehling",
+  "parent": "ms-ro-primavara-107721fc@27165bbe1e619ba9e4082cd12f0a746c",
+  "part_of_speech": "noun",
+  "tags": [
+    "level:a1",
+    "etymology:latin",
+    "topic:time-numbers",
+    "register:neutral",
+    "property:concrete"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "Frühling",
+    "genus": "masculine",
+    "definition": "Die Jahreszeit zwischen Winter und Sommer, in der die Pflanzen zu wachsen beginnen.",
+    "pronunciation": "/ˈfʁyːlɪŋ/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „Frühling“ ist von „früh“ abgeleitet: die frühe Zeit des Jahres.",
+        "targetText": "Cuvântul german „Frühling” este derivat de la „früh” (devreme)."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "primăvară",
+    "genus": "feminine",
+    "definition": "Anotimpul dintre iarnă și vară, când înverzesc plantele.",
+    "pronunciation": "/pri.məˈva.rə/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„primăvară“ kommt vom lateinischen „primavera“.",
+        "targetText": "„Primăvară” provine din latinescul „primavera”."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "Sommer",
+      "targetText": "vară"
+    },
+    {
+      "sourceText": "Herbst",
+      "targetText": "toamnă"
+    },
+    {
+      "sourceText": "Winter",
+      "targetText": "iarnă"
+    },
+    {
+      "sourceText": "Jahreszeit",
+      "targetText": "anotimp"
+    }
+  ],
+  "antonyms": [
+    {
+      "sourceText": "Herbst",
+      "targetText": "toamnă"
+    }
+  ],
+  "examples": [
+    {
+      "sourceText": "Im Frühling blühen die Bäume.",
+      "targetText": "Primăvara înfloresc copacii."
+    },
+    {
+      "sourceText": "Der Frühling beginnt im März.",
+      "targetText": "Primăvara începe în martie."
+    },
+    {
+      "sourceText": "Dieses Jahr kommt der Frühling früh.",
+      "targetText": "Anul acesta primăvara vine devreme."
+    },
+    {
+      "sourceText": "Im nächsten Frühling fahren wir nach Rumänien.",
+      "targetText": "La primăvară mergem în România."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "In „primăvară“ stecken „prima“ (die erste) und „vară“ (Sommer): Der Frühling kommt vor dem Sommer."
+    },
+    {
+      "lang": "de",
+      "text": "„Im Frühling“ heißt ohne „in“ einfach „primăvara“: „Primăvara plouă des.“ (Im Frühling regnet es oft.)"
+    },
+    {
+      "lang": "de",
+      "text": "„La primăvară“ heißt „im kommenden Frühling“."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

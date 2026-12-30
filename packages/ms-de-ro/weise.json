@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "weise",
-    "definition": "jemandem etwas zeigen oder angeben",
+    "definition": "Durch Erfahrung und tiefes Wissen klug und besonnen.",
     "pronunciation": "/ˈvaɪ̯zə/",
     "etymology": {
       "explanation": {
@@ -34,32 +34,18 @@
   "target": {
     "lang": "ro",
     "headword": "înțelept",
-    "genus": "masculine",
-    "definition": "a indica sau a prezenta ceva",
+    "definition": "Care judecă chibzuit, pe baza experienței și a cunoașterii.",
     "pronunciation": "/ɨn.tse.ˈlept/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „înțelept“ stammt vom lateinischen „sapiens“, was „weise“ oder „klug“ bedeutet und tiefes Wissen beschreibt.",
-        "targetText": "Cuvântul românesc „înțelept“ provine din latină „sapiens“, cu sensul de înțelept."
+        "sourceText": "„înțelept“ kommt vom lateinischen „intellectus“ (verstanden).",
+        "targetText": "„Înțelept” provine din latinescul „intellectus” (înțeles)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
     "additional": "Es wird oft mit Respekt verbunden und kann auch in kulturellen Zusammenhängen verwendet werden."
   },
   "senses": [
-    {
-      "gloss": "Vorlage",
-      "explanation": {
-        "sourceText": "Im Sinne von Anleitung oder Beispiel.",
-        "targetText": "În sensul de îndrumare sau exemplu."
-      },
-      "examples": [
-        {
-          "sourceText": "Sie gab mir eine weise Anleitung.",
-          "targetText": "Mi-a dat o învățătură înțeleaptă."
-        }
-      ]
-    },
     {
       "gloss": "weise / klug",
       "explanation": {
@@ -69,27 +55,27 @@
       "examples": [
         {
           "sourceText": "Ein weiser Mensch wird oft um Rat gefragt.",
-          "targetText": "O persoană înțeleaptă este adesea întrebată pentru sfaturi."
+          "targetText": "Unui om înțelept i se cere adesea sfatul."
         }
       ]
     }
   ],
   "relatedWords": [
     {
-      "sourceText": "Finger",
-      "targetText": "deget"
+      "sourceText": "Weisheit",
+      "targetText": "înțelepciune"
     },
     {
       "sourceText": "Lehrer",
       "targetText": "profesor"
     },
     {
-      "sourceText": "Richtungsanzeiger",
-      "targetText": "indicator de direcție"
+      "sourceText": "klug",
+      "targetText": "deștept"
     },
     {
-      "sourceText": "Zeichen",
-      "targetText": "semn"
+      "sourceText": "Erfahrung",
+      "targetText": "experiență"
     }
   ],
   "antonyms": [
@@ -101,7 +87,7 @@
   "examples": [
     {
       "sourceText": "Ein weiser Mensch wird oft um Rat gefragt.",
-      "targetText": "O persoană înțeleaptă este adesea întrebată pentru sfaturi."
+      "targetText": "Unui om înțelept i se cere adesea sfatul."
     },
     {
       "sourceText": "Sie sprach mit einer weisen Stimme.",
@@ -111,11 +97,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Merke dir „weise“ und „înțelept“ als Wörter für kluge Menschen – beide drücken Respekt und Wissen aus!"
+      "text": "Weiblich „înțeleaptă“, Mehrzahl „înțelepți, înțelepte“; die Weisheit heißt „înțelepciune“."
     },
     {
       "lang": "de",
-      "text": "Verbinde „înțelept“ mit „Intelligenz“ und „Respekt“, um die Bedeutung zu verankern."
+      "text": "„înțelept“ ist verwandt mit „a înțelege“ (verstehen) und mit „Intellekt“."
     }
   ],
   "media": {

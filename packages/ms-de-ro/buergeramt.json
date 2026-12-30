@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,14 +33,14 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "serviciul public local",
+    "headword": "serviciu de evidență a persoanelor",
     "genus": "neuter",
     "definition": "O instituție care oferă servicii administrative cetățenilor, cum ar fi eliberarea actelor și înregistrări.",
-    "pronunciation": "/serˈvi.t͡ʃul ˈpu.blik loˈkal/",
+    "pronunciation": "/serˈvi.t͡ʃju de e.viˈden.t͡sə a perˈso̯a.ne.lor/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „serviciul public local“ ist eine Zusammensetzung aus 'serviciu' (vom lateinischen 'servitium' für Dienst), 'public' (vom lateinischen 'publicus') und 'local' (vom lateinischen 'localis'). Ins Rumänische kam das Wort über das Französische, aus „service“.",
-        "targetText": "Termenul românesc „serviciul public local” este o compoziție din „serviciu” (din latinul 'servitium'), „public” (din latinul 'publicus') și „local” (din latinul 'localis'). Cuvântul a intrat în română pe filieră franceză, din „service”."
+        "sourceText": "„serviciu“ kommt vom französischen „service“ und lateinischen „servitium“.",
+        "targetText": "„Serviciu” provine din franțuzescul „service” și latinescul „servitium”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -68,37 +68,33 @@
   "examples": [
     {
       "sourceText": "Ich muss zum Bürgeramt, um meinen Ausweis zu verlängern.",
-      "targetText": "Trebuie să merg la serviciul public local pentru a-mi prelungi actul de identitate."
+      "targetText": "Trebuie să merg la serviciul de evidență a persoanelor ca să-mi prelungesc actul de identitate."
     },
     {
       "sourceText": "Das Bürgeramt ist montags bis freitags geöffnet.",
-      "targetText": "Serviciul public local este deschis de luni până vineri."
+      "targetText": "Serviciul de evidență a persoanelor este deschis de luni până vineri."
     },
     {
-      "sourceText": "Im Bürgeramt kann man sich anmelden und Dokumente beantragen.",
-      "targetText": "La serviciul public local te poți înregistra și poți solicita documente."
+      "sourceText": "Im Bürgeramt kann man sich ummelden und Dokumente beantragen.",
+      "targetText": "La serviciul de evidență a persoanelor îți poți schimba adresa și poți solicita documente."
     },
     {
       "sourceText": "Das Bürgeramt hilft bei vielen Verwaltungsangelegenheiten.",
-      "targetText": "Serviciul public local ajută la multe chestiuni administrative."
+      "targetText": "Serviciul de evidență a persoanelor ajută la multe chestiuni administrative."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das lateinische 'servitium' hilft dir, 'serviciu' als Dienstleistung zu verstehen."
+      "text": "So heißt in Rumänien das Amt, das Ausweise ausstellt und Adressen einträgt."
     },
     {
       "lang": "de",
-      "text": "Das Wort 'Bürgeramt' verbindet 'Bürger' (Bürger) mit 'Amt' (Amt) – im Rumänischen denk an 'serviciul' (Dienst) und 'public' (öffentlich)."
+      "text": "„Evidență“ heißt hier „Register“, „persoanelor“ ist „der Personen“."
     },
     {
       "lang": "de",
-      "text": "Das Wort 'local' erinnert an den Ort, also eine lokale Behörde für Bürger."
-    },
-    {
-      "lang": "de",
-      "text": "Merke: 'serviciul public local' ist die offizielle Stelle für Bürgerangelegenheiten, ähnlich wie das 'Bürgeramt'."
+      "text": "„Serviciu“ heißt auch „Arbeit“: „Merg la serviciu“ (Ich gehe zur Arbeit)."
     }
   ],
   "media": {

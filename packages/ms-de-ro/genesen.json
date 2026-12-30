@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a se vindeca",
     "definition": "a deveni sănătos după o boală sau o leziune",
-    "pronunciation": "/a se vinˈde.ka/",
+    "pronunciation": "/a se vin.deˈka/",
     "etymology": {
       "explanation": {
         "sourceText": "„a se vindeca“ geht auf lateinisch „vindicare“ (beanspruchen, befreien) zurück; die Bedeutung „heilen“ entstand erst im Rumänischen.",
@@ -54,15 +54,15 @@
       },
       "examples": [
         {
-          "sourceText": "Ich möchte gesund werden.",
-          "targetText": "Vreau să mă fac bine."
+          "sourceText": "Ich möchte genesen.",
+          "targetText": "Vreau să mă vindec."
         }
       ]
     },
     {
       "gloss": "Heilungsprozess",
       "explanation": {
-        "sourceText": "Der Prozess des Geneses. Verwiesen auf den Fortschritt der Genesung.",
+        "sourceText": "Der Vorgang des Gesundwerdens, die Genesung.",
         "targetText": "Procesul de vindecare. Se referă la progresul însănătoșirii."
       },
       "examples": [
@@ -123,7 +123,7 @@
       "targetText": "Se vindecă după tratament."
     },
     {
-      "sourceText": "Ich habe in kurzer Zeit genesen.",
+      "sourceText": "Ich bin in kurzer Zeit genesen.",
       "targetText": "M-am vindecat în scurt timp."
     },
     {
@@ -134,11 +134,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „vindeca“ klingt ähnlich wie das deutsche „wieder heilen“ – stell dir vor, wie du dich wieder gesund fühlst, um dir „a se vindeca“ zu merken."
+      "text": "„vindecare“ ist die Heilung oder Genesung. Ohne „se“ heißt „a vindeca“ „heilen“."
     },
     {
       "lang": "de",
-      "text": "Verbinde „genesen“ mit „a se vindeca“ durch die gemeinsame Bedeutung des Gesundwerdens nach Krankheit oder Verletzung."
+      "text": "Präsens: „mă vindec, te vindeci, se vindecă“."
     }
   ],
   "media": {

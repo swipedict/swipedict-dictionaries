@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -100,7 +100,7 @@
   "examples": [
     {
       "sourceText": "Ich zitiere den Autor.",
-      "targetText": "Eu citez autorul."
+      "targetText": "Îl citez pe autor."
     },
     {
       "sourceText": "Zitierst du die Studie?",
@@ -119,16 +119,16 @@
       "targetText": "Citați sursa?"
     },
     {
-      "sourceText": "Sie (Pl.) zitieren mehrere Quellen.",
-      "targetText": "Ei citesc mai multe surse."
+      "sourceText": "Sie zitieren mehrere Quellen.",
+      "targetText": "Ei citează mai multe surse."
     },
     {
       "sourceText": "Ich habe die Passage zitiert.",
       "targetText": "Am citat pasajul."
     },
     {
-      "sourceText": "Sie haben das Zitat gefunden.",
-      "targetText": "Au găsit citatul."
+      "sourceText": "Sie haben die zitierte Stelle gefunden.",
+      "targetText": "Au găsit pasajul citat."
     },
     {
       "sourceText": "Er zitierte oft in seinen Arbeiten.",
@@ -143,8 +143,8 @@
       "targetText": "Voi cita sursele."
     },
     {
-      "sourceText": "Sie wird das Zitat erklären.",
-      "targetText": "Ea o să explice citatul."
+      "sourceText": "Sie wird erklären, warum sie diese Quelle zitiert.",
+      "targetText": "Ea o să explice de ce citează această sursă."
     },
     {
       "sourceText": "Ich würde es zitieren, wenn ich könnte.",
@@ -178,11 +178,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „citezi“ (du) erinnert an „citare“ – diese Verbindung hilft dir bei der Konjugation und beim Lernen!"
+      "text": "Präsens: eu citez, tu citezi, el citează. Das „ci“ klingt wie „tschi“."
     },
     {
       "lang": "de",
-      "text": "Denk an das „Zitat“ als wichtigen Beleg für Argumente – so macht das Lernen von „a cita“ mehr Spaß!"
+      "text": "Nicht mit „a citi“ (lesen) verwechseln: „eu citesc“ heißt „ich lese“, „eu citez“ „ich zitiere“."
     },
     {
       "lang": "de",

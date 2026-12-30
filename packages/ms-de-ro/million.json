@@ -1,0 +1,104 @@
+{
+  "id": "ms-de-ro-million",
+  "parent": "ms-ro-milion-6047bbc0@ea4f55f2d6abe1ff3e961fb01b5af17d",
+  "part_of_speech": "noun",
+  "tags": [
+    "level:a1",
+    "etymology:french",
+    "topic:time-numbers",
+    "register:neutral",
+    "property:concrete"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "Million",
+    "genus": "feminine",
+    "definition": "Die Zahl 1.000.000, also tausend mal tausend.",
+    "pronunciation": "/mɪˈli̯oːn/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „Million“ kommt vom italienischen „milione“, wörtlich „großes Tausend“.",
+        "targetText": "Cuvântul german „Million” provine din italianul „milione”, literal „o mie mare”."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "milion",
+    "genus": "neuter",
+    "definition": "Numărul 1.000.000, adică o mie de mii.",
+    "pronunciation": "/mi.liˈon/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„milion“ kommt vom französischen „million“.",
+        "targetText": "„Milion” provine din franțuzescul „million”."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "tausend",
+      "targetText": "o mie"
+    },
+    {
+      "sourceText": "hundert",
+      "targetText": "o sută"
+    },
+    {
+      "sourceText": "Milliarde",
+      "targetText": "miliard"
+    },
+    {
+      "sourceText": "Zahl",
+      "targetText": "număr"
+    }
+  ],
+  "antonyms": [],
+  "examples": [
+    {
+      "sourceText": "Die Stadt hat eine Million Einwohner.",
+      "targetText": "Orașul are un milion de locuitori."
+    },
+    {
+      "sourceText": "Das Haus kostet zwei Millionen Euro.",
+      "targetText": "Casa costă două milioane de euro."
+    },
+    {
+      "sourceText": "Rumänien hat rund neunzehn Millionen Einwohner.",
+      "targetText": "România are aproximativ nouăsprezece milioane de locuitori."
+    },
+    {
+      "sourceText": "Er hat im Lotto eine Million gewonnen.",
+      "targetText": "A câștigat un milion la loterie."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "„Milion“ ist sächlich: „un milion“, aber „două milioane“."
+    },
+    {
+      "lang": "de",
+      "text": "Danach steht immer „de“: „un milion de euro“, „trei milioane de oameni“ (drei Millionen Menschen)."
+    },
+    {
+      "lang": "de",
+      "text": "Die Milliarde heißt „miliard“, Mehrzahl „miliarde“."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a îndura",
     "definition": "a face față unei situații dificile",
-    "pronunciation": "/a ɨnˈdu.ra/",
+    "pronunciation": "/a ɨn.duˈra/",
     "etymology": {
       "explanation": {
         "sourceText": "Vom lateinischen „indurare“ abgeleitet, bedeutet es ‚hart machen‘ oder ‚standhaft machen‘ und beschreibt das Ertragen von Widrigkeiten.",
@@ -47,28 +47,15 @@
   },
   "senses": [
     {
-      "gloss": "a rezista",
+      "gloss": "ertragen",
       "explanation": {
-        "sourceText": "'îndura' kann auch im Sinne von 'widerstehen' verwendet werden.",
-        "targetText": "„A îndura“ poate însemna și a rezista."
-      },
-      "examples": [
-        {
-          "sourceText": "Er steht der Versuchung durch.",
-          "targetText": "El rezistă tentației."
-        }
-      ]
-    },
-    {
-      "gloss": "a suporta",
-      "explanation": {
-        "sourceText": "In manchen Kontexten bedeutet 'a îndura' auch 'ertragen'.",
+        "sourceText": "„A îndura“ heißt auch ertragen oder erleiden.",
         "targetText": "În anumite contexte, „a îndura“ înseamnă a suporta sau a răbda."
       },
       "examples": [
         {
           "sourceText": "Ich muss es durchstehen.",
-          "targetText": "Trebuie să-l suport."
+          "targetText": "Trebuie să îndur asta."
         }
       ]
     }
@@ -116,21 +103,17 @@
     },
     {
       "sourceText": "Steh es durch!",
-      "targetText": "Îndură-l!"
+      "targetText": "Îndur-o!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Durchstehen“ und „a îndura“ bedeuten, Schwierigkeiten zu ertragen – stell dir vor, du bist stark und hältst alles aus."
+      "text": "„A îndura“ sagt man vor allem für Leid, Kälte oder Hunger: „a îndura frigul“ (die Kälte ertragen)."
     },
     {
       "lang": "de",
       "text": "Merke dir: „a îndura“ klingt wie „endure“ im Englischen – beide bedeuten durchhalten."
-    },
-    {
-      "lang": "de",
-      "text": "Übe Sätze wie „Îndur *ceva*“ (Ich stehe *etwas* durch), um das Wort zu verinnerlichen."
     }
   ],
   "media": {

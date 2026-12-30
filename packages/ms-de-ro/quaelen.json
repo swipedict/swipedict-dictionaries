@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "a chinui",
     "definition": "a provoca durere sau suferință cuiva",
-    "pronunciation": "/a kɪˈnui/",
+    "pronunciation": "/a ki.nuˈi/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische Verb „a chinui“ stammt vom ungarischen „kín“ ab, was „Folter“ oder „Qual“ bedeutet, und beschreibt sowohl physischen als auch emotionalen Schmerz.",
@@ -54,21 +54,21 @@
       },
       "examples": [
         {
-          "sourceText": "Die Folter war unerträglich.",
-          "targetText": "Tortura a fost insuportabilă."
+          "sourceText": "Er quälte seine Gefangenen.",
+          "targetText": "Își chinuia prizonierii."
         }
       ]
     },
     {
       "gloss": "Leiden",
       "explanation": {
-        "sourceText": "Im emotionalen Kontext kann es auch als 'leiden' verwendet werden.",
-        "targetText": "În context emoțional, poate însemna și a suferi."
+        "sourceText": "Reflexiv bedeutet „a se chinui“ auch leiden oder sich sehr abmühen.",
+        "targetText": "Reflexiv, „a se chinui” înseamnă și a suferi sau a se strădui din greu."
       },
       "examples": [
         {
-          "sourceText": "Ich leide unter starken Selbstzweifeln.",
-          "targetText": "Sufăr din cauza îndoielilor de sine."
+          "sourceText": "Starke Selbstzweifel quälen mich.",
+          "targetText": "Mă chinuiesc îndoieli puternice."
         }
       ]
     },
@@ -149,7 +149,7 @@
     },
     {
       "sourceText": "Ich hatte mich schon lange gequält, bevor ich um Hilfe bat.",
-      "targetText": "M-am chinuit de mult înainte de a cere ajutor."
+      "targetText": "Mă chinuisem mult timp înainte de a cere ajutor."
     },
     {
       "sourceText": "Ich werde mich nicht quälen.",
@@ -165,7 +165,7 @@
     },
     {
       "sourceText": "Es ist notwendig, dass du dich nicht quälst.",
-      "targetText": "Este necesar să nu te chinui."
+      "targetText": "Este necesar să nu te chinuiești."
     },
     {
       "sourceText": "Quäle dich nicht!",
@@ -180,22 +180,18 @@
       "targetText": "Sufletul chinuit a găsit liniște."
     },
     {
-      "sourceText": "Die Probleme sind gequält worden.",
-      "targetText": "Problemele au fost chinuite."
+      "sourceText": "Die Gefangenen sind gequält worden.",
+      "targetText": "Prizonierii au fost chinuiți."
     },
     {
-      "sourceText": "Chinuiend uns über die Situation, fanden wir Lösungen.",
+      "sourceText": "Von der Situation gequält, fanden wir Lösungen.",
       "targetText": "Chinuiți de situație, am găsit soluții."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Quälen“ und „a chinui“ bedeuten, sich mit etwas zu plagen – ob physisch oder emotional!"
-    },
-    {
-      "lang": "de",
-      "text": "Die Endungen wie `-ez` (ich), `-i` (du), `-ă` (er/sie/es) helfen dir, die Konjugation von „a chinui“ zu lernen."
+      "text": "Gegenwart mit -iesc: eu mă chinuiesc, tu te chinuiești, el se chinuie."
     },
     {
       "lang": "de",
@@ -204,10 +200,6 @@
     {
       "lang": "de",
       "text": "Sage dir: „Nu ne chinuiți!“ (Quält uns nicht!) – so lernst du den Gebrauch im Plural."
-    },
-    {
-      "lang": "de",
-      "text": "Vor dem Lernen sag: „O să mă chinui, dar voi reuși!“ (Ich werde mich quälen, aber ich werde es schaffen!)"
     }
   ],
   "media": {

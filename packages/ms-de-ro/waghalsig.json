@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:french",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,23 +33,23 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "necugetat",
+    "headword": "temerar",
     "genus": "masculine",
-    "definition": "curajos și îndrăzneț, adesea până la pericol sau imprudență",
-    "pronunciation": "/nekuˈʒe.tat/",
+    "definition": "foarte îndrăzneț, adesea până la imprudență",
+    "pronunciation": "/te.meˈrar/",
     "etymology": {
       "explanation": {
-        "sourceText": "Vom lateinischen „inavertentis“ (unüberlegt) abgeleitet, beschreibt es eine Person, die unüberlegt handelt und Risiken eingeht.",
-        "targetText": "Derivat din latină „inavertentis“ („necugetat“), descriind o persoană care acționează fără să gândească și își asumă riscuri."
+        "sourceText": "„temerar“ kommt vom französischen „téméraire“ und lateinischen „temerarius“ (tollkühn).",
+        "targetText": "„Temerar” provine din franțuzescul „téméraire” și latinescul „temerarius”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Wird oft verwendet, um waghalsige Abenteurer oder unüberlegte Handlungen zu beschreiben."
+    "additional": "Stärker als „curajos“ (mutig): Es klingt nach Leichtsinn."
   },
   "relatedWords": [
     {
       "sourceText": "Kühnheit",
-      "targetText": "curajie"
+      "targetText": "îndrăzneală"
     },
     {
       "sourceText": "Mut",
@@ -60,8 +60,8 @@
       "targetText": "risc"
     },
     {
-      "sourceText": "Unbesonnenheit",
-      "targetText": "necugetare"
+      "sourceText": "Leichtsinn",
+      "targetText": "imprudență"
     }
   ],
   "antonyms": [
@@ -73,45 +73,41 @@
   "examples": [
     {
       "sourceText": "Sein waghalsiges Verhalten führte zu vielen Problemen.",
-      "targetText": "Comportamentul său necugetat a dus la multe probleme."
+      "targetText": "Comportamentul său temerar a dus la multe probleme."
     },
     {
       "sourceText": "Waghalsige Entscheidungen sind nicht immer klug.",
-      "targetText": "Deciziile necugetate nu sunt întotdeauna înțelepte."
+      "targetText": "Deciziile temerare nu sunt întotdeauna înțelepte."
     },
     {
       "sourceText": "Die waghalsige Kletterpartie war gefährlich.",
-      "targetText": "Escalada necugetată era periculoasă."
+      "targetText": "Escalada temerară era periculoasă."
     },
     {
       "sourceText": "Waghalsige Kapitäne navigieren oft in stürmischen Gewässern.",
-      "targetText": "Căpitanii necugetați navighează adesea în ape furtunoase."
+      "targetText": "Căpitanii temerari navighează adesea în ape furtunoase."
     },
     {
       "sourceText": "Er ist ein waghalsiger Abenteurer.",
-      "targetText": "Este un aventurier necugetat."
+      "targetText": "Este un aventurier temerar."
     },
     {
       "sourceText": "Waghalsige Mutproben sind manchmal unvermeidbar.",
-      "targetText": "Provocările necugetate sunt uneori inevitabile."
+      "targetText": "Provocările temerare sunt uneori inevitabile."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort klingt wie „nicht gut“ – was oft riskant und unüberlegt ist."
+      "text": "„Un temerar“ ist als Hauptwort ein Draufgänger."
     },
     {
       "lang": "de",
-      "text": "Merke dir „necugetat“ mit „nicht überlegen“ – jemand handelt ohne nachzudenken, also waghalsig."
+      "text": "Formen: „temerar, temerară, temerari, temerare“."
     },
     {
       "lang": "de",
-      "text": "Stell dir einen waghalsigen Stunt vor, bei dem jemand ohne Helm auf einer Schlange reitet – so merkst du dir „necugetat“."
-    },
-    {
-      "lang": "de",
-      "text": "Verknüpfe „necugetat“ mit einem Filmstunt, der mutig, aber unüberlegt ist."
+      "text": "„A se teme“ heißt „sich fürchten“ – ein „temerar“ fürchtet sich gerade nicht."
     }
   ],
   "media": {

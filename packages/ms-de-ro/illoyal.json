@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,13 +33,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "neloyal",
+    "headword": "neloial",
     "definition": "care nu este loial; trădător",
-    "pronunciation": "/neˈlojal/",
+    "pronunciation": "/ne.loˈjal/",
     "etymology": {
       "explanation": {
-        "sourceText": "„Neloyal“ ist vom rumänischen „loyal“ abgeleitet, mit dem negativen Präfix „ne-“, das „nicht loyal“ bedeutet.",
-        "targetText": "„Neloyal“ provine din „loyal“ cu prefixul negativ „ne-“, indicând lipsa loialității."
+        "sourceText": "„neloial“ ist aus der Vorsilbe „ne-“ (un-) und „loial“ (loyal) gebildet.",
+        "targetText": "„Neloial” este format din prefixul „ne-” și „loial”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -47,26 +47,26 @@
   },
   "senses": [
     {
-      "gloss": "unloyal",
+      "gloss": "untreu",
       "explanation": {
         "sourceText": "'Neloyal' beschreibt fehlendes Vertrauen oder Treue.",
-        "targetText": "'Neloyal' descrie lipsa încrederii sau a loialității."
+        "targetText": "„Neloial” descrie lipsa de loialitate sau de credință."
       },
       "examples": [
         {
           "sourceText": "Sein illoyales Verhalten hat viele enttäuscht.",
-          "targetText": "Comportamentul său neloyal a dezamăgit pe mulți."
+          "targetText": "Comportamentul său neloial a dezamăgit pe mulți."
         }
       ]
     }
   ],
   "relatedWords": [
     {
-      "sourceText": "Hilfe",
-      "targetText": "ajutor"
+      "sourceText": "loyal",
+      "targetText": "loial"
     },
     {
-      "sourceText": "Traitor",
+      "sourceText": "Verräter",
       "targetText": "trădător"
     },
     {
@@ -87,45 +87,37 @@
   "examples": [
     {
       "sourceText": "Sein illoyales Verhalten hat viele enttäuscht.",
-      "targetText": "Comportamentul său neloyal a dezamăgit pe mulți."
+      "targetText": "Comportamentul său neloial a dezamăgit pe mulți."
     },
     {
       "sourceText": "In der Politik ist Illoyalität häufig zu beobachten.",
-      "targetText": "În politică, neloyalitatea este frecvent întâlnită."
+      "targetText": "În politică, neloialitatea este frecvent întâlnită."
     },
     {
       "sourceText": "Illegale Geschäfte sind oft von illoyalen Partnern geprägt.",
-      "targetText": "Afacerile ilegale sunt adesea caracterizate de parteneri neloyali."
+      "targetText": "Afacerile ilegale sunt adesea caracterizate de parteneri neloiali."
     },
     {
       "sourceText": "Viele fanden sein illoyales Verhalten inakzeptabel.",
-      "targetText": "Mulți au considerat comportamentul său neloyal inacceptabil."
+      "targetText": "Mulți au considerat comportamentul său neloial inacceptabil."
     },
     {
       "sourceText": "Illoyalität kann Vertrauen in einem Team zerschlagen.",
-      "targetText": "Neloyalitatea poate distruge încrederea într-o echipă."
+      "targetText": "Neloialitatea poate distruge încrederea într-o echipă."
     },
     {
       "sourceText": "Man sollte immer loyal und niemals illoyal sein.",
-      "targetText": "Trebuie să fiți mereu loiali și niciodată neloyali."
+      "targetText": "Trebuie să fii mereu loial și niciodată neloial."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „illoyal“ ist das Gegenteil von „loyal“ – merke dir das durch das negative Präfix „il-“ im Deutschen und „ne-“ im Rumänischen."
+      "text": "Rumänisch ohne y: „neloial“, gebildet aus „ne-“ und „loial“. Weiblich „neloială“."
     },
     {
       "lang": "de",
-      "text": "Die Ähnlichkeit zwischen „illoyal“ und „neloyal“ hilft dir, die Bedeutung schnell zu erfassen."
-    },
-    {
-      "lang": "de",
-      "text": "Eine Eselsbrücke: Denk an einen „Igel“, der illoyal ist und die Loyalität der anderen prüft!"
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, wie ein illoyaler Freund das Vertrauen immer wieder testet – so bleibt das Wort lebendig."
+      "text": "„concurență neloială“ heißt „unlauterer Wettbewerb“."
     }
   ],
   "media": {

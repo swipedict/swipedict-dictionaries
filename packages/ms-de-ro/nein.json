@@ -1,0 +1,107 @@
+{
+  "id": "ms-de-ro-nein",
+  "parent": "ms-ro-nu-047fc249@43d49f1f92b55c5770e47b58b4c83314",
+  "part_of_speech": "adverb",
+  "tags": [
+    "level:a1",
+    "etymology:latin",
+    "topic:concepts-abstract",
+    "register:neutral",
+    "property:abstract"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "nein",
+    "definition": "Antwort, mit der man etwas ablehnt oder verneint.",
+    "pronunciation": "/naɪ̯n/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „nein“ ist aus dem althochdeutschen „ni“ (nicht) und „ein“ entstanden.",
+        "targetText": "Cuvântul german „nein” s-a format în vechea germană înaltă din „ni” (nu) și „ein” (un)."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "nu",
+    "definition": "Cuvânt cu care se răspunde negativ la o întrebare.",
+    "pronunciation": "/nu/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„nu“ kommt vom lateinischen „non“ (nicht).",
+        "targetText": "„Nu” provine din latinescul „non”."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "ja",
+      "targetText": "da"
+    },
+    {
+      "sourceText": "nicht",
+      "targetText": "nu"
+    },
+    {
+      "sourceText": "nie",
+      "targetText": "niciodată"
+    },
+    {
+      "sourceText": "nichts",
+      "targetText": "nimic"
+    }
+  ],
+  "antonyms": [
+    {
+      "sourceText": "ja",
+      "targetText": "da"
+    }
+  ],
+  "examples": [
+    {
+      "sourceText": "Nein, danke.",
+      "targetText": "Nu, mulțumesc."
+    },
+    {
+      "sourceText": "Hast du Hunger? – Nein, ich habe schon gegessen.",
+      "targetText": "Ți-e foame? – Nu, am mâncat deja."
+    },
+    {
+      "sourceText": "Nein, das geht nicht.",
+      "targetText": "Nu, asta nu se poate."
+    },
+    {
+      "sourceText": "Nein, ich wohne nicht hier.",
+      "targetText": "Nu, nu locuiesc aici."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "„Nu“ heißt „nein“ und auch „nicht“. Darum steht es oft doppelt: „Nu, nu vreau.“ (Nein, ich will nicht.)"
+    },
+    {
+      "lang": "de",
+      "text": "Vor „am“ und „ai“ wird „nu“ gern verkürzt: „n-am“ (ich habe nicht), „n-ai“ (du hast nicht)."
+    },
+    {
+      "lang": "de",
+      "text": "Höflich ablehnen: „Nu, mulțumesc.“"
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

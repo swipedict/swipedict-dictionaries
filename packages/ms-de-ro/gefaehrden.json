@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,34 +45,7 @@
     },
     "additional": ""
   },
-  "senses": [
-    {
-      "gloss": "Bedrohung",
-      "explanation": {
-        "sourceText": "Bezeichnet eine ernsthafte Gefahr oder das Aussetzen an Gefahr.",
-        "targetText": "Se referă la o amenințare serioasă sau expunere la pericol."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Bedrohung ist real.",
-          "targetText": "Amenințarea este reală."
-        }
-      ]
-    },
-    {
-      "gloss": "Risiko",
-      "explanation": {
-        "sourceText": "Beschreibt die Gefahr oder Möglichkeit eines Schadens.",
-        "targetText": "Descrie pericolul sau posibilitatea unui prejudiciu."
-      },
-      "examples": [
-        {
-          "sourceText": "Das Risiko ist hoch.",
-          "targetText": "Riscul este mare."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Bedrohung",
@@ -84,7 +57,7 @@
     },
     {
       "sourceText": "Risiko",
-      "targetText": "riscul"
+      "targetText": "risc"
     },
     {
       "sourceText": "Schutz",
@@ -104,7 +77,7 @@
     },
     {
       "sourceText": "Gefährdest du die Tiere mit deinem Verhalten?",
-      "targetText": "Pui în pericol animale cu comportamentul tău?"
+      "targetText": "Pui în pericol animalele cu comportamentul tău?"
     },
     {
       "sourceText": "Er gefährdet das Projekt.",
@@ -139,7 +112,7 @@
       "targetText": "Nu aș pune călătoria în pericol."
     },
     {
-      "sourceText": "Gefährde die Projekt nicht!",
+      "sourceText": "Gefährde das Projekt nicht!",
       "targetText": "Nu pune proiectul în pericol!"
     },
     {
@@ -154,7 +127,7 @@
     },
     {
       "lang": "de",
-      "text": "Verbinde das Wort mit Sicherheitskontexten und dem deutschen Wort „Risiko“, um die Bedeutung zu festigen."
+      "text": "Wörtlich: „in Gefahr setzen“. „periculos“ heißt „gefährlich“; „pus în pericol“ ist „gefährdet“."
     }
   ],
   "media": {

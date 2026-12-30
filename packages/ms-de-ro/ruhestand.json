@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:slavic",
     "topic:people-society",
     "register:neutral",
     "property:abstract"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,14 +33,14 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "pensionare",
+    "headword": "pensie",
     "genus": "feminine",
-    "definition": "Starea unei persoane după ce a ieșit din activitatea profesională, de obicei primind o pensie.",
-    "pronunciation": "/pen.si.oˈna.re/",
+    "definition": "Perioada de după încheierea activității profesionale, de obicei cu un venit lunar plătit de stat.",
+    "pronunciation": "/ˈpen.si.e/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Substantiv „pensionare“ stammt vom lateinischen Verb 'pensio, pensionis' ab, das 'Zahlung' oder 'Rente' bedeutet, und wurde über das Französische 'pension' ins Rumänische übernommen.",
-        "targetText": "Substantivul românesc „pensionare” provine din verbul latin 'pensio, pensionis', care însemna 'plată' sau 'pensie', fiind preluat în română prin franceza 'pension'."
+        "sourceText": "„pensie“ kommt vom russischen „pensija“.",
+        "targetText": "„Pensie” provine din rusescul „pensija”."
       },
       "source": "Dicționare etimologice, studii lingvistice"
     }
@@ -48,20 +48,20 @@
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Alter",
-      "targetText": "vârstă"
+      "sourceText": "Rentner",
+      "targetText": "pensionar"
     },
     {
-      "sourceText": "Arbeitslosigkeit",
-      "targetText": "șomaj"
+      "sourceText": "Rentenalter",
+      "targetText": "vârstă de pensionare"
     },
     {
       "sourceText": "Beruf",
       "targetText": "profesie"
     },
     {
-      "sourceText": "Rente",
-      "targetText": "pensie"
+      "sourceText": "arbeiten",
+      "targetText": "a lucra"
     }
   ],
   "antonyms": [
@@ -73,37 +73,33 @@
   "examples": [
     {
       "sourceText": "Nach 40 Jahren im Beruf ging er in den Ruhestand.",
-      "targetText": "După 40 de ani de muncă, a ieșit la pensionare."
+      "targetText": "După 40 de ani de muncă, a ieșit la pensie."
     },
     {
       "sourceText": "Im Ruhestand hat sie viel Zeit für ihre Hobbys.",
-      "targetText": "La pensionare are mult timp pentru hobby-urile ei."
+      "targetText": "La pensie are mult timp pentru hobby-urile ei."
     },
     {
       "sourceText": "Der Ruhestand bringt oft Veränderungen im Alltag mit sich.",
-      "targetText": "Pensionarea aduce adesea schimbări în viața de zi cu zi."
+      "targetText": "Ieșirea la pensie aduce adesea schimbări în viața de zi cu zi."
     },
     {
       "sourceText": "Viele Menschen freuen sich auf den Ruhestand.",
-      "targetText": "Mulți oameni așteaptă cu nerăbdare pensionarea."
+      "targetText": "Mulți oameni așteaptă cu nerăbdare să iasă la pensie."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das lateinische Wort „pensio“ bedeutet Zahlung – im Ruhestand erhält man eine regelmäßige Zahlung, die „pensionare“ symbolisiert."
+      "text": "„A ieși la pensie“ heißt „in Rente gehen“, „a fi la pensie“ „in Rente sein“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische Wort „pensionare“ klingt ähnlich wie das deutsche Wort „Pension“, was dir hilft, die Bedeutung mit Ruhestand zu verbinden."
+      "text": "Falscher Freund: „pensie“ ist die Rente. Die Pension zum Übernachten heißt „pensiune“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du bekommst eine „Pension“ als Belohnung für dein langes Arbeitsleben – so merkst du dir „pensionare“ als Ruhestand."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „pensionare“ mit dem französischen Wort „pension“, das auch Unterkunft und Verpflegung bedeutet – im Ruhestand hast du Zeit, dich auszuruhen und zu genießen."
+      "text": "Ein Rentner ist ein „pensionar“, eine Rentnerin eine „pensionară“."
     }
   ],
   "media": {

@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:internal",
     "topic:nature-environment",
     "register:neutral",
     "property:quality"
@@ -14,12 +14,12 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
-    "headword": "jagbar",
+    "headword": "jagdbar",
     "definition": "so beschaffen, dass es gejagt werden darf oder kann; zum Jagen geeignet oder freigegeben",
     "pronunciation": "/ˈjaːkbaːɐ̯/",
     "etymology": {
@@ -38,8 +38,8 @@
     "pronunciation": "/vɨ.naˈbil/",
     "etymology": {
       "explanation": {
-        "sourceText": "Derivat din verbul 'a vâna' (jagen) cu sufixul '-abil' (fähig zu).",
-        "targetText": "Cuvântul „vânabil“ derivă din verbul „a vâna“ (a vâna) și sufixul „-abil“, care exprimă capacitatea sau posibilitatea."
+        "sourceText": "„vânabil“ ist aus „a vâna“ (jagen) und der Endung „-abil“ (-bar) gebildet.",
+        "targetText": "„Vânabil” este format de la „a vâna” cu sufixul „-abil”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -47,18 +47,18 @@
   },
   "senses": [
     {
-      "gloss": "jagbares Wild",
+      "gloss": "jagdbares Wild",
       "explanation": {
         "sourceText": "Tiere, die gemäß den Jagdvorschriften gejagt werden dürfen.",
         "targetText": "Animale care pot fi vânate conform reglementărilor de vânătoare."
       },
       "examples": [
         {
-          "sourceText": "In dieser Saison sind nur bestimmte Tierarten jagbar.",
+          "sourceText": "In dieser Saison sind nur bestimmte Tierarten jagdbar.",
           "targetText": "În acest sezon, doar anumite specii de animale sunt vânabile."
         },
         {
-          "sourceText": "Der Hirsch ist jetzt jagbar.",
+          "sourceText": "Der Hirsch ist jetzt jagdbar.",
           "targetText": "Cerbul este acum vânabil."
         }
       ]
@@ -106,7 +106,7 @@
       "targetText": "Fauna vânabilă din această zonă este diversă."
     },
     {
-      "sourceText": "Welche Vögel sind hier jagbar?",
+      "sourceText": "Welche Vögel sind hier jagdbar?",
       "targetText": "Ce păsări sunt vânabile aici?"
     },
     {
@@ -114,11 +114,11 @@
       "targetText": "Lista speciilor vânabile este actualizată anual."
     },
     {
-      "sourceText": "Ein Tier gilt als jagbar, wenn es eine bestimmte Größe erreicht hat.",
+      "sourceText": "Ein Tier gilt als jagdbar, wenn es eine bestimmte Größe erreicht hat.",
       "targetText": "Un animal este considerat vânabil dacă a atins o anumită mărime."
     },
     {
-      "sourceText": "Nicht alle Tiere im Wald sind jagbar.",
+      "sourceText": "Nicht alle Tiere im Wald sind jagdbar.",
       "targetText": "Nu toate animalele din pădure sunt vânabile."
     }
   ],

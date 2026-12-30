@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "relevant",
-    "definition": "etwas überreichen oder abliefern",
+    "definition": "für eine Sache wichtig und bedeutsam",
     "pronunciation": "/ˈʁe.lɛ.vant/",
     "etymology": {
       "explanation": {
@@ -35,15 +35,14 @@
     "lang": "ro",
     "headword": "relevant",
     "definition": "important, semnificativ",
-    "pronunciation": "/re.le.vant/",
+    "pronunciation": "/re.leˈvant/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische Wort „relevant“ stammt aus dem lateinischen „relevans“ und bedeutet „bedeutsam“ oder „wichtig“. Ins Rumänische kam das Wort über das Französische, aus „relevant“.",
         "targetText": "Cuvântul românesc „relevant“ provine din latinescul „relevans“ și înseamnă „semnificativ“ sau „important“. Cuvântul a intrat în română pe filieră franceză, din „relevant”."
       },
       "source": "Etymological Dictionaries, Wiktionary"
-    },
-    "additional": "Wird vor allem in wissenschaftlichen und formellen Kontexten verwendet."
+    }
   },
   "senses": [
     {
@@ -54,8 +53,8 @@
       },
       "examples": [
         {
-          "sourceText": "Die Ergebnisse sind bedeutsam für die Forschung.",
-          "targetText": "Rezultatele sunt semnificative pentru cercetare."
+          "sourceText": "Die Ergebnisse sind relevant für die Forschung.",
+          "targetText": "Rezultatele sunt relevante pentru cercetare."
         }
       ]
     },
@@ -67,34 +66,34 @@
       },
       "examples": [
         {
-          "sourceText": "Diese Studie bietet wichtige Erkenntnisse.",
-          "targetText": "Acest studiu oferă cunoștințe importante."
+          "sourceText": "Diese Studie liefert relevante Erkenntnisse.",
+          "targetText": "Acest studiu oferă informații relevante."
         }
       ]
     }
   ],
   "relatedWords": [
     {
-      "sourceText": "ausliefern",
-      "targetText": "a livra"
+      "sourceText": "wichtig",
+      "targetText": "important"
     },
     {
-      "sourceText": "übergeben",
-      "targetText": "a transmite"
+      "sourceText": "Bedeutung",
+      "targetText": "importanță"
     },
     {
-      "sourceText": "versenden",
-      "targetText": "a trimite"
+      "sourceText": "Relevanz",
+      "targetText": "relevanță"
     },
     {
-      "sourceText": "zuschicken",
-      "targetText": "a trimite"
+      "sourceText": "entscheidend",
+      "targetText": "decisiv"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "empfangen",
-      "targetText": "a primi"
+      "sourceText": "irrelevant",
+      "targetText": "irelevant"
     }
   ],
   "examples": [
@@ -126,19 +125,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„relevant“ ist im Deutschen und Rumänischen gleich – das macht das Lernen besonders einfach!"
+      "text": "Formen: „relevant“, „relevantă“, „relevanți“, „relevante“."
     },
     {
       "lang": "de",
-      "text": "Das Wort erinnert an „relation“ – wichtige Verbindungen, die du nicht vergessen solltest."
-    },
-    {
-      "lang": "de",
-      "text": "Nutze das Wort in akademischen Kontexten, um die Bedeutung zu festigen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, relevante Informationen sind wie ein leuchtender Stern, der dir den Weg weist."
+      "text": "„Die Relevanz“ heißt „relevanța“, das Gegenteil von „relevant“ ist „irelevant“."
     }
   ],
   "media": {

@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Gehalt",
     "genus": "neuter",
-    "definition": "Das regelmäßige Einkommen, das jemand für seine Arbeit erhält; auch der Gehalt (Inhalt) von etwas.",
+    "definition": "Das regelmäßige Einkommen, das jemand für seine Arbeit erhält.",
     "pronunciation": "/ɡəˈhalt/",
     "etymology": {
       "explanation": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "salariu",
     "genus": "neuter",
-    "definition": "Suma regulată de bani pe care o primește cineva pentru munca sa; de asemenea, conținutul sau valoarea a ceva.",
+    "definition": "Suma de bani pe care o primește cineva regulat pentru munca sa.",
     "pronunciation": "/saˈlariu/",
     "etymology": {
       "explanation": {
@@ -61,7 +61,7 @@
     },
     {
       "sourceText": "Lohn",
-      "targetText": "câștig"
+      "targetText": "leafă"
     }
   ],
   "antonyms": [
@@ -72,16 +72,16 @@
   ],
   "examples": [
     {
-      "sourceText": "Der Gehalt wird monatlich überwiesen.",
+      "sourceText": "Das Gehalt wird monatlich überwiesen.",
       "targetText": "Salariul este virat lunar."
     },
     {
-      "sourceText": "Sie hat einen guten Gehalt in der Firma.",
+      "sourceText": "Sie hat ein gutes Gehalt in der Firma.",
       "targetText": "Ea are un salariu bun în companie."
     },
     {
-      "sourceText": "Der Gehalt an Nährstoffen ist hoch.",
-      "targetText": "Conținutul de nutrienți este ridicat."
+      "sourceText": "Sein Gehalt steigt jedes Jahr.",
+      "targetText": "Salariul lui crește în fiecare an."
     },
     {
       "sourceText": "Er erwartet eine Gehaltserhöhung.",
@@ -95,15 +95,7 @@
     },
     {
       "lang": "de",
-      "text": "Das Wort endet auf '-iu', typisch für viele rumänische Substantive, die aus lateinischen Wurzeln stammen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du bekommst Salz als Bezahlung – so kannst du dir 'salariu' als Lohn merken."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'Gehalt' mit 'halten' und 'salariu' mit 'sal' (Salz), um beide Wörter mit ihrem Ursprung und Bedeutung zu verknüpfen."
+      "text": "Sächlich: „un salariu“, „două salarii“. „leafă“ sagt man umgangssprachlich."
     }
   ],
   "media": {

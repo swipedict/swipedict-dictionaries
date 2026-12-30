@@ -4,7 +4,7 @@
   "part_of_speech": "verb",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:french",
     "topic:concepts-abstract",
     "register:neutral",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,13 +32,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a se angaja în discuție",
+    "headword": "a aborda",
     "definition": "A aborda în mod critic sau aprofundat o temă, o problemă sau o opinie.",
-    "pronunciation": "/a se aŋ.ɡaˈʒa ɨn disˈku.t͡si.e/",
+    "pronunciation": "/a a.borˈda/",
     "etymology": {
       "explanation": {
-        "sourceText": "Die rumänische Wendung „a se angaja în discuție“ stammt vom französischen Verb 'engager' ab, das ins Rumänische übernommen wurde, und vom lateinischen 'discutere', was 'auseinandernehmen' oder 'untersuchen' bedeutet.",
-        "targetText": "Expresia românească „a se angaja în discuție” provine din verbul francez 'engager', împrumutat în română, și din latinescul 'discutere', care înseamnă 'a despica' sau 'a examina'."
+        "sourceText": "„a aborda“ kommt vom französischen „aborder“ (angehen, ansprechen).",
+        "targetText": "„A aborda” provine din franțuzescul „aborder”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -64,40 +64,36 @@
   ],
   "antonyms": [
     {
-      "sourceText": "ignorieren",
-      "targetText": "a ignora"
+      "sourceText": "ausweichen",
+      "targetText": "a evita"
     }
   ],
   "examples": [
     {
       "sourceText": "Ich setze mich mit den neuen wissenschaftlichen Theorien auseinander.",
-      "targetText": "Mă angajez în discuție cu noile teorii științifice."
+      "targetText": "Abordez critic noile teorii științifice."
     },
     {
       "sourceText": "Sie musste sich intensiv mit dem Problem auseinandersetzen.",
-      "targetText": "A trebuit să se angajeze intens în discuție cu problema."
+      "targetText": "A trebuit să abordeze temeinic problema."
     },
     {
       "sourceText": "Wir sollten uns mit den verschiedenen Meinungen auseinandersetzen.",
-      "targetText": "Ar trebui să ne angajăm în discuție cu diferitele opinii."
+      "targetText": "Ar trebui să abordăm diferitele opinii."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'a se angaja' klingt ähnlich wie das englische 'engage', was 'sich engagieren' bedeutet – das hilft dir, die Bedeutung von 'sich auseinandersetzen' zu erinnern."
+      "text": "„A aborda o temă“ heißt „ein Thema angehen“. Anders als im Deutschen steht es ohne „sich“ und ohne „mit“."
     },
     {
       "lang": "de",
-      "text": "Das Wort 'discuție' im Rumänischen erinnert an 'Diskussion' im Deutschen – beide bedeuten Gespräch oder Debatte, was zum Sinn von 'auseinandersetzen' passt."
+      "text": "Präsens: „eu abordez, tu abordezi, el abordează“."
     },
     {
       "lang": "de",
-      "text": "Denk an eine Diskussion, bei der man sich wirklich 'engagiert' und tief mit dem Thema beschäftigt – genau das bedeutet 'sich auseinandersetzen'."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du setzt dich 'auseinander' mit einem Thema – also du teilst es in Teile und beschäftigst dich gründlich damit. So merkst du dir 'auseinandersetzen'."
+      "text": "„Abordare“ heißt „Herangehensweise“: „o abordare nouă“ (ein neuer Ansatz)."
     }
   ],
   "media": {

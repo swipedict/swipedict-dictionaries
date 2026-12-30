@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:latin",
     "topic:concepts-abstract",
     "register:neutral",
     "property:abstract"
@@ -12,28 +12,28 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-ms-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "data": {
-    "headword": "context",
-    "definition": "Legătura sau relația dintre diferite lucruri sau situații.",
-    "pronunciation": "/ˈkontekst/",
+    "headword": "legătură",
+    "definition": "Relația dintre lucruri, fapte sau idei care țin unele de altele.",
+    "pronunciation": "/le.ɡəˈtu.rə/",
     "etymology": {
-      "text": "Cuvântul românesc „context“ provine din latină, din „contextus“, care înseamnă „îmbinare“ sau „legătură“, derivat din „contexere“ („a țese împreună“). Cuvântul a intrat în română pe filieră franceză, din „contexte”.",
+      "text": "„Legătură” provine din latinescul „ligatura”.",
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "genus": "neuter"
+    "genus": "feminine"
   },
   "examples": [
     {
-      "text": "Contextul dintre cauză și efect este clar."
+      "text": "Legătura dintre cauză și efect este clară."
     },
     {
-      "text": "Fără contextul corect, nu înțelegi textul."
+      "text": "Între cele două cazuri nu există nicio legătură."
     },
     {
-      "text": "Privit în context istoric, evenimentul este semnificativ."
+      "text": "În legătură cu accidentul, poliția caută martori."
     },
     {
       "text": "Legătura dintre date a fost analizată."
@@ -44,13 +44,13 @@
       "text": "relație"
     },
     {
-      "text": "mediu"
+      "text": "context"
     },
     {
-      "text": "legătură"
+      "text": "a lega"
     },
     {
-      "text": "fără context"
+      "text": "incoerent"
     }
   ]
 }

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,14 +33,14 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "cotizație",
+    "headword": "contribuție",
     "genus": "feminine",
     "definition": "O plată regulată făcută pentru a finanța o asigurare sau un fond comun.",
-    "pronunciation": "/kot͡siˈat͡si.e/",
+    "pronunciation": "/kon.triˈbu.t͡si.e/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „cotizație“ stammt vom französischen 'cotisation' ab, das wiederum vom italienischen 'cotizzare' kommt, was 'bewerten' oder 'festsetzen' bedeutet.",
-        "targetText": "Cuvântul românesc „cotizație” provine din franceza 'cotisation', care la rândul său vine din italiana 'cotizzare', însemnând 'a evalua' sau 'a stabili'."
+        "sourceText": "„contribuție“ kommt vom französischen „contribution“ und lateinischen „contributio“.",
+        "targetText": "„Contribuție” provine din franțuzescul „contribution” și latinescul „contributio”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -49,7 +49,7 @@
   "relatedWords": [
     {
       "sourceText": "Beitragspflicht",
-      "targetText": "obligație de cotizare"
+      "targetText": "obligație de plată"
     },
     {
       "sourceText": "Mitgliedsbeitrag",
@@ -68,37 +68,33 @@
   "examples": [
     {
       "sourceText": "Der Versicherungsbeitrag muss monatlich bezahlt werden.",
-      "targetText": "Cotizația de asigurare trebuie plătită lunar."
+      "targetText": "Contribuția la asigurare trebuie plătită lunar."
     },
     {
       "sourceText": "Viele Menschen zahlen regelmäßig ihren Beitrag zur Rentenversicherung.",
-      "targetText": "Mulți oameni plătesc regulat cotizația la asigurarea de pensii."
+      "targetText": "Mulți oameni plătesc regulat contribuția la asigurarea de pensii."
     },
     {
       "sourceText": "Der Beitrag ist notwendig, um den Versicherungsschutz zu gewährleisten.",
-      "targetText": "Cotizația este necesară pentru a asigura protecția asigurării."
+      "targetText": "Contribuția este necesară pentru a avea protecția asigurării."
     },
     {
       "sourceText": "Ohne Beitrag gibt es keinen Versicherungsschutz.",
-      "targetText": "Fără cotizație nu există protecție asigurativă."
+      "targetText": "Fără contribuție nu există protecție prin asigurare."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Beitrag heißt auf Rumänisch ‚cotizație‘ – denk an das regelmäßige Zahlen für eine Gemeinschaft."
+      "text": "Mehrzahl: „contribuții“. Der Mitgliedsbeitrag im Verein heißt dagegen „cotizație“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische Wort „cotizație“ klingt ähnlich wie das französische „cotisation“ – beide bedeuten Beitrag oder Zahlung."
+      "text": "„Contribuție“ heißt auch Beitrag im Sinn von Mitwirkung: „contribuția ta la proiect“ (dein Beitrag zum Projekt)."
     },
     {
       "lang": "de",
-      "text": "Das Wort kommt aus dem Französischen und Italienischen, was typisch für viele Fachbegriffe im Bereich Arbeit und Versicherung ist."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du zahlst eine ‚Quote‘ (ähnlich wie ‚coti-‘) für deine Versicherung – so merkst du dir ‚cotizație‘."
+      "text": "Bei privaten Versicherungen sagt man eher „primă de asigurare“ (Versicherungsprämie)."
     }
   ],
   "media": {

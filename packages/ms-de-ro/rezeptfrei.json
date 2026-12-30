@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:greek",
     "topic:body-health",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "rezeptfrei",
-    "definition": "Ein Medikament, das ohne ärztliches Rezept gekauft werden kann.",
+    "definition": "Ohne ärztliches Rezept erhältlich.",
     "pronunciation": "/ˈʁɛt͡sɛptˌfʁaɪ̯/",
     "etymology": {
       "explanation": {
@@ -32,17 +32,16 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "fără prescripție",
-    "definition": "Un medicament care poate fi cumpărat fără o rețetă medicală.",
-    "pronunciation": "/ˈfə.rə presˈkrip.t͡si.e/",
+    "headword": "fără rețetă",
+    "definition": "Care poate fi cumpărat fără prescripția unui medic.",
+    "pronunciation": "/ˈfə.rə reˈt͡se.tə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „fără prescripție“ besteht aus 'fără' (ohne) und 'prescripție', das vom lateinischen 'praescriptio' stammt, was 'Vorschrift' oder 'Anordnung' bedeutet.",
-        "targetText": "Expresia românească „fără prescripție” este formată din 'fără' (fără) și 'prescripție', care provine din latină, din 'praescriptio', însemnând 'prescripție' sau 'ordonanță'."
+        "sourceText": "„rețetă“ kommt vom neugriechischen „reséta“, verwandt mit italienisch „ricetta“ und deutsch „Rezept“.",
+        "targetText": "„Rețetă” provine din neogrecescul „reséta”, înrudit cu italianul „ricetta”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "Diese Phrase wird häufig im medizinischen Kontext verwendet, um Medikamente zu beschreiben, die ohne Rezept erhältlich sind."
+    }
   },
   "senses": [],
   "relatedWords": [
@@ -60,49 +59,45 @@
     },
     {
       "sourceText": "verschreibungspflichtig",
-      "targetText": "cu prescripție"
+      "targetText": "cu prescripție medicală"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "verschreibungspflichtig",
-      "targetText": "cu prescripție"
+      "sourceText": "rezeptpflichtig",
+      "targetText": "cu prescripție medicală"
     }
   ],
   "examples": [
     {
       "sourceText": "Dieses Medikament ist rezeptfrei erhältlich.",
-      "targetText": "Acest medicament este disponibil fără prescripție."
+      "targetText": "Acest medicament este disponibil fără rețetă."
     },
     {
       "sourceText": "Viele Schmerzmittel sind rezeptfrei in der Apotheke zu kaufen.",
-      "targetText": "Multe analgezice pot fi cumpărate fără prescripție la farmacie."
+      "targetText": "Multe analgezice pot fi cumpărate fără rețetă la farmacie."
     },
     {
       "sourceText": "Rezeptfreie Medikamente können ohne Arztbesuch gekauft werden.",
-      "targetText": "Medicamentele fără prescripție pot fi cumpărate fără vizita la medic."
+      "targetText": "Medicamentele fără rețetă pot fi cumpărate fără vizită la medic."
     },
     {
       "sourceText": "Bitte beachten Sie, dass nicht alle Medikamente rezeptfrei sind.",
-      "targetText": "Vă rugăm să rețineți că nu toate medicamentele sunt fără prescripție."
+      "targetText": "Vă rugăm să rețineți că nu toate medicamentele se eliberează fără rețetă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort 'prescripție' kommt vom Lateinischen 'praescriptio', ähnlich wie das deutsche 'Vorschrift' – so kannst du die Bedeutung leichter merken."
+      "text": "„Fără“ heißt „ohne“, „rețetă“ ist das Rezept – beim Arzt und in der Küche."
     },
     {
       "lang": "de",
-      "text": "Merke dir 'fără prescripție' als 'ohne Vorschrift', denn 'fără' bedeutet 'ohne' und 'prescripție' klingt ähnlich wie das deutsche 'Preskription'."
+      "text": "In der Apotheke fragst du: „Se dă fără rețetă?“ (Gibt es das rezeptfrei?)"
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du gehst in die 'farmacie' und bekommst ein Medikament 'fără prescripție' – also ohne Rezept, ganz frei."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'rezeptfrei' mit 'fără prescripție' durch die Gemeinsamkeit der lateinischen Wurzeln und die Bedeutung 'ohne Rezept'."
+      "text": "Das Gegenteil ist „cu rețetă“ oder „cu prescripție medicală“."
     }
   ],
   "media": {

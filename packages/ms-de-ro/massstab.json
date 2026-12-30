@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Maßstab",
     "genus": "masculine",
-    "definition": "Ein Gerät oder eine Referenz, mit der man Größen, Entfernungen oder Verhältnisse misst oder vergleicht.",
+    "definition": "Das Verhältnis zwischen den Größen auf einer Karte, einem Plan oder Modell und der Wirklichkeit.",
     "pronunciation": "/ˈmasˌʃtaːp/",
     "etymology": {
       "explanation": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "scară",
     "genus": "feminine",
-    "definition": "Un instrument sau o referință folosită pentru a măsura dimensiuni, distanțe sau proporții.",
+    "definition": "Raportul dintre dimensiunile de pe o hartă, un plan sau o machetă și cele reale.",
     "pronunciation": "/ˈska.rə/",
     "etymology": {
       "explanation": {
@@ -76,16 +76,16 @@
       "targetText": "Scara de pe hartă indică distanța."
     },
     {
-      "sourceText": "Wir brauchen einen Maßstab, um die Größe zu bestimmen.",
-      "targetText": "Avem nevoie de o scară pentru a determina dimensiunea."
+      "sourceText": "Wir brauchen den Maßstab, um die wirkliche Größe zu bestimmen.",
+      "targetText": "Avem nevoie de scară pentru a determina dimensiunea reală."
     },
     {
-      "sourceText": "Der Maßstab für Erfolg ist oft subjektiv.",
-      "targetText": "Scara succesului este adesea subiectivă."
+      "sourceText": "Das Modell ist im Maßstab 1:50 gebaut.",
+      "targetText": "Macheta este construită la scara 1:50."
     },
     {
-      "sourceText": "Der Architekt benutzte einen Maßstab, um die Pläne zu zeichnen.",
-      "targetText": "Arhitectul a folosit o scară pentru a desena planurile."
+      "sourceText": "Der Architekt zeichnete den Plan im Maßstab 1:100.",
+      "targetText": "Arhitectul a desenat planul la scara 1:100."
     }
   ],
   "learningTips": [
@@ -99,11 +99,7 @@
     },
     {
       "lang": "de",
-      "text": "Denke an eine 'Leiter' (scară), die Stufen hat – so kannst du dir vorstellen, wie 'scară' als Maßstab verschiedene Stufen oder Größen anzeigt."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du misst etwas mit einer Leiter (scară), die dir hilft, die Höhe oder Größe zu bestimmen – so merkst du dir die Bedeutung."
+      "text": "„Scară“ heißt auch Treppe und Leiter. Beim Maßstab sagt man „la scara 1:100“."
     }
   ],
   "media": {

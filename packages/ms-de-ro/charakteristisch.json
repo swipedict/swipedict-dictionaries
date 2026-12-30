@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,7 +34,6 @@
   "target": {
     "lang": "ro",
     "headword": "caracteristic",
-    "genus": "neuter",
     "definition": "specific sau definitor pentru ceva",
     "pronunciation": "/kaɾakteˈɾistik/",
     "etymology": {
@@ -46,34 +45,7 @@
     },
     "additional": ""
   },
-  "senses": [
-    {
-      "gloss": "Eigenschaft",
-      "explanation": {
-        "sourceText": "'Calitate' wird oft in der Beschreibung von Eigenschaften verwendet.",
-        "targetText": "„Calitate“ este folosit pentru a descrie proprietăți."
-      },
-      "examples": [
-        {
-          "sourceText": "Eine wichtige Eigenschaft von guten Schülern ist die Disziplin.",
-          "targetText": "O calitate importantă a elevilor buni este disciplina."
-        }
-      ]
-    },
-    {
-      "gloss": "Merkmal",
-      "explanation": {
-        "sourceText": "In Rumänien bezieht sich 'trăsătură' auch auf spezifische Merkmale.",
-        "targetText": "În română, „trăsătură“ desemnează un semn distinctiv."
-      },
-      "examples": [
-        {
-          "sourceText": "Ein großes Merkmal der Kultur sind die Bräuche.",
-          "targetText": "O trăsătură mare a culturii sunt obiceiurile."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Besonderheit",
@@ -127,19 +99,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an „charakteristische“ Eigenschaften als die „Signale“, die etwas besonders machen."
+      "text": "„Caracteristic“ ist mit „caracter“ (Charakter) verwandt. Weiblich „caracteristică“, Mehrzahl „caracteristici“."
     },
     {
       "lang": "de",
-      "text": "Stelle dir vor, wie charakteristische Klänge in der Musik dir helfen, das Wort zu behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Um „charakteristisch“ zu merken, denke an die typischen Merkmale von Tieren oder Menschen, die sie einzigartig machen!"
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „caracteristic“ mit deinem eigenen Charakter – was macht dich charakteristisch?"
+      "text": "„Caracteristic pentru“ heißt „typisch für“: „caracteristic pentru regiune“."
     }
   ],
   "media": {

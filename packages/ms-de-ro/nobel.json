@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -37,7 +37,7 @@
     "headword": "nobil",
     "genus": "masculine",
     "definition": "de origine distinsă, cu calități onorabile",
-    "pronunciation": "/nobil/",
+    "pronunciation": "/ˈno.bil/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische „nobil“ stammt vom lateinischen „nobilis“ und bezeichnet eine Person von edler Herkunft oder Charakter.",
@@ -48,19 +48,6 @@
     "additional": "Wird oft in Literatur und historischen Kontexten verwendet."
   },
   "senses": [
-    {
-      "gloss": "Nobelpreis",
-      "explanation": {
-        "sourceText": "Bezieht sich auf den Nobelpreis für besondere Leistungen.",
-        "targetText": "Se referă la premiul Nobel pentru realizări deosebite."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Nobelpreis wird jährlich verliehen.",
-          "targetText": "Premiul Nobel este acordat anual."
-        }
-      ]
-    },
     {
       "gloss": "noble Person",
       "explanation": {
@@ -133,8 +120,8 @@
   ],
   "examples": [
     {
-      "sourceText": "Er erhielt den Nobelpreis für seinen Beitrag zur Wissenschaft.",
-      "targetText": "El a primit premiul Nobel pentru contribuția sa în domeniul științei."
+      "sourceText": "Er hat sich sehr nobel verhalten.",
+      "targetText": "El s-a purtat într-un mod foarte nobil."
     },
     {
       "sourceText": "Die noblen Gesten sind oft unbezahlbar.",
@@ -153,8 +140,8 @@
       "targetText": "Ea și-a condus afacerile într-un mod foarte nobil."
     },
     {
-      "sourceText": "Noblesse oblige ist das Motto der Art von Verantwortungsbewusstsein.",
-      "targetText": "Nobilitate obligă este motto-ul unui anumit tip de conștiință socială."
+      "sourceText": "„Adel verpflichtet“ ist das Motto eines bestimmten Verantwortungsgefühls.",
+      "targetText": "„Noblețea obligă” este deviza unui anumit simț al răspunderii."
     }
   ],
   "learningTips": [
@@ -164,15 +151,11 @@
     },
     {
       "lang": "de",
-      "text": "Das „-l“ am Ende von „nobil“ erinnert an Eleganz und Stil, ähnlich wie bei einem Edelmann."
+      "text": "Als Nomen heißt „un nobil“ ein Adliger. Der Adel ist „nobilimea“, der Edelmut „noblețea“."
     },
     {
       "lang": "de",
-      "text": "Stell dir einen „nobilen“ Ritter vor, der das Königreich rettet – so merkst du dir das Wort leicht."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „nobil“ mit dem Bild eines vornehmen Menschen, der höflich und ehrenhaft ist."
+      "text": "Betont wird vorn: NO-bil."
     }
   ],
   "media": {

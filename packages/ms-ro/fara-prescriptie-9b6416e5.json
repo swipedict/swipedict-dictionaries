@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:greek",
     "topic:body-health",
     "register:neutral",
     "property:quality"
@@ -12,30 +12,30 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-ms-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "data": {
-    "headword": "fără prescripție",
-    "definition": "Un medicament care poate fi cumpărat fără o rețetă medicală.",
-    "pronunciation": "/ˈfə.rə presˈkrip.t͡si.e/",
+    "headword": "fără rețetă",
+    "definition": "Care poate fi cumpărat fără prescripția unui medic.",
+    "pronunciation": "/ˈfə.rə reˈt͡se.tə/",
     "etymology": {
-      "text": "Expresia românească „fără prescripție” este formată din 'fără' (fără) și 'prescripție', care provine din latină, din 'praescriptio', însemnând 'prescripție' sau 'ordonanță'.",
+      "text": "„Rețetă” provine din neogrecescul „reséta”, înrudit cu italianul „ricetta”.",
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
   },
   "examples": [
     {
-      "text": "Acest medicament este disponibil fără prescripție."
+      "text": "Acest medicament este disponibil fără rețetă."
     },
     {
-      "text": "Multe analgezice pot fi cumpărate fără prescripție la farmacie."
+      "text": "Multe analgezice pot fi cumpărate fără rețetă la farmacie."
     },
     {
-      "text": "Medicamentele fără prescripție pot fi cumpărate fără vizita la medic."
+      "text": "Medicamentele fără rețetă pot fi cumpărate fără vizită la medic."
     },
     {
-      "text": "Vă rugăm să rețineți că nu toate medicamentele sunt fără prescripție."
+      "text": "Vă rugăm să rețineți că nu toate medicamentele se eliberează fără rețetă."
     }
   ],
   "relatedWords": [
@@ -49,7 +49,7 @@
       "text": "rețetă"
     },
     {
-      "text": "cu prescripție"
+      "text": "cu prescripție medicală"
     }
   ]
 }

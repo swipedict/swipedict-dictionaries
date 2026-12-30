@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:c1",
-    "etymology:latin",
+    "etymology:french",
     "topic:body-health",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "rezeptpflichtig",
-    "definition": "Ein Medikament oder Produkt, das nur mit einem ärztlichen Rezept erhältlich ist.",
+    "definition": "Nur mit einem ärztlichen Rezept erhältlich.",
     "pronunciation": "/ʁɛˈt͡sɛptˌpflɪçtɪç/",
     "etymology": {
       "explanation": {
@@ -32,17 +32,16 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "care necesită prescripție medicală",
-    "definition": "Un medicament sau produs care poate fi obținut doar cu o rețetă medicală.",
-    "pronunciation": "/ˈka.re ne.t͡ʃeˈsi.tə presˈkrip.t͡si.e me.diˈka.lə/",
+    "headword": "cu prescripție medicală",
+    "definition": "Care se eliberează doar pe baza unei rețete de la medic.",
+    "pronunciation": "/ku presˈkrip.t͡si.e me.diˈka.lə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Die rumänische Entsprechung ist eine zusammengesetzte Phrase, wobei 'prescripție' vom lateinischen 'praescriptio' stammt, was 'Vorschrift' oder 'Anordnung' bedeutet.",
-        "targetText": "Echivalentul românesc este o expresie compusă, unde 'prescripție' provine din latină 'praescriptio', însemnând 'prescripție' sau 'ordonanță'."
+        "sourceText": "„prescripție“ kommt vom französischen „prescription“ (Verordnung).",
+        "targetText": "„Prescripție” provine din franțuzescul „prescription”."
       },
       "source": "Dicționare etimologice, Analize lingvistice"
-    },
-    "additional": "Diese Phrase wird im medizinischen Kontext verwendet, um Medikamente zu kennzeichnen, die nur auf ärztliche Verordnung erhältlich sind."
+    }
   },
   "senses": [],
   "relatedWords": [
@@ -59,50 +58,46 @@
       "targetText": "rețetă"
     },
     {
-      "sourceText": "verschreibungspflichtig",
-      "targetText": "care necesită prescripție medicală"
+      "sourceText": "verschreiben",
+      "targetText": "a prescrie"
     }
   ],
   "antonyms": [
     {
       "sourceText": "rezeptfrei",
-      "targetText": "fără prescripție medicală"
+      "targetText": "fără rețetă"
     }
   ],
   "examples": [
     {
-      "sourceText": "Dieses Medikament ist rezeptpflichtig und darf nur mit einem ärztlichen Rezept gekauft werden.",
-      "targetText": "Acest medicament este care necesită prescripție medicală și poate fi cumpărat doar cu o rețetă de la medic."
+      "sourceText": "Dieses Medikament ist rezeptpflichtig.",
+      "targetText": "Acest medicament se eliberează numai cu prescripție medicală."
     },
     {
       "sourceText": "Viele Schmerzmittel sind rezeptpflichtig, um Missbrauch zu verhindern.",
-      "targetText": "Multe analgezice sunt care necesită prescripție medicală pentru a preveni abuzul."
+      "targetText": "Multe analgezice se eliberează doar cu prescripție medicală, pentru a preveni abuzul."
     },
     {
       "sourceText": "Rezeptpflichtige Medikamente sind in der Apotheke hinter dem Tresen erhältlich.",
-      "targetText": "Medicamentele care necesită prescripție medicală se găsesc în farmacie, în spatele tejghelei."
+      "targetText": "Medicamentele cu prescripție medicală se găsesc în farmacie, în spatele tejghelei."
     },
     {
       "sourceText": "Der Arzt stellte ein Rezept für ein rezeptpflichtiges Antibiotikum aus.",
-      "targetText": "Doctorul a emis o rețetă pentru un antibiotic care necesită prescripție medicală."
+      "targetText": "Doctorul a emis o rețetă pentru un antibiotic care se eliberează cu prescripție medicală."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort 'pflichtig' erinnert an 'Pflicht' – etwas, das verpflichtend ist. 'Rezeptpflichtig' bedeutet also 'mit Rezept-Pflicht'."
+      "text": "„Se eliberează numai cu prescripție“ steht auf der Packung: „wird nur auf Rezept abgegeben“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'prescripție' klingt ähnlich wie das deutsche 'Präskript' (Vorschrift), was dir hilft, die Bedeutung zu verankern."
+      "text": "Im Alltag sagt man auch „cu rețetă“; das Gegenteil ist „fără rețetă“ (rezeptfrei)."
     },
     {
       "lang": "de",
-      "text": "Denke an das lateinische Wort 'praescriptio' für 'Vorschrift', das im rumänischen 'prescripție' steckt – so merkst du dir die Bedeutung von 'rezeptpflichtig'."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, ein Medikament hat eine 'Pflicht', ein Rezept zu haben – so verbindest du 'rezeptpflichtig' mit 'care necesită prescripție medicală'."
+      "text": "„Cu“ heißt „mit“, „prescripție“ ist die ärztliche Verordnung."
     }
   ],
   "media": {

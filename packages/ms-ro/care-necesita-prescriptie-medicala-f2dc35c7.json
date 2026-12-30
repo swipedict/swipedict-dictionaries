@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:c1",
-    "etymology:latin",
+    "etymology:french",
     "topic:body-health",
     "register:neutral",
     "property:quality"
@@ -12,30 +12,30 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-ms-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "data": {
-    "headword": "care necesită prescripție medicală",
-    "definition": "Un medicament sau produs care poate fi obținut doar cu o rețetă medicală.",
-    "pronunciation": "/ˈka.re ne.t͡ʃeˈsi.tə presˈkrip.t͡si.e me.diˈka.lə/",
+    "headword": "cu prescripție medicală",
+    "definition": "Care se eliberează doar pe baza unei rețete de la medic.",
+    "pronunciation": "/ku presˈkrip.t͡si.e me.diˈka.lə/",
     "etymology": {
-      "text": "Echivalentul românesc este o expresie compusă, unde 'prescripție' provine din latină 'praescriptio', însemnând 'prescripție' sau 'ordonanță'.",
+      "text": "„Prescripție” provine din franțuzescul „prescription”.",
       "source": "Dicționare etimologice, Analize lingvistice"
     }
   },
   "examples": [
     {
-      "text": "Acest medicament este care necesită prescripție medicală și poate fi cumpărat doar cu o rețetă de la medic."
+      "text": "Acest medicament se eliberează numai cu prescripție medicală."
     },
     {
-      "text": "Multe analgezice sunt care necesită prescripție medicală pentru a preveni abuzul."
+      "text": "Multe analgezice se eliberează doar cu prescripție medicală, pentru a preveni abuzul."
     },
     {
-      "text": "Medicamentele care necesită prescripție medicală se găsesc în farmacie, în spatele tejghelei."
+      "text": "Medicamentele cu prescripție medicală se găsesc în farmacie, în spatele tejghelei."
     },
     {
-      "text": "Doctorul a emis o rețetă pentru un antibiotic care necesită prescripție medicală."
+      "text": "Doctorul a emis o rețetă pentru un antibiotic care se eliberează cu prescripție medicală."
     }
   ],
   "relatedWords": [
@@ -49,7 +49,7 @@
       "text": "rețetă"
     },
     {
-      "text": "care necesită prescripție medicală"
+      "text": "a prescrie"
     }
   ]
 }

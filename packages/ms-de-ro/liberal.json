@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "liberal",
-    "definition": "eine politische oder wirtschaftliche Richtung, die Freiheit und individuelle Rechte betont",
+    "definition": "auf Freiheit und individuelle Rechte ausgerichtet, in Politik oder Wirtschaft",
     "pronunciation": "/lɪˈbɛʁal/",
     "etymology": {
       "explanation": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "liberal",
     "genus": "masculine",
-    "definition": "o direcție politică sau economică care subliniază libertatea și drepturile individuale",
+    "definition": "care susține libertatea și drepturile individuale în politică sau economie",
     "pronunciation": "/li.beˈral/",
     "etymology": {
       "explanation": {
@@ -46,47 +46,7 @@
     },
     "additional": "In Rumänien oft mit wirtschaftlichen Reformen verbunden."
   },
-  "senses": [
-    {
-      "gloss": "Freiheit",
-      "explanation": {
-        "sourceText": "Wird verwendet, um Ideen über Freiheit auszudrücken.",
-        "targetText": "Folosit pentru a exprima idei despre libertate."
-      },
-      "examples": [
-        {
-          "sourceText": "Freiheit ist das höchste Gut.",
-          "targetText": "Libertatea este cel mai înalt bun."
-        }
-      ]
-    },
-    {
-      "gloss": "Marktwirtschaft",
-      "explanation": {
-        "sourceText": "Bezieht sich auf wirtschaftliche Ideale liberaler Ansätze.",
-        "targetText": "Se referă la idealurile economice ale liberalismului."
-      },
-      "examples": [
-        {
-          "sourceText": "Eine Marktwirtschaft fördert Innovation.",
-          "targetText": "O economie de piață promovează inovația."
-        }
-      ]
-    },
-    {
-      "gloss": "Rechte",
-      "explanation": {
-        "sourceText": "Betont die Rechte jedes Individuums innerhalb eines liberalen Systems.",
-        "targetText": "Subliniază drepturile fiecărui individ într-un sistem liberal."
-      },
-      "examples": [
-        {
-          "sourceText": "Jeder Mensch hat Rechte, die gewahrt werden müssen.",
-          "targetText": "Fiecare om are drepturi care trebuie protejate."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Demokratie",
@@ -98,7 +58,7 @@
     },
     {
       "sourceText": "Marktwirtschaft",
-      "targetText": "economia de piață"
+      "targetText": "economie de piață"
     },
     {
       "sourceText": "Rechte",
@@ -121,8 +81,8 @@
       "targetText": "Politica liberală promovează egalitatea de șanse pentru toți cetățenii."
     },
     {
-      "sourceText": "Er ist ein liberaler Denker und strebt nach Progressivität.",
-      "targetText": "El este un gânditor liberal și tinde spre progresivitate."
+      "sourceText": "Er ist ein liberaler Denker und setzt auf Fortschritt.",
+      "targetText": "El este un gânditor liberal și pune accent pe progres."
     },
     {
       "sourceText": "Libertäres Denken ist oft eng mit liberalen Werten verknüpft.",
@@ -144,11 +104,7 @@
     },
     {
       "lang": "de",
-      "text": "Stell dir ein offenes Tor vor, das viele Möglichkeiten bietet – so kannst du dir „liberal“ merken."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „liberal“ mit dem Bild eines Vogels, der frei in den Himmel fliegt."
+      "text": "Formen: „liberal, liberală, liberali, liberale“. Betont wird hinten: li-be-RAL."
     }
   ],
   "media": {

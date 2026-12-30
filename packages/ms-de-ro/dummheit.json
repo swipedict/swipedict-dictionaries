@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:abstract"
@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Dummheit",
     "genus": "feminine",
-    "definition": "dumm oder unwissend sein; Mangel an Intelligenz oder Verstand",
+    "definition": "Mangel an Verstand; auch eine unkluge Handlung.",
     "pronunciation": "/ˈdʊm.haɪt/",
     "etymology": {
       "explanation": {
@@ -34,22 +34,21 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "idioțenie",
+    "headword": "prostie",
     "genus": "feminine",
-    "definition": "a fi prost sau lipsit de cunoștințe; lipsă de inteligență sau bun simț",
-    "pronunciation": "/idjoˈtsenɪe/",
+    "definition": "Lipsă de inteligență sau de bun-simț; și o faptă necugetată.",
+    "pronunciation": "/prosˈti.e/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „idioțenie“ stammt ursprünglich von „idioț“, was „Dummkopf“ bedeutet und ist eine abwertende Bezeichnung, die oft verwendet wird. Ins Rumänische kam das Wort über das Französische, aus „idiot“.",
-        "targetText": "Cuvântul românesc „idioțenie“ derivă din „idioț“ (idiot), cu origini în latină și greacă, și desemnează un comportament prost sau lipsit de înțelepciune. Cuvântul a intrat în română pe filieră franceză, din „idiot”."
+        "sourceText": "„prostie“ ist im Rumänischen aus „prost“ (dumm) und der Endung „-ie“ gebildet.",
+        "targetText": "„Prostie” este format în română din „prost” și sufixul „-ie”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "Es kann humorvoll verwendet werden, um eine unkluge Entscheidung zu beschreiben."
+    }
   },
   "senses": [
     {
-      "gloss": "Dummheit (emotionaler Zustand)",
+      "gloss": "Dummheit (unkluges Handeln)",
       "explanation": {
         "sourceText": "Bedeutet, dass jemand unklug handelt.",
         "targetText": "Înseamnă că cineva acționează fără înțelepciune."
@@ -57,20 +56,7 @@
       "examples": [
         {
           "sourceText": "Seine Dummheit hat ihn in Schwierigkeiten gebracht.",
-          "targetText": "Idioțenia lui l-a băgat în bucluc."
-        }
-      ]
-    },
-    {
-      "gloss": "Unwissenheit",
-      "explanation": {
-        "sourceText": "Das Fehlen von Wissen oder Information.",
-        "targetText": "Lipsa de cunoștințe sau informații."
-      },
-      "examples": [
-        {
-          "sourceText": "Er handelt aus Unwissenheit.",
-          "targetText": "El acționează din ignoranță."
+          "targetText": "Prostia lui l-a băgat în bucluc."
         }
       ]
     }
@@ -81,7 +67,7 @@
       "targetText": "prost"
     },
     {
-      "sourceText": "Intelligent",
+      "sourceText": "intelligent",
       "targetText": "inteligent"
     },
     {
@@ -102,45 +88,41 @@
   "examples": [
     {
       "sourceText": "Seine Dummheit hat ihn in Schwierigkeiten gebracht.",
-      "targetText": "Idioțenia lui l-a băgat în bucluc."
+      "targetText": "Prostia lui l-a băgat în bucluc."
     },
     {
       "sourceText": "Wir erwarten keine Dummheit von klugen Menschen.",
-      "targetText": "Nu ne așteptăm la idioțenie de la oameni inteligenți."
+      "targetText": "Nu ne așteptăm la prostii din partea oamenilor inteligenți."
     },
     {
       "sourceText": "Es ist dumm, wichtige Entscheidungen ohne Nachdenken zu treffen.",
-      "targetText": "E idiot să iei decizii importante fără să te gândești."
+      "targetText": "E o prostie să iei decizii importante fără să te gândești."
     },
     {
       "sourceText": "Dummheit kann teuer sein.",
-      "targetText": "Idioțenia poate fi costisitoare."
+      "targetText": "Prostia poate fi costisitoare."
     },
     {
       "sourceText": "Er hat eine Dummheit begangen, die er bereut.",
-      "targetText": "A făcut o idioțenie pe care o regretă."
+      "targetText": "A făcut o prostie pe care o regretă."
     },
     {
       "sourceText": "Dummheit ist kein Grund zur Schande.",
-      "targetText": "Idioțenia nu este un motiv de rușine."
+      "targetText": "Prostia nu este un motiv de rușine."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Idioțenie“ klingt ähnlich wie „Idiot“ – stelle dir einen lustigen Dummkopf vor, der eine dumme Tat macht!"
+      "text": "„Prostie“ kommt von „prost“ (dumm). „A face o prostie“ heißt „eine Dummheit machen“."
     },
     {
       "lang": "de",
-      "text": "Das Wort klingt witzig und hilft dir, dich an Momente zu erinnern, in denen jemand „dumm“ gehandelt hat."
+      "text": "„Ce prostie!“ heißt „So ein Unsinn!“. Die Mehrzahl „prostii“ heißt auch „Blödsinn“."
     },
     {
       "lang": "de",
-      "text": "Denke daran, dass „idioț“ und „idiot“ gemeinsame Wurzeln haben – so merkst du dir die Bedeutung leicht."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „idioțenie“ mit humorvollen Situationen, in denen jemand etwas Unüberlegtes tut."
+      "text": "Viel derber ist „idioțenie“ (Idiotie)."
     }
   ],
   "media": {

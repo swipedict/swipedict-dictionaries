@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:french",
     "topic:home-living",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,18 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "centrală termică pe ulei",
+    "headword": "centrală termică pe motorină",
     "genus": "feminine",
-    "definition": "Un sistem de încălzire care folosește ulei ca combustibil pentru a încălzi încăperile.",
-    "pronunciation": "/t͡ʃenˈtra.lə ˈter.mi.kə pe uˈlej/",
+    "definition": "Un sistem de încălzire care folosește motorină drept combustibil pentru a încălzi încăperile.",
+    "pronunciation": "/t͡ʃenˈtra.lə ˈter.mi.kə pe mo.toˈri.nə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „centrală termică pe ulei“ besteht aus 'centrală' (von lateinisch 'centralis'), 'termică' (von lateinisch 'thermicus') und 'ulei' (vom lateinischen 'oleum'), was die Herkunft aller Bestandteile aus dem Lateinischen zeigt.",
-        "targetText": "Expresia românească „centrală termică pe ulei“ este formată din „centrală“ (din latinul 'centralis'), „termică“ (din latinul 'thermicus') și „ulei“ (din latinul 'oleum'), reflectând originea latină a tuturor componentelor."
+        "sourceText": "„centrală“ und „termică“ kommen aus dem Französischen, „motorină“ vom deutschen „Motorin“.",
+        "targetText": "„Centrală” și „termică” vin din franceză, iar „motorină” din germanul „Motorin”."
       },
       "source": "Dicționare etimologice românești"
     },
-    "additional": "Wörtliche Übersetzung: ‚thermische Zentrale auf Öl‘; gebräuchlich für Ölheizungen in Wohngebäuden."
+    "additional": "Heizöl ist in Rumänien meist „motorină“, also dasselbe Wort wie für Diesel."
   },
   "senses": [],
   "relatedWords": [
@@ -61,27 +61,27 @@
       "targetText": "încălzire"
     },
     {
-      "sourceText": "Öl",
-      "targetText": "ulei"
+      "sourceText": "Heizöl",
+      "targetText": "motorină"
     }
   ],
   "antonyms": [],
   "examples": [
     {
       "sourceText": "Die Ölheizung sorgt für warme Räume im Winter.",
-      "targetText": "Centrală termică pe ulei asigură încălzirea încăperilor iarna."
+      "targetText": "Centrala termică pe motorină asigură încălzirea încăperilor iarna."
     },
     {
       "sourceText": "Wir haben die Ölheizung letztes Jahr erneuert.",
-      "targetText": "Am înlocuit centrala termică pe ulei anul trecut."
+      "targetText": "Am înlocuit centrala termică pe motorină anul trecut."
     },
     {
       "sourceText": "Eine Ölheizung benötigt regelmäßige Wartung.",
-      "targetText": "O centrală termică pe ulei necesită întreținere regulată."
+      "targetText": "O centrală termică pe motorină necesită întreținere regulată."
     },
     {
       "sourceText": "Die Kosten für die Ölheizung sind in den letzten Jahren gestiegen.",
-      "targetText": "Costurile pentru centrala termică pe ulei au crescut în ultimii ani."
+      "targetText": "Costurile pentru centrala termică pe motorină au crescut în ultimii ani."
     }
   ],
   "learningTips": [
@@ -95,11 +95,7 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir die Wortfolge: 'centrală termică pe ulei' – 'Zentrale thermisch auf Öl' – das hilft dir, die Bedeutung von Ölheizung als Heizsystem mit Öl zu verstehen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie das Wort 'Öl' aus dem Lateinischen 'oleum' stammt – genau wie das rumänische 'ulei'. So kannst du die Verbindung zwischen den beiden Sprachen leichter merken."
+      "text": "Kurz sagt man oft nur „centrală“. Die Mehrzahl ist „centrale termice“."
     }
   ],
   "media": {

@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:concepts-abstract",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,63 +33,36 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "aleatoriu",
+    "headword": "întâmplător",
     "genus": "masculine",
     "definition": "fără planificare sau intenție, neprevăzut",
-    "pronunciation": "/ale.aˈto.ri.u/",
+    "pronunciation": "/ɨn.tɨm.pləˈtor/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „aleatoriu“ stammt vom lateinischen „aleatorius“, was „durch den Würfel“ bedeutet. Es beschreibt die zufällige Natur von Ereignissen. Ins Rumänische kam das Wort über das Französische, aus „aléatoire“.",
-        "targetText": "Cuvântul românesc „aleatoriu“ provine din latină „aleatorius“, însemnând „legate de zaruri“, exprimând caracterul întâmplător al evenimentelor. Cuvântul a intrat în română pe filieră franceză, din „aléatoire”."
+        "sourceText": "„întâmplător“ ist im Rumänischen von „a se întâmpla“ (geschehen) mit der Endung „-ător“ gebildet.",
+        "targetText": "„Întâmplător” este format de la „a se întâmpla” cu sufixul „-ător”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
     "additional": ""
   },
-  "senses": [
-    {
-      "gloss": "random",
-      "explanation": {
-        "sourceText": "Englisches Lehnwort, das ähnlich Verwendung findet.",
-        "targetText": "Împrumut din engleză, folosit cu sens similar."
-      },
-      "examples": [
-        {
-          "sourceText": "Die random Auswahl der Teilnehmer war wichtig.",
-          "targetText": "Selecția aleatorie a participanților a fost importantă."
-        }
-      ]
-    },
-    {
-      "gloss": "Zufälligkeit",
-      "explanation": {
-        "sourceText": "Das Nomen zum Adjektiv 'zufällig'.",
-        "targetText": "Substantiv derivat din adjectivul „aleatoriu“."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Zufälligkeit des Ergebnisses war überraschend.",
-          "targetText": "Aleatoriul rezultat a fost surprinzător."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Chance",
-      "targetText": "șansă"
+      "sourceText": "Zufall",
+      "targetText": "întâmplare"
     },
     {
       "sourceText": "Ereignis",
       "targetText": "eveniment"
     },
     {
-      "sourceText": "Unfall",
-      "targetText": "accident"
+      "sourceText": "unerwartet",
+      "targetText": "neașteptat"
     },
     {
-      "sourceText": "Zufriedenheit",
-      "targetText": "satisfacție"
+      "sourceText": "geschehen",
+      "targetText": "a se întâmpla"
     }
   ],
   "antonyms": [
@@ -101,45 +74,41 @@
   "examples": [
     {
       "sourceText": "Es war ein zufälliges Treffen im Café.",
-      "targetText": "A fost o întâlnire aleatorie în cafenea."
+      "targetText": "A fost o întâlnire întâmplătoare în cafenea."
     },
     {
       "sourceText": "Sie sind zufällig auf diese Information gestoßen.",
-      "targetText": "Ei au dat peste această informație aleatorie."
+      "targetText": "Au dat întâmplător peste această informație."
     },
     {
-      "sourceText": "Die zufälligen Zahlen machten die Umfrage spannend.",
-      "targetText": "Numerele aleatorii au făcut sondajul interesant."
+      "sourceText": "Zufällige Begegnungen sind oft die schönsten.",
+      "targetText": "Întâlnirile întâmplătoare sunt adesea cele mai frumoase."
     },
     {
       "sourceText": "Zufällige Ereignisse können oft die besten Erinnerungen schaffen.",
-      "targetText": "Evenimentele aleatorii pot crea adesea cele mai bune amintiri."
+      "targetText": "Evenimentele întâmplătoare pot crea adesea cele mai bune amintiri."
     },
     {
       "sourceText": "Ich habe zufällig dieses Bild gefunden.",
-      "targetText": "Am găsit din întâmplare această imagine."
+      "targetText": "Am găsit întâmplător această imagine."
     },
     {
       "sourceText": "Sie haben zufällig die richtige Lösung gefunden.",
-      "targetText": "Ei au găsit din întâmplare soluția corectă."
+      "targetText": "Au găsit întâmplător soluția corectă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an den Würfelwurf, wenn du „aleatoriu“ hörst – das macht das Wort einprägsam."
+      "text": "„Întâmplător“ kommt von „a se întâmpla“ (geschehen, passieren)."
     },
     {
       "lang": "de",
-      "text": "Stelle dir einen Würfler vor, der „aleatoriu“ sagt, wenn er würfelt – so merkst du dir das Wort für „zufällig“!"
+      "text": "Als Umstandswort bleibt es unverändert: „L-am văzut întâmplător“ (Ich habe ihn zufällig gesehen)."
     },
     {
       "lang": "de",
-      "text": "Verbinde „aleatoriu“ mit „Aleatorist“, einem Spieler, der mit Würfeln spielt – das hilft dir, den Zufall zu verankern."
-    },
-    {
-      "lang": "de",
-      "text": "Versuche, „zufällig“ in Gesprächen über unerwartete Ereignisse zu verwenden, um das Wort zu festigen."
+      "text": "Bei Zahlen und Statistik sagt man „aleatoriu“: „un număr aleatoriu“ ist eine Zufallszahl."
     }
   ],
   "media": {

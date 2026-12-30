@@ -4,7 +4,7 @@
   "part_of_speech": "verb",
   "tags": [
     "level:b2",
-    "etymology:unknown",
+    "etymology:latin",
     "topic:leisure-culture",
     "register:informal",
     "property:action"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,13 +32,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a juca (video) / a paria",
+    "headword": "a juca",
     "definition": "a juca jocuri video sau a paria pe bani (limbaj familiar)",
-    "pronunciation": "/a ʒuˈka/, /a pa.riˈa/",
+    "pronunciation": "/a ʒuˈka/",
     "etymology": {
       "explanation": {
-        "sourceText": "Die rumänischen Verben 'a juca' (spielen) und 'a paria' (wetten) stammen vom Lateinischen ab, sind aber keine direkten Entsprechungen von 'zocken'.",
-        "targetText": "Verbele românești „a juca” și „a paria” provin din latină, dar nu sunt echivalente directe ale lui „zocken”, care este un termen colocvial german."
+        "sourceText": "„a juca“ kommt vom lateinischen „jocare“ (scherzen, spielen).",
+        "targetText": "„A juca” provine din latinescul „jocare”."
       },
       "source": "Dicționare etimologice românești"
     }
@@ -71,7 +71,7 @@
   "examples": [
     {
       "sourceText": "Ich zocke heute Abend mit meinen Freunden.",
-      "targetText": "Eu joc video diseară cu prietenii mei."
+      "targetText": "Diseară joc jocuri video cu prietenii mei."
     },
     {
       "sourceText": "Er zockt oft online.",
@@ -79,7 +79,7 @@
     },
     {
       "sourceText": "Wir zocken um Geld.",
-      "targetText": "Noi pariem bani."
+      "targetText": "Noi jucăm pe bani."
     },
     {
       "sourceText": "Zock nicht so viel, mach auch mal Pause!",
@@ -89,19 +89,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort 'zocken' klingt wie ein kurzer, schneller Laut – passend zum schnellen Spielen oder Zocken."
+      "text": "Videospiele spielen heißt „a juca jocuri video“, um Geld spielen „a juca pe bani“."
     },
     {
       "lang": "de",
-      "text": "Im Rumänischen benutzt man 'a juca' für Spielen und 'a paria' für Wetten, um die Bedeutungen von 'zocken' abzudecken."
+      "text": "„A paria“ heißt „wetten“: „Pariez că plouă“ (Ich wette, dass es regnet)."
     },
     {
       "lang": "de",
-      "text": "Merke dir, dass 'zocken' umgangssprachlich ist – im formellen Kontext lieber 'spielen' oder 'wetten' sagen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du 'zockst' wie ein Zocker, der schnell und konzentriert spielt oder wettet."
+      "text": "Präsens: „eu joc, tu joci, el joacă“. Das „j“ klingt wie in „Journal“."
     }
   ],
   "media": {

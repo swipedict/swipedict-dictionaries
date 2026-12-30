@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "juristisch",
-    "definition": "von der Rechtswissenschaft oder dem Rechtssystem betreffend",
+    "definition": "Die Rechtswissenschaft oder das Rechtssystem betreffend.",
     "pronunciation": "/juˈʁɪstɪʃ/",
     "etymology": {
       "explanation": {
@@ -46,34 +46,7 @@
     },
     "additional": ""
   },
-  "senses": [
-    {
-      "gloss": "Rechtsauffassung",
-      "explanation": {
-        "sourceText": "Dieses Wort bezieht sich auf die Auffassung von Recht und Gerechtigkeit.",
-        "targetText": "Se referă la interpretarea dreptului și a justiției."
-      },
-      "examples": [
-        {
-          "sourceText": "Die juristische Auffassung dieser Frage war umstritten.",
-          "targetText": "Aprecierea juridică a acestei întrebări era controversată."
-        }
-      ]
-    },
-    {
-      "gloss": "Rechtssystem",
-      "explanation": {
-        "sourceText": "Das kann sowohl das Gesamtsystem als auch spezifische rechtliche Situationen betreffen.",
-        "targetText": "Se referă atât la sistemul juridic în ansamblu, cât și la situații legale specifice."
-      },
-      "examples": [
-        {
-          "sourceText": "Das juristische System in Deutschland ist komplex.",
-          "targetText": "Sistemul juridic din Germania este complex."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Gesetz",
@@ -101,7 +74,7 @@
   "examples": [
     {
       "sourceText": "Das juristische Studium erfordert viel Engagement.",
-      "targetText": "Studii juridice necesită mult angajament."
+      "targetText": "Studiile juridice necesită mult angajament."
     },
     {
       "sourceText": "Juristische Fachbegriffe können verwirrend sein.",
@@ -113,7 +86,7 @@
     },
     {
       "sourceText": "Juristische Fragen sollten immer von Experten beantwortet werden.",
-      "targetText": "Întrebările juridice ar trebui să fie întotdeauna răspunse de experți."
+      "targetText": "La întrebările juridice ar trebui să răspundă întotdeauna experți."
     },
     {
       "sourceText": "In diesem Land gibt es viele juristische Probleme.",
@@ -127,19 +100,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Juridic“ klingt ähnlich und erinnert an Gesetze und Regeln."
+      "text": "Weiblich „juridică“, Mehrzahl „juridici“, „juridice“. Sprich j wie in „Journal“."
     },
     {
       "lang": "de",
-      "text": "Juristische Begriffe stammen oft aus dem Lateinischen – das hilft beim Lernen beider Sprachen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „juristisch“ mit dem „Jura“-Studium, um es besser zu behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du „juristisch“ hörst, denke an Anwälte und Gerichte – so merkst du dir das rumänische „juridic“."
+      "text": "„persoană juridică“ ist eine juristische Person."
     }
   ],
   "media": {

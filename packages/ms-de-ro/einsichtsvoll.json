@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,13 +34,12 @@
   "target": {
     "lang": "ro",
     "headword": "înțelept",
-    "genus": "masculine",
     "definition": "capabil să înțeleagă perspectiva altora",
     "pronunciation": "/ɨn.tse.ˈlept/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „înțelept“ stammt vom lateinischen „sapiens“ ab, was „weise“ bedeutet. Es beschreibt jemanden mit Einsicht und kluger Urteilsfähigkeit.",
-        "targetText": "Cuvântul românesc „înțelept“ provine din latinescul „sapiens“, care înseamnă „înțelept“. Descrie o persoană cu înțelegere și judecată înțeleaptă."
+        "sourceText": "„înțelept“ kommt vom lateinischen „intellectus“ (verstanden).",
+        "targetText": "„Înțelept” provine din latinescul „intellectus” (înțeles)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -55,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ihre reflektierte Meinung hilft anderen.",
-          "targetText": "Opinia ei reflectată îi ajută pe ceilalți."
+          "sourceText": "Ihr einsichtsvoller Rat hilft anderen.",
+          "targetText": "Sfatul ei înțelept îi ajută pe ceilalți."
         }
       ]
     },
@@ -100,11 +99,11 @@
   ],
   "examples": [
     {
-      "sourceText": "Eine einsichtvolle Person kann die Situation besser analysieren.",
+      "sourceText": "Eine einsichtsvolle Person kann die Situation besser analysieren.",
       "targetText": "O persoană înțeleaptă poate analiza mai bine situația."
     },
     {
-      "sourceText": "Ich schätze seine einsichtvolle Art, Probleme zu lösen.",
+      "sourceText": "Ich schätze seine einsichtsvolle Art, Probleme zu lösen.",
       "targetText": "Apreciez modul său înțelept de a rezolva problemele."
     }
   ],
@@ -115,11 +114,7 @@
     },
     {
       "lang": "de",
-      "text": "Stell dir einen weisen Ratgeber vor, der mit Einsicht Probleme löst – so merkst du dir „înțelept“."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „einsichtsvoll“ mit „weise“ und „klug“ – im Rumänischen „înțelept“ bedeutet genau das: eine Person mit tiefer Einsicht."
+      "text": "„Înțelept“ heißt vor allem weise: „un bătrân înțelept“. Weiblich „înțeleaptă“, die Weisheit „înțelepciune“."
     }
   ],
   "media": {

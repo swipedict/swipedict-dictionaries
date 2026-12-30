@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b2",
-    "etymology:slavic",
+    "etymology:internal",
     "topic:emotions-character",
     "register:informal",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,13 +32,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "prostănac",
-    "definition": "Coloquial pentru 'prost' sau 'nebun', folosit adesea în mod glumeț sau ușor jignitor.",
-    "pronunciation": "/prostaˈnak/",
+    "headword": "tâmpit",
+    "definition": "Colocvial pentru „prost” sau „nebun”, folosit adesea în mod glumeț sau jignitor.",
+    "pronunciation": "/tɨmˈpit/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „prostănac“ stammt vom Adjektiv 'prost' ab, das aus dem Slawischen entlehnt ist und 'dumm' bedeutet, mit dem Derivationssuffix '-ănac'.",
-        "targetText": "Cuvântul românesc „prostănac” derivă din adjectivul 'prost', împrumutat din slavă, însemnând 'prost', cu sufixul de derivare '-ănac'."
+        "sourceText": "„tâmpit“ ist im Rumänischen von „a tâmpi“ gebildet, das von „tâmp“ (stumpf, slawischer Herkunft) kommt.",
+        "targetText": "„Tâmpit” este format în română de la „a tâmpi”, din „tâmp”, cuvânt de origine slavă."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -71,37 +71,33 @@
   "examples": [
     {
       "sourceText": "Das ist doch total bescheuert!",
-      "targetText": "Asta e chiar prostănacește!"
+      "targetText": "Asta e complet tâmpit!"
     },
     {
-      "sourceText": "Warum hast du das bescheuert gemacht?",
-      "targetText": "De ce ai făcut asta așa prostănăcește?"
+      "sourceText": "Warum hast du so etwas Bescheuertes gemacht?",
+      "targetText": "De ce ai făcut o chestie atât de tâmpită?"
     },
     {
       "sourceText": "Er benimmt sich manchmal bescheuert.",
-      "targetText": "Se comportă uneori prostănăcește."
+      "targetText": "Uneori se poartă ca un tâmpit."
     },
     {
       "sourceText": "Das war eine bescheuerte Idee.",
-      "targetText": "A fost o idee prostănacească."
+      "targetText": "A fost o idee tâmpită."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Beide Wörter sind umgangssprachlich und drücken auf humorvolle Weise Dummheit oder Verrücktheit aus."
+      "text": "Formen: „tâmpit, tâmpită, tâmpiți, tâmpite“. Als Hauptwort ist „un tâmpit“ ein Idiot."
     },
     {
       "lang": "de",
-      "text": "Das 'scheuert' in 'bescheuert' kann man sich als 'reiben' vorstellen – jemand reibt sich den Kopf, weil er etwas Dummes gemacht hat."
+      "text": "„Tâmpenie“ heißt „Blödsinn“: „Ce tâmpenie!“ (So ein Blödsinn!)."
     },
     {
       "lang": "de",
-      "text": "Das rumänische 'prostănac' erinnert an 'prost', das du dir als 'dumm' merken kannst."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort 'bescheuert' klingt wie 'beschert' mit einem 'sch' – stell dir vor, jemand bekommt eine 'besch...erte' Idee."
+      "text": "Das Wort ist grob. Milder ist „caraghios“ (albern, lächerlich)."
     }
   ],
   "media": {

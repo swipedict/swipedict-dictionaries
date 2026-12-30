@@ -1,0 +1,109 @@
+{
+  "id": "ms-de-ro-winter",
+  "parent": "ms-ro-iarna-b03b39e9@d7a4d38e0b43c1dffa948ce20dcb5625",
+  "part_of_speech": "noun",
+  "tags": [
+    "level:a1",
+    "etymology:latin",
+    "topic:time-numbers",
+    "register:neutral",
+    "property:concrete"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "Winter",
+    "genus": "masculine",
+    "definition": "Die kälteste Jahreszeit, zwischen Herbst und Frühling.",
+    "pronunciation": "/ˈvɪntɐ/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „Winter“ kommt vom althochdeutschen „wintar“.",
+        "targetText": "Cuvântul german „Winter” provine din vechea germană înaltă, de la „wintar”."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "iarnă",
+    "genus": "feminine",
+    "definition": "Anotimpul cel mai rece, între toamnă și primăvară.",
+    "pronunciation": "/ˈjar.nə/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„iarnă“ kommt vom lateinischen „hiberna“ (winterliche Zeit).",
+        "targetText": "„Iarnă” provine din latinescul „hiberna” (timp de iarnă)."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "Frühling",
+      "targetText": "primăvară"
+    },
+    {
+      "sourceText": "Sommer",
+      "targetText": "vară"
+    },
+    {
+      "sourceText": "Herbst",
+      "targetText": "toamnă"
+    },
+    {
+      "sourceText": "Schnee",
+      "targetText": "zăpadă"
+    }
+  ],
+  "antonyms": [
+    {
+      "sourceText": "Sommer",
+      "targetText": "vară"
+    }
+  ],
+  "examples": [
+    {
+      "sourceText": "Im Winter schneit es oft.",
+      "targetText": "Iarna ninge des."
+    },
+    {
+      "sourceText": "Der Winter war lang und kalt.",
+      "targetText": "Iarna a fost lungă și rece."
+    },
+    {
+      "sourceText": "Im Winter fahren wir Ski.",
+      "targetText": "Iarna mergem la schi."
+    },
+    {
+      "sourceText": "Diesen Winter gab es wenig Schnee.",
+      "targetText": "Iarna aceasta a fost puțină zăpadă."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "„Iarnă“ spricht man JAR-nă, das „i“ am Anfang wie ein deutsches „j“."
+    },
+    {
+      "lang": "de",
+      "text": "„Im Winter“ heißt einfach „iarna“: „Iarna e frig.“ (Im Winter ist es kalt.)"
+    },
+    {
+      "lang": "de",
+      "text": "Die Mehrzahl ist „ierni“. „La iarnă“ heißt „im kommenden Winter“."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

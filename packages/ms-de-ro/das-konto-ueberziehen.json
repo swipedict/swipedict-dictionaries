@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,13 +32,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a depăși contul",
+    "headword": "a intra pe minus",
     "definition": "A retrage sau cheltui mai mulți bani decât sunt disponibili în contul bancar.",
-    "pronunciation": "/a de.pəˈʃi ˈkon.tul/",
+    "pronunciation": "/a inˈtra pe ˈmi.nus/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Verb 'a depăși' stammt vom lateinischen 'depassare' ab, was 'überschreiten' bedeutet, und 'cont' kommt vom italienischen 'conto', entlehnt aus dem Lateinischen.",
-        "targetText": "Verbul românesc „a depăși” provine din latină, din 'depassare', care înseamnă 'a depăși', iar 'cont' provine din italiană 'conto', împrumutat din latină."
+        "sourceText": "„a intra“ (hineingehen) kommt vom lateinischen „intrare“, „minus“ vom lateinischen „minus“.",
+        "targetText": "„A intra” provine din latinescul „intrare”, iar „minus” din latinescul „minus”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -71,37 +71,33 @@
   "examples": [
     {
       "sourceText": "Er hat sein Konto überzogen und muss jetzt Gebühren zahlen.",
-      "targetText": "El a depășit contul și acum trebuie să plătească comisioane."
+      "targetText": "A intrat pe minus și acum trebuie să plătească comisioane."
     },
     {
       "sourceText": "Ich möchte mein Konto nicht überziehen.",
-      "targetText": "Nu vreau să depășesc contul."
+      "targetText": "Nu vreau să intru pe minus."
     },
     {
       "sourceText": "Das Konto überziehen kann teuer werden.",
-      "targetText": "Depășirea contului poate fi costisitoare."
+      "targetText": "Poate fi scump să intri pe minus."
     },
     {
       "sourceText": "Sie hat ihr Konto um 100 Euro überzogen.",
-      "targetText": "Ea a depășit contul cu 100 de euro."
+      "targetText": "Ea a intrat pe minus cu 100 de euro."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'a depăși' klingt ähnlich wie das deutsche 'überziehen' im Sinne von 'überschreiten'. So kannst du dir die Bedeutung merken."
+      "text": "Wörtlich „ins Minus gehen“: „Am intrat pe minus“ heißt „Ich habe mein Konto überzogen“."
     },
     {
       "lang": "de",
-      "text": "Das Wort 'cont' im Rumänischen klingt wie 'Konto' im Deutschen, beide bedeuten Bankkonto."
+      "text": "Wer schon im Minus ist, sagt „Sunt pe minus“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du 'de-pășești' (überschreitest) die Grenze deines Kontos – das hilft, 'a depăși contul' zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du an eine Rechnung (ital. 'conto') denkst, kannst du dir 'cont' als Bankkonto besser merken."
+      "text": "Förmlicher heißt es „a depăși soldul contului“ (den Kontostand überschreiten)."
     }
   ],
   "media": {

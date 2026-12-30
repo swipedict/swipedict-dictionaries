@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:c1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "einsichtig",
-    "definition": "über etwas einen klaren und verständlichen Einblick haben",
+    "definition": "Bereit, andere zu verstehen und eigene Fehler einzusehen.",
     "pronunciation": "/ˈaɪ̯nziçtɪç/",
     "etymology": {
       "explanation": {
@@ -34,13 +34,12 @@
   "target": {
     "lang": "ro",
     "headword": "înțelegător",
-    "genus": "masculine",
-    "definition": "a avea o viziune clară și înțelegătoare asupra unui lucru",
-    "pronunciation": "/ɨn.tse.le.ɡaˈt̪or/",
+    "definition": "Care îi înțelege pe alții și își recunoaște greșelile.",
+    "pronunciation": "/ɨn.t͡se.le.ɡəˈtor/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adjektiv „înțelegător“ leitet sich vom Verb „a înțelege“ ab, das vom lateinischen „intellectus“ stammt und „verstehen“ bedeutet. Es beschreibt eine Person, die verständnisvoll und empathisch ist.",
-        "targetText": "Adjectivul românesc „înțelegător“ derivă din verbul „a înțelege“, care provine din latinescul „intellectus“ și înseamnă „a înțelege“. Descrie o persoană înțelegătoare și empatică."
+        "sourceText": "„înțelegător“ ist im Rumänischen aus „a înțelege“ (verstehen) gebildet.",
+        "targetText": "„Înțelegător” este format în română din „a înțelege” și sufixul „-ător”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -87,11 +86,7 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir „einsichtig“ als jemanden mit „Sicht“ ins Innere – im Rumänischen „înțelegător“ bedeutet jemand, der wirklich versteht und mitfühlt."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, ein „einsichtiger“ Freund hat offene Augen für deine Gefühle – so merkst du dir „înțelegător“."
+      "text": "„Înțelegător“ kommt von „a înțelege“ (verstehen). Weiblich heißt es „înțelegătoare“."
     }
   ],
   "media": {

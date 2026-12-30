@@ -1,0 +1,107 @@
+{
+  "id": "ms-de-ro-ja",
+  "parent": "ms-ro-da-d4812c90@059f58b8299dbb469121467c3d05377b",
+  "part_of_speech": "adverb",
+  "tags": [
+    "level:a1",
+    "etymology:slavic",
+    "topic:concepts-abstract",
+    "register:neutral",
+    "property:abstract"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "ja",
+    "definition": "Antwort, mit der man zustimmt oder etwas bestätigt.",
+    "pronunciation": "/jaː/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „ja“ kommt vom althochdeutschen „jā“.",
+        "targetText": "Cuvântul german „ja” provine din vechea germană înaltă, de la „jā”."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "da",
+    "definition": "Cuvânt cu care se răspunde afirmativ la o întrebare.",
+    "pronunciation": "/da/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„da“ ist slawischer Herkunft: Im Bulgarischen, Russischen und Serbischen heißt „ja“ genauso.",
+        "targetText": "„Da” este de origine slavă: în bulgară, rusă și sârbă se spune la fel."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "nein",
+      "targetText": "nu"
+    },
+    {
+      "sourceText": "vielleicht",
+      "targetText": "poate"
+    },
+    {
+      "sourceText": "natürlich",
+      "targetText": "desigur"
+    },
+    {
+      "sourceText": "gern",
+      "targetText": "cu plăcere"
+    }
+  ],
+  "antonyms": [
+    {
+      "sourceText": "nein",
+      "targetText": "nu"
+    }
+  ],
+  "examples": [
+    {
+      "sourceText": "Ja, ich komme mit.",
+      "targetText": "Da, vin și eu."
+    },
+    {
+      "sourceText": "Sprichst du Rumänisch? – Ja, ein bisschen.",
+      "targetText": "Vorbești românește? – Da, puțin."
+    },
+    {
+      "sourceText": "Ja, das stimmt.",
+      "targetText": "Da, așa este."
+    },
+    {
+      "sourceText": "Möchten Sie einen Kaffee? – Ja, gern.",
+      "targetText": "Doriți o cafea? – Da, cu plăcere."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "„Da“ klingt wie im Russischen. Im Deutschen heißt „da“ etwas ganz anderes: „dort“ oder „weil“."
+    },
+    {
+      "lang": "de",
+      "text": "„Ba da!“ heißt „Doch!“: „Nu vii? – Ba da!“ (Kommst du nicht? – Doch!)"
+    },
+    {
+      "lang": "de",
+      "text": "Am Telefon meldet man sich oft einfach mit „Da?“."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

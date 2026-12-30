@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,30 +35,16 @@
     "lang": "ro",
     "headword": "religios",
     "definition": "legat de religie sau credință",
-    "pronunciation": "/re.liˈdʒo̯s/",
+    "pronunciation": "/re.liˈd͡ʒos/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische „religios“ leitet sich vom lateinischen „religiosus“ ab und hat dieselbe Bedeutung wie im Deutschen. Ins Rumänische kam das Wort über das Französische, aus „religieux“.",
         "targetText": "Cuvântul românesc „religios“ derivă din latinescul „religiosus“ și are același sens ca în germană. Cuvântul a intrat în română pe filieră franceză, din „religieux”."
       },
       "source": "Etymological Dictionaries, AI"
-    },
-    "additional": "Wird oft in Diskussionen über Glauben und Spiritualität verwendet."
+    }
   },
   "senses": [
-    {
-      "gloss": "Organisatorisch",
-      "explanation": {
-        "sourceText": "Bezieht sich auf die Struktur von religiösen Institutionen.",
-        "targetText": "Se referă la structura instituțiilor religioase."
-      },
-      "examples": [
-        {
-          "sourceText": "Religiöse Institutionen spielen eine große Rolle in sozialen Fragen.",
-          "targetText": "Instituțiile religioase joacă un rol important în problemele sociale."
-        }
-      ]
-    },
     {
       "gloss": "Spirituell",
       "explanation": {
@@ -75,26 +61,26 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "Gespräch",
-      "targetText": "discuție"
+      "sourceText": "Religion",
+      "targetText": "religie"
     },
     {
-      "sourceText": "Information",
-      "targetText": "informație"
+      "sourceText": "Glaube",
+      "targetText": "credință"
     },
     {
-      "sourceText": "Nachricht",
-      "targetText": "mesaj"
+      "sourceText": "Gott",
+      "targetText": "Dumnezeu"
     },
     {
-      "sourceText": "Reden",
-      "targetText": "a vorbi"
+      "sourceText": "Kirche",
+      "targetText": "biserică"
     }
   ],
   "antonyms": [
     {
-      "sourceText": "ignorieren",
-      "targetText": "a ignora"
+      "sourceText": "weltlich",
+      "targetText": "laic"
     }
   ],
   "examples": [
@@ -126,19 +112,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„religiös“ erinnert an „Religion“ – verbinde das Wort mit Glauben und spirituellen Praktiken."
+      "text": "Formen: „religios“, „religioasă“, „religioși“, „religioase“."
     },
     {
       "lang": "de",
-      "text": "Denke an eine Kirche oder einen Tempel, um „religios“ im Rumänischen zu verankern."
+      "text": "„Eine Religion“ heißt „o religie“, „die Religion“ ist „religia“."
     },
     {
       "lang": "de",
       "text": "Die Endung „-ös“ im Deutschen entspricht oft „-os“ im Rumänischen, was dir beim Erkennen hilft."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie religiöse Gemeinschaften zusammenkommen – so merkst du dir das Wort besser."
     }
   ],
   "media": {

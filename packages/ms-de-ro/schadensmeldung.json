@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:internal",
     "topic:work-education",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,14 +33,14 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "aviz de daună",
+    "headword": "avizare de daună",
     "genus": "feminine",
     "definition": "O notificare oficială despre un prejudiciu sau o pagubă, folosită în special în contextul asigurărilor.",
-    "pronunciation": "/aˈviz de ˈda.u.nə/",
+    "pronunciation": "/a.viˈza.re de ˈda.u.nə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Der rumänische Ausdruck „aviz de daună“ stammt vom französischen Wort „avis“ ab, das 'Mitteilung' oder 'Benachrichtigung' bedeutet, und vom lateinischen 'damnum' für 'Schaden'.",
-        "targetText": "Expresia românească „aviz de daună“ provine din cuvântul francez „avis“, care înseamnă 'aviz' sau 'notificare', și din latinescul 'damnum', care înseamnă 'daună' sau 'prejudiciu'."
+        "sourceText": "„avizare“ ist von „a aviza“ (benachrichtigen) gebildet, „daună“ kommt vom lateinischen „damnum“ (Schaden).",
+        "targetText": "„Avizare” este format de la „a aviza”, iar „daună” vine din latinescul „damnum”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -48,8 +48,8 @@
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Meldung",
-      "targetText": "aviz"
+      "sourceText": "melden",
+      "targetText": "a anunța"
     },
     {
       "sourceText": "Schaden",
@@ -68,37 +68,33 @@
   "examples": [
     {
       "sourceText": "Die Schadensmeldung muss innerhalb von 24 Stunden eingereicht werden.",
-      "targetText": "Avizul de daună trebuie depus în termen de 24 de ore."
+      "targetText": "Avizarea de daună trebuie depusă în termen de 24 de ore."
     },
     {
       "sourceText": "Nach dem Unfall machte er sofort eine Schadensmeldung bei der Versicherung.",
-      "targetText": "După accident, a făcut imediat un aviz de daună la asigurare."
+      "targetText": "După accident, a făcut imediat o avizare de daună la asigurare."
     },
     {
       "sourceText": "Die Schadensmeldung enthält alle wichtigen Details zum Vorfall.",
-      "targetText": "Avizul de daună conține toate detaliile importante despre incident."
+      "targetText": "Avizarea de daună conține toate detaliile importante despre incident."
     },
     {
       "sourceText": "Bitte füllen Sie das Formular für die Schadensmeldung sorgfältig aus.",
-      "targetText": "Vă rugăm să completați cu atenție formularul pentru avizul de daună."
+      "targetText": "Vă rugăm să completați cu atenție formularul pentru avizarea de daună."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort „aviz“ klingt ähnlich wie das französische „avis“, was dir helfen kann, es als 'Mitteilung' zu merken."
+      "text": "„Avizare“ kommt von „a aviza“ (benachrichtigen, melden)."
     },
     {
       "lang": "de",
-      "text": "Das Wort „aviz de daună“ wird oft in Versicherungsfällen verwendet – denk an den offiziellen Papierkram nach einem Unfall."
+      "text": "„Daună“ heißt Schaden, die Mehrzahl ist „daune“: „a plăti daune“ bedeutet „Schadensersatz zahlen“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du bekommst einen 'Avis' (Brief) über einen 'Daună' (Schaden) – so merkst du dir die zusammengesetzte Bedeutung."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „daună“ mit dem deutschen Wort „Schaden“ – beide bedeuten einen Verlust oder eine Beschädigung."
+      "text": "„Dosar de daună“ heißt die Schadensakte, die die Versicherung danach anlegt."
     }
   ],
   "media": {

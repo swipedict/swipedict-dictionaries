@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:french",
+    "etymology:germanic",
     "topic:work-education",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -37,44 +37,17 @@
     "headword": "lector",
     "genus": "masculine",
     "definition": "persoană care predă la o universitate",
-    "pronunciation": "/ˈlekt͡or/",
+    "pronunciation": "/ˈlek.tor/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „lector“ stammt vom lateinischen „lector“, was „Leser“ oder „Dozent“ bedeutet. Es bezieht sich auf jemanden, der Wissen vermittelt und das Lernen fördert. Ins Rumänische kam das Wort über das Französische, aus „lecteur“.",
-        "targetText": "Cuvântul românesc „lector“ provine din latinul „lector“, care înseamnă „cititor“ sau „profesor universitar“, desemnând o persoană care predă și transmite cunoștințe. Cuvântul a intrat în română pe filieră franceză, din „lecteur”."
+        "sourceText": "„lector“ kommt vom deutschen „Lektor“.",
+        "targetText": "„Lector” provine din germanul „Lektor”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
     "additional": "Dozenten oder Lektoren haben oft umfangreiche Erfahrung in ihrem Thema und fördern kritisches Denken."
   },
-  "senses": [
-    {
-      "gloss": "Lektor (Universität)",
-      "explanation": {
-        "sourceText": "In dem Sinne, dass ein Lektor in der Universität lehrt.",
-        "targetText": "În sensul că un lector predă la universitate."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Lektor hat eine Vorlesung gehalten.",
-          "targetText": "Lectorul a susținut o prelegere."
-        }
-      ]
-    },
-    {
-      "gloss": "Veranlagt zu lehren",
-      "explanation": {
-        "sourceText": "Das bedeutet, dass jemand natürliche Fähigkeiten hat, um Wissen zu vermitteln.",
-        "targetText": "Înseamnă că cineva are abilități naturale de a transmite cunoștințe."
-      },
-      "examples": [
-        {
-          "sourceText": "Er ist ein sehr begabter Dozent.",
-          "targetText": "El este un lector foarte talentat."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Klasse",
@@ -106,7 +79,7 @@
     },
     {
       "sourceText": "Im Studium arbeitet man eng mit dem Dozenten zusammen.",
-      "targetText": "În studiu colaborezi îndeaproape cu lectorul."
+      "targetText": "La facultate colaborezi îndeaproape cu lectorul."
     },
     {
       "sourceText": "Der Dozent hat viel Erfahrung in seinem Fachgebiet.",
@@ -122,7 +95,7 @@
     },
     {
       "sourceText": "Kann ich beim Dozenten nachfragen?",
-      "targetText": "Pot să întreb la lector?"
+      "targetText": "Pot să îl întreb pe lector?"
     }
   ],
   "learningTips": [
@@ -132,15 +105,7 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir: Ein „lector“ ist wie ein „Dozent“, der dir etwas vorliest – so bleibt die Bedeutung klar."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir einen Dozenten vor, der mit einem Buch vor der Klasse steht – das hilft dir, „lector“ zu verankern."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „Dozent“ mit „Lektor“ und denke an jemanden, der an der Uni Wissen vorliest und erklärt."
+      "text": "In Rumänien ist „lector“ auch ein akademischer Rang unter „conferențiar“ und „profesor“."
     }
   ],
   "media": {

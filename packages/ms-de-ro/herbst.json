@@ -1,0 +1,109 @@
+{
+  "id": "ms-de-ro-herbst",
+  "parent": "ms-ro-toamna-976dbd14@fec52771bef1e59712a44febd849ff8b",
+  "part_of_speech": "noun",
+  "tags": [
+    "level:a1",
+    "etymology:latin",
+    "topic:time-numbers",
+    "register:neutral",
+    "property:concrete"
+  ],
+  "sourceLanguage": "de",
+  "targetLanguage": "ro",
+  "metadata": {
+    "author": "mschwehl",
+    "source": "swipedict-de-ro",
+    "contentVersion": 1,
+    "schemaVersion": "1.0"
+  },
+  "source": {
+    "lang": "de",
+    "headword": "Herbst",
+    "genus": "masculine",
+    "definition": "Die Jahreszeit zwischen Sommer und Winter, in der die Blätter fallen.",
+    "pronunciation": "/hɛʁpst/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "Das deutsche „Herbst“ bedeutete ursprünglich „Erntezeit“ und ist mit dem englischen „harvest“ (Ernte) verwandt.",
+        "targetText": "Cuvântul german „Herbst” însemna la origine „timpul recoltei” și este înrudit cu englezescul „harvest”."
+      },
+      "source": "Etymological Dictionaries, Linguistic Analysis"
+    }
+  },
+  "target": {
+    "lang": "ro",
+    "headword": "toamnă",
+    "genus": "feminine",
+    "definition": "Anotimpul dintre vară și iarnă, când cad frunzele.",
+    "pronunciation": "/ˈto̯am.nə/",
+    "etymology": {
+      "explanation": {
+        "sourceText": "„toamnă“ kommt vom lateinischen „autumnus“.",
+        "targetText": "„Toamnă” provine din latinescul „autumnus”."
+      },
+      "source": "DEX (dexonline.ro)"
+    }
+  },
+  "senses": [],
+  "relatedWords": [
+    {
+      "sourceText": "Frühling",
+      "targetText": "primăvară"
+    },
+    {
+      "sourceText": "Sommer",
+      "targetText": "vară"
+    },
+    {
+      "sourceText": "Winter",
+      "targetText": "iarnă"
+    },
+    {
+      "sourceText": "Blatt",
+      "targetText": "frunză"
+    }
+  ],
+  "antonyms": [
+    {
+      "sourceText": "Frühling",
+      "targetText": "primăvară"
+    }
+  ],
+  "examples": [
+    {
+      "sourceText": "Im Herbst fallen die Blätter.",
+      "targetText": "Toamna cad frunzele."
+    },
+    {
+      "sourceText": "Die Schule beginnt im Herbst.",
+      "targetText": "Școala începe toamna."
+    },
+    {
+      "sourceText": "Der Herbst ist meine liebste Jahreszeit.",
+      "targetText": "Toamna este anotimpul meu preferat."
+    },
+    {
+      "sourceText": "Es war ein warmer Herbst.",
+      "targetText": "A fost o toamnă caldă."
+    }
+  ],
+  "learningTips": [
+    {
+      "lang": "de",
+      "text": "„Toamnă“ ist mit dem englischen „autumn“ verwandt: Beide kommen vom lateinischen „autumnus“."
+    },
+    {
+      "lang": "de",
+      "text": "„Im Herbst“ heißt einfach „toamna“, ohne ein Wort für „im“."
+    },
+    {
+      "lang": "de",
+      "text": "„oa“ sprichst du als eine Silbe: TOAM-nă."
+    }
+  ],
+  "media": {
+    "images": [],
+    "audio": []
+  }
+}

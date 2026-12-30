@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b2",
-    "etymology:latin",
+    "etymology:english",
     "topic:people-society",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,18 +33,18 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "card de asigurat",
+    "headword": "card de sănătate",
     "genus": "neuter",
     "definition": "Un card care dovedește că o persoană este asigurată în sistemul de sănătate.",
-    "pronunciation": "/kard de a.si.ɡuˈrat/",
+    "pronunciation": "/kard de sə.nəˈta.te/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „asigurat“ stammt vom lateinischen Verb 'assecurare' ab, das 'versichern' bedeutet und über das Italienische ins Rumänische gelangte.",
-        "targetText": "Cuvântul românesc „asigurat” provine din verbul latin 'assecurare', care înseamnă 'a asigura', pătruns în limba română prin intermediul italianei."
+        "sourceText": "„card“ kommt vom englischen „card“, „sănătate“ vom lateinischen „sanitas“ (Gesundheit).",
+        "targetText": "„Card” provine din englezescul „card”, iar „sănătate” din latinescul „sanitas”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Kompositum aus 'card' (englisch entlehnt) und 'asigurat' (Partizip von 'a asigura')."
+    "additional": "In Rumänien die Karte der gesetzlichen Krankenversicherung."
   },
   "senses": [],
   "relatedWords": [
@@ -69,37 +69,33 @@
   "examples": [
     {
       "sourceText": "Die Versichertenkarte muss bei jedem Arztbesuch vorgelegt werden.",
-      "targetText": "Cardul de asigurat trebuie prezentat la fiecare vizită la medic."
+      "targetText": "Cardul de sănătate trebuie prezentat la fiecare vizită la medic."
     },
     {
       "sourceText": "Ohne Versichertenkarte kann die Behandlung teurer werden.",
-      "targetText": "Fără cardul de asigurat, tratamentul poate fi mai scump."
+      "targetText": "Fără cardul de sănătate, tratamentul poate fi mai scump."
     },
     {
       "sourceText": "Die Versichertenkarte enthält wichtige Informationen über den Versicherten.",
-      "targetText": "Cardul de asigurat conține informații importante despre asigurat."
+      "targetText": "Cardul de sănătate conține informații importante despre asigurat."
     },
     {
       "sourceText": "Bitte bewahren Sie Ihre Versichertenkarte gut auf.",
-      "targetText": "Vă rugăm să păstrați bine cardul de asigurat."
+      "targetText": "Vă rugăm să păstrați bine cardul de sănătate."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'asigurat' klingt ähnlich wie 'assicurato' im Italienischen, was 'versichert' bedeutet – das hilft beim Merken."
+      "text": "Wörtlich „Gesundheitskarte“: „sănătate“ heißt „Gesundheit“."
     },
     {
       "lang": "de",
-      "text": "Das Wort 'card' im Rumänischen ist ein Lehnwort aus dem Englischen; zusammen mit 'asigurat' ergibt es 'card de asigurat'."
+      "text": "Mehrzahl: „carduri de sănătate“. „Card“ ist auch die Bankkarte: „Plătesc cu cardul“ (Ich zahle mit Karte)."
     },
     {
       "lang": "de",
-      "text": "Denk an die Versichertenkarte als deinen 'Schutzschild' im Gesundheitssystem – 'asigurat' bedeutet ja 'versichert'."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du hast eine 'Versicherung' (Versicherung) und dafür bekommst du eine 'Karte' – so entsteht 'Versichertenkarte'."
+      "text": "„Versichert“ heißt „asigurat“, die Versicherung ist „asigurarea“."
     }
   ],
   "media": {

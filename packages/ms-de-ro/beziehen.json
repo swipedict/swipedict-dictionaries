@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "beziehen",
-    "definition": "etwas erhalten oder empfangen, vor allem regelmäßig",
+    "definition": "Sich auf etwas beziehen: es erwähnen oder damit in Verbindung stehen.",
     "pronunciation": "/bəˈtsiːən/",
     "etymology": {
       "explanation": {
@@ -34,8 +34,8 @@
   "target": {
     "lang": "ro",
     "headword": "a se referi",
-    "definition": "a primi sau a primi ceva, în special în mod regulat",
-    "pronunciation": "/a se reˈfe.re/",
+    "definition": "A face referire la ceva sau a avea legătură cu ceva.",
+    "pronunciation": "/a se re.feˈri/",
     "etymology": {
       "explanation": {
         "sourceText": "Das rumänische Verb „a se referi“ leitet sich vom lateinischen „referre“ ab, was „zurücktragen“ oder „beziehen“ bedeutet. Im Rumänischen hat es die Bedeutung „sich beziehen auf“ erhalten.",
@@ -46,32 +46,6 @@
     "additional": "Das Verb ist reflexiv und wird genutzt, um Beziehungen oder Verbindungen zu verdeutlichen."
   },
   "senses": [
-    {
-      "gloss": "beziehen",
-      "explanation": {
-        "sourceText": "In einem weiteren Sinne kann es auch die Bedeutung des Übertragens tragen.",
-        "targetText": "Într-un sens mai larg, poate însemna și a transmite sau a transfera."
-      },
-      "examples": [
-        {
-          "sourceText": "Er bezieht seine Ideen aus mehreren Quellen.",
-          "targetText": "El se referă la ideile sale din mai multe surse."
-        }
-      ]
-    },
-    {
-      "gloss": "etwas erhalten",
-      "explanation": {
-        "sourceText": "Bezeichnet das Empfangen von Informationen oder Gütern.",
-        "targetText": "Se referă la primirea de informații sau bunuri."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich beziehe die Informationen aus dieser Quelle.",
-          "targetText": "Mă refer la informațiile din această sursă."
-        }
-      ]
-    },
     {
       "gloss": "sich beziehen auf",
       "explanation": {
@@ -112,15 +86,15 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich beziehe meine Informationen aus verschiedenen Quellen.",
+      "sourceText": "Ich beziehe mich auf die Informationen aus verschiedenen Quellen.",
       "targetText": "Mă refer la informațiile provenite din diverse surse."
     },
     {
-      "sourceText": "Beziehst du die Waren direkt vom Lieferanten?",
+      "sourceText": "Beziehst du dich auf die Waren, die du direkt vom Lieferanten bekommst?",
       "targetText": "Te referi la produsele pe care le obții direct de la furnizor?"
     },
     {
-      "sourceText": "Er bezieht seine Gedanken aus den neuesten Studien.",
+      "sourceText": "Er bezieht sich auf seine Gedanken, die auf den neuesten Studien beruhen.",
       "targetText": "El se referă la gândurile sale bazate pe cele mai recente studii."
     },
     {
@@ -128,11 +102,11 @@
       "targetText": "Ne referim la discuția anterioară."
     },
     {
-      "sourceText": "Bezieht ihr eure Ideen von den Experten?",
+      "sourceText": "Bezieht ihr euch auf die Ideen der Experten?",
       "targetText": "Vă referiți la ideile experților?"
     },
     {
-      "sourceText": "Sie beziehen ihre Dienstleistungen von einem externen Anbieter.",
+      "sourceText": "Sie beziehen sich auf die Leistungen eines externen Anbieters.",
       "targetText": "Ei se referă la serviciile oferite de un furnizor extern."
     },
     {
@@ -148,18 +122,18 @@
       "targetText": "Mă voi referi la rezultate."
     },
     {
-      "sourceText": "Beziehe die notwendigen Informationen!",
+      "sourceText": "Beziehe dich auf die notwendigen Informationen!",
       "targetText": "Referă-te la informațiile necesare!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Stell dir vor, du „referierst“ immer wieder auf eine Quelle – das hilft dir, „a se referi“ als reflexives Verb zu behalten."
+      "text": "Formen: eu mă refer, tu te referi, el se referă."
     },
     {
       "lang": "de",
-      "text": "Um „a se referi“ zu merken, denke an das Verb „referieren“ im Deutschen – es bedeutet auch „sich beziehen auf“. So kannst du die Bedeutung leicht verbinden!"
+      "text": "Nach „a se referi“ steht „la“: „Mă refer la tine“ (Ich meine dich)."
     }
   ],
   "media": {
