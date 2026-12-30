@@ -148,21 +148,28 @@ function generateDictionaryOutputs(dictProps, dictDistPath) {
 
     const firstEntry = indexEntries.length > 0 ? JSON.parse(fs.readFileSync(path.join(dictDistPath, files[0]), 'utf-8')) : {};
     
+    indexEntries.sort((a, b) => a.id.localeCompare(b.id));
+    // Every entry names its files by their content, so this changes with any word, text or clip and with
+    // nothing else. The app tells an update by it: lastUpdate moves with every release.
+    const contentHash = crypto.createHash('md5').update(JSON.stringify(indexEntries)).digest('hex').slice(0, 12);
+
     const finalIndex = {
         metadata: {
             dictId: dictProps.dictId,
             ...dictProps,
+            contentHash,
             lastUpdate: Date.now(),
             sourceLanguage: firstEntry.sourceLanguage || firstEntry.lang || null,
             targetLanguage: firstEntry.targetLanguage || null
         },
-        entries: indexEntries.sort((a, b) => a.id.localeCompare(b.id))
+        entries: indexEntries
     };
     
     const outputIndexBase = path.join(dictDistPath, `index-${dictProps.dictId}`);
     return {
         success: writeOutputFiles(outputIndexBase, finalIndex, `Index (${dictProps.dictId})`),
-        audioCount: totalAudioCount
+        audioCount: totalAudioCount,
+        contentHash
     };
 }
 
@@ -184,12 +191,13 @@ function main() {
         if (!dictProps?.path) continue;
         
         const dictDistPath = path.join(DIST_DIR, dictProps.path);
-        const { success, audioCount } = generateDictionaryOutputs(dictProps, dictDistPath);
+        const { success, audioCount, contentHash } = generateDictionaryOutputs(dictProps, dictDistPath);
 
         if (success) {
             globalDictionariesList.push({
                 ...dictProps,
                 buildVersion: `v${dictProps.version}-${buildId}`,
+                contentHash,
                 lastUpdate: Date.now(),
                 audioFiles: audioCount
             });
