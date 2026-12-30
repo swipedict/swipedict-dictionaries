@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -51,7 +51,7 @@
       "targetText": "prieten"
     },
     {
-      "sourceText": "Kuscheln",
+      "sourceText": "kuscheln",
       "targetText": "a se strânge în brațe"
     },
     {
@@ -59,16 +59,11 @@
       "targetText": "dragoste"
     },
     {
-      "sourceText": "Trösten",
+      "sourceText": "trösten",
       "targetText": "a consola"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "abwenden",
-      "targetText": "îndepărta"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich umarme meinen Freund.",

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,22 +45,9 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "„Cameră“ wird in verschiedenen Kontexten verwendet, sei es ein Schlafzimmer oder eine Küche."
+    "additional": "„Cameră“ heißt auch „Kamera“, zum Beispiel „cameră video“."
   },
   "senses": [
-    {
-      "gloss": "Mitbewohner",
-      "explanation": {
-        "sourceText": "Verwendet als Begriff für einen Mitbewohner oder -schüler.",
-        "targetText": "Folosit pentru a desemna un coleg de cameră sau coleg de locuință."
-      },
-      "examples": [
-        {
-          "sourceText": "Mein Zimmergenosse ist freundlich.",
-          "targetText": "Colegul meu de cameră este prietenos."
-        }
-      ]
-    },
     {
       "gloss": "Zimmer (Raum)",
       "explanation": {
@@ -93,12 +80,7 @@
       "targetText": "perete"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Flur",
-      "targetText": "coridor"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Mein Zimmer ist sehr chaotisch.",

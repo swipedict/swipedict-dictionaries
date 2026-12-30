@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -42,23 +42,9 @@
         "targetText": "„A ridica” provine din latinescul „eradicare” (a dezrădăcina)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "Das Wort hat oft eine Metapher, insbesondere für das Überwinden von Schwierigkeiten im Leben."
+    }
   },
   "senses": [
-    {
-      "gloss": "Aufstehen (Frühstücken)",
-      "explanation": {
-        "sourceText": "'Aufstehen' impliziert oft, dass man auch bereit ist, Frühstück zu essen.",
-        "targetText": "Adesea implică pregătirea pentru micul dejun."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich stehe auf, um zu frühstücken.",
-          "targetText": "Mă ridic să iau micul dejun."
-        }
-      ]
-    },
     {
       "gloss": "Aufstehen (sich erheben)",
       "explanation": {
@@ -75,7 +61,7 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "Aufwachen",
+      "sourceText": "aufwachen",
       "targetText": "a se trezi"
     },
     {
@@ -87,7 +73,7 @@
       "targetText": "dimineață"
     },
     {
-      "sourceText": "Schlafen",
+      "sourceText": "schlafen",
       "targetText": "a dormi"
     }
   ],

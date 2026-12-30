@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,7 +47,7 @@
   },
   "senses": [
     {
-      "gloss": "rennt",
+      "gloss": "rennen",
       "explanation": {
         "sourceText": "Im Sinne von schnell bewegen.",
         "targetText": "În sensul de a se mișca rapid."
@@ -56,19 +56,6 @@
         {
           "sourceText": "Ich renne schnell.",
           "targetText": "Alerg repede."
-        }
-      ]
-    },
-    {
-      "gloss": "schleunigen",
-      "explanation": {
-        "sourceText": "Das bedeutet, sich schneller zu bewegen oder zu bewegen.",
-        "targetText": "Înseamnă a se mișca mai repede."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich muss mich beeilen.",
-          "targetText": "Trebuie să mă grăbesc."
         }
       ]
     }

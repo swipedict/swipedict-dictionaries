@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,22 +43,9 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Verb der 4. Konjugation (-i). Sehr gebräuchlich in Alltagssituationen, um Ausdrücke und Gedanken auszudrücken."
+    "additional": "Verb der 4. Konjugation (-i). Sehr gebräuchlich im Alltag."
   },
   "senses": [
-    {
-      "gloss": "Diskussion",
-      "explanation": {
-        "sourceText": "Eine tiefere Unterredung über Themen.",
-        "targetText": "O discuție aprofundată despre anumite subiecte."
-      },
-      "examples": [
-        {
-          "sourceText": "Wir diskutieren die Probleme.",
-          "targetText": "Discutăm problemele."
-        }
-      ]
-    },
     {
       "gloss": "Gespräch",
       "explanation": {
@@ -69,19 +56,6 @@
         {
           "sourceText": "Wir hatten ein gutes Gespräch.",
           "targetText": "Am avut o conversație bună."
-        }
-      ]
-    },
-    {
-      "gloss": "Rede",
-      "explanation": {
-        "sourceText": "Ein strukturierter verbaler Ausdruck, oft in einem offiziellen Rahmen.",
-        "targetText": "Un discurs structurat, adesea în context oficial."
-      },
-      "examples": [
-        {
-          "sourceText": "Er hielt eine wichtige Rede.",
-          "targetText": "El a ținut un discurs important."
         }
       ]
     }

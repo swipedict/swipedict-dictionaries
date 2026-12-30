@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,7 +54,7 @@
       },
       "examples": [
         {
-          "sourceText": "Ich rufe dich zu meiner Feier.",
+          "sourceText": "Ich lade dich zu meiner Feier ein.",
           "targetText": "Te chem la petrecerea mea."
         }
       ]
@@ -91,12 +91,7 @@
       "targetText": "vecin"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "schweigen",
-      "targetText": "a tăcea"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich rufe dich morgen.",

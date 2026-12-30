@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,7 +43,7 @@
       },
       "source": "DEX, Wiktionary (for grătar)"
     },
-    "additional": "Metodă populară de gătit în aer liber, mai ales vara. Se poate folosi și 'a pregăti la grătar' sau 'a coace pe grătar'."
+    "additional": "Beliebt im Freien, vor allem im Sommer. Man sagt auch „a pregăti la grătar“."
   },
   "senses": [
     {
@@ -99,20 +99,7 @@
       "targetText": "vară"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "backen (im Ofen)",
-      "targetText": "a coace (la cuptor)"
-    },
-    {
-      "sourceText": "braten (in der Pfanne)",
-      "targetText": "a prăji"
-    },
-    {
-      "sourceText": "kochen (in Wasser)",
-      "targetText": "a fierbe"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich grille die Würstchen.",

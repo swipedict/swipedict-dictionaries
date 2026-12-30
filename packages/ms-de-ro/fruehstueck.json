@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -49,7 +49,7 @@
   "relatedWords": [
     {
       "sourceText": "Abendessen",
-      "targetText": "cina"
+      "targetText": "cină"
     },
     {
       "sourceText": "Brot",
@@ -64,12 +64,7 @@
       "targetText": "prânz"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Abendessen",
-      "targetText": "cina"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich frühstücke jeden Morgen um 7 Uhr.",

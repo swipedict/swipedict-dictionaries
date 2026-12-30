@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -52,8 +52,8 @@
       "targetText": "a scuza"
     },
     {
-      "sourceText": "Entschuldiger",
-      "targetText": "persoană care cere scuze"
+      "sourceText": "Ausrede",
+      "targetText": "pretext"
     },
     {
       "sourceText": "Fehler",
@@ -64,12 +64,7 @@
       "targetText": "iertare"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Vorwurf",
-      "targetText": "reproș"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Entschuldigung, kannst du mir helfen?",

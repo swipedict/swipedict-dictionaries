@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -50,8 +50,8 @@
       "targetText": "și"
     },
     {
-      "sourceText": "eben",
-      "targetText": "tocmai"
+      "sourceText": "genauso",
+      "targetText": "la fel"
     },
     {
       "sourceText": "gleichfalls",
@@ -62,12 +62,7 @@
       "targetText": "în plus"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "nicht",
-      "targetText": "nu"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich wünsche dir ebenfalls viel Erfolg.",

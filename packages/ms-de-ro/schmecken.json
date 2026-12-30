@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "gloss": "Spüren im Essen",
+      "gloss": "schmecken (von Speisen)",
       "explanation": {
         "sourceText": "Es bezieht sich auf die Empfindung von Geschmack bei Lebensmitteln.",
         "targetText": "Se referă la senzația gustativă a alimentelor."
@@ -87,16 +87,11 @@
       "targetText": "bucătărie"
     },
     {
-      "sourceText": "Trinken",
+      "sourceText": "trinken",
       "targetText": "a bea"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "riechen",
-      "targetText": "a mirosi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich schmecke die Gewürze.",

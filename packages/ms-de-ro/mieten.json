@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,7 +47,7 @@
   },
   "senses": [
     {
-      "gloss": "Leihen",
+      "gloss": "Dinge mieten oder vermieten",
       "explanation": {
         "sourceText": "Verwendung für die Nutzung von Gegenständen.",
         "targetText": "Folosit pentru utilizarea temporară a obiectelor."
@@ -80,11 +80,11 @@
   "relatedWords": [
     {
       "sourceText": "Miete",
-      "targetText": "chiria"
+      "targetText": "chirie"
     },
     {
       "sourceText": "Mieter",
-      "targetText": "chirias"
+      "targetText": "chiriaș"
     },
     {
       "sourceText": "Vertrag",
@@ -97,8 +97,8 @@
   ],
   "antonyms": [
     {
-      "sourceText": "verkaufen",
-      "targetText": "a vinde"
+      "sourceText": "vermieten",
+      "targetText": "a da în chirie"
     }
   ],
   "examples": [],

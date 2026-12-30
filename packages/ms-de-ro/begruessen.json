@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -58,19 +58,6 @@
           "targetText": "Ne-au salutat foarte prietenos."
         }
       ]
-    },
-    {
-      "gloss": "Gruß",
-      "explanation": {
-        "sourceText": "Bezieht sich auf den verbalen Ausdruck der Begrüßung.",
-        "targetText": "Se referă la exprimarea verbală a salutului."
-      },
-      "examples": [
-        {
-          "sourceText": "Wie geht's? Das ist mein Gruß.",
-          "targetText": "Ce mai faci? Acesta este salutul meu."
-        }
-      ]
     }
   ],
   "relatedWords": [
@@ -93,8 +80,8 @@
   ],
   "antonyms": [
     {
-      "sourceText": "verabschieden",
-      "targetText": "a rămas la revedere"
+      "sourceText": "sich verabschieden",
+      "targetText": "a-și lua rămas-bun"
     }
   ],
   "examples": [

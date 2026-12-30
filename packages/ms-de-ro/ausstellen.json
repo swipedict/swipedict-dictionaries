@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -60,14 +60,14 @@
       ]
     },
     {
-      "gloss": "ausstellen",
+      "gloss": "etwas darlegen",
       "explanation": {
         "sourceText": "Verwendet in einem Kontext der Präsentation oder Ausstellung.",
         "targetText": "Folosit în contextul prezentării sau expunerii."
       },
       "examples": [
         {
-          "sourceText": "Wir stellen unsere Ideen vor.",
+          "sourceText": "Wir legen unsere Ideen dar.",
           "targetText": "Noi expunem ideile noastre."
         }
       ]
@@ -91,12 +91,7 @@
       "targetText": "certificat"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "einziehen",
-      "targetText": "a intra"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich stelle die Bilder aus.",

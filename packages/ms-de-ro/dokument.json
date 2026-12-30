@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -64,28 +64,23 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "ausliefern",
-      "targetText": "a livra"
+      "sourceText": "Urkunde",
+      "targetText": "act"
     },
     {
-      "sourceText": "übergaben",
-      "targetText": "a transmite"
+      "sourceText": "Datei",
+      "targetText": "fișier"
     },
     {
-      "sourceText": "überreichen",
-      "targetText": "a oferi"
+      "sourceText": "Unterschrift",
+      "targetText": "semnătură"
     },
     {
       "sourceText": "vorlegen",
       "targetText": "a prezenta"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "entgegennehmen",
-      "targetText": "a primi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Bitte unterschreibe das Dokument.",

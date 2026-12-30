@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,7 +45,7 @@
       },
       "source": "Etymological Dictionaries, Wiktionary"
     },
-    "additional": "In Rumänien wird das Mittagsessen oft zu Hause gegessen und kann sehr üppig sein."
+    "additional": "In Rumänien wird das Mittagessen oft zu Hause gegessen und kann sehr üppig sein."
   },
   "relatedWords": [
     {
@@ -65,16 +65,7 @@
       "targetText": "gustare"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "abend",
-      "targetText": "seară"
-    },
-    {
-      "sourceText": "morgen",
-      "targetText": "dimineață"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Wir treffen uns um zwölf Uhr zum Mittagessen.",

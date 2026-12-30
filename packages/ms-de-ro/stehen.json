@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -46,23 +46,6 @@
     "additional": "Unregelmäßiges Verb der 1. Konjugation (-a). Es wird häufig im Zusammenhang mit dem Verweilen an einem Ort verwendet und hat auch verschiedene Formen für Standorte."
   },
   "senses": [
-    {
-      "gloss": "Standpunkt",
-      "explanation": {
-        "sourceText": "In verschiedenen Kontexten verwendet, um eine Position oder Haltung zu beschreiben.",
-        "targetText": "Folosit în contexte diferite pentru a descrie o poziție sau o atitudine."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich stehe auf deiner Seite.",
-          "targetText": "Sunt de partea ta."
-        },
-        {
-          "sourceText": "Sie steht fest zu ihrer Meinung.",
-          "targetText": "Ea își susține cu fermitate părerea."
-        }
-      ]
-    },
     {
       "gloss": "Verweilen",
       "explanation": {
@@ -98,7 +81,7 @@
   "antonyms": [
     {
       "sourceText": "liegen",
-      "targetText": "a zace"
+      "targetText": "a sta întins"
     }
   ],
   "examples": [

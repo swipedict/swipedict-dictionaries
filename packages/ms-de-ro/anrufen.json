@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -46,19 +46,6 @@
     "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Bedeutet, jemanden anzurufen oder zu kontaktieren."
   },
   "senses": [
-    {
-      "gloss": "Telefonanruf",
-      "explanation": {
-        "sourceText": "Bezieht sich auf die Handlung eines eingehenden oder ausgehenden Anrufs.",
-        "targetText": "Se referă la acțiunea unui apel telefonic primit sau efectuat."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich hatte ein wichtiges Gespräch am Telefon.",
-          "targetText": "Am avut o discuție importantă la telefon."
-        }
-      ]
-    },
     {
       "gloss": "telefonisch kontaktieren",
       "explanation": {
@@ -94,7 +81,7 @@
   "antonyms": [
     {
       "sourceText": "auflegen",
-      "targetText": "a termina"
+      "targetText": "a închide"
     }
   ],
   "examples": [

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -73,19 +73,6 @@
           "targetText": "Lucrările de construcție vor fi finalizate până la primăvară."
         }
       ]
-    },
-    {
-      "gloss": "Bauplan",
-      "explanation": {
-        "sourceText": "Dies bezieht sich auf den Entwurf eines Bauprojektes.",
-        "targetText": "Se referă la planul unui proiect de construcție."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Bauplan für das neue Stadion ist bereits genehmigt.",
-          "targetText": "Planul de construcție pentru noul stadion a fost deja aprobat."
-        }
-      ]
     }
   ],
   "relatedWords": [
@@ -108,8 +95,8 @@
   ],
   "antonyms": [
     {
-      "sourceText": "zerstören",
-      "targetText": "a distruge"
+      "sourceText": "Abriss",
+      "targetText": "demolare"
     }
   ],
   "examples": [

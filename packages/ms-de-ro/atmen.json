@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,22 +43,9 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). „Respirare“ spielt eine wichtige Rolle sowohl in der Medizin als auch in der Philosophie, wo es das Leben selbst symbolisiert."
+    "additional": "Verb der 1. Konjugation (-a): „respir, respiri, respiră“."
   },
   "senses": [
-    {
-      "gloss": "Atemnot",
-      "explanation": {
-        "sourceText": "'Atmen' beschreibt einen Zustand, halt ein Bild von Schwierigkeiten bei der Luftaufnahme.",
-        "targetText": "„Atmen“ descrie și starea de dificultate în respirație."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich habe Atemnot.",
-          "targetText": "Am dificultăți de respirație."
-        }
-      ]
-    },
     {
       "gloss": "Atmen (Luftbewegung)",
       "explanation": {
@@ -91,12 +78,7 @@
       "targetText": "oxigen"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "ertrinken",
-      "targetText": "a se îneca"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich atme tief ein.",

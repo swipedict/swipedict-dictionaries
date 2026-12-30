@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -83,8 +83,8 @@
       "targetText": "fel de mâncare"
     },
     {
-      "sourceText": "Kochen",
-      "targetText": "găti"
+      "sourceText": "kochen",
+      "targetText": "a găti"
     },
     {
       "sourceText": "Rezept",
@@ -95,12 +95,7 @@
       "targetText": "ingrediente"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verderben",
-      "targetText": "strica"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich bereite das Frühstück zu.",

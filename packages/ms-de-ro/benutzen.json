@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -81,7 +81,7 @@
       "examples": [
         {
           "sourceText": "Benutzt du die Software regelmäßig?",
-          "targetText": "Folosești software-ul regulat?"
+          "targetText": "Folosești software-ul în mod regulat?"
         }
       ]
     }
@@ -104,12 +104,7 @@
       "targetText": "unealtă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verschwendet",
-      "targetText": "a irosi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich benutze mein Handy.",
@@ -117,7 +112,7 @@
     },
     {
       "sourceText": "Benutzt du die Software regelmäßig?",
-      "targetText": "Folosești software-ul regulat?"
+      "targetText": "Folosești software-ul în mod regulat?"
     },
     {
       "sourceText": "Er benutzt das Werkzeug.",

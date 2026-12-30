@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -51,7 +51,7 @@
       "targetText": "a sparge (un sistem)"
     },
     {
-      "sourceText": "hacken (Substantiv)",
+      "sourceText": "Hacke",
       "targetText": "sapă"
     },
     {
@@ -63,16 +63,7 @@
       "targetText": "a toca"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verbinden",
-      "targetText": "a lega"
-    },
-    {
-      "sourceText": "zusammenfügen",
-      "targetText": "a asambla"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich hacke Holz für das Feuer.",

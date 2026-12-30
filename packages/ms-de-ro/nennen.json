@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -55,7 +55,7 @@
       "targetText": "denumire"
     },
     {
-      "sourceText": "Namen",
+      "sourceText": "Name",
       "targetText": "nume"
     },
     {
@@ -63,12 +63,7 @@
       "targetText": "titlu"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verschweigen",
-      "targetText": "a tăcea"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich nenne dich meinen Freund.",

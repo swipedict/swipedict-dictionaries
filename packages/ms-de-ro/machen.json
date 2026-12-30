@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -96,7 +96,7 @@
       "targetText": "mâncare"
     },
     {
-      "sourceText": "Lernen",
+      "sourceText": "lernen",
       "targetText": "a învăța"
     },
     {
@@ -104,12 +104,7 @@
       "targetText": "joc"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "vermeiden",
-      "targetText": "a evita"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich mache das Abendessen.",

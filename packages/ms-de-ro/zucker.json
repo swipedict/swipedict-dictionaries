@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -52,7 +52,7 @@
       "targetText": "conținut de zahăr"
     },
     {
-      "sourceText": "Zuckern",
+      "sourceText": "zuckern",
       "targetText": "a îndulci"
     },
     {
@@ -60,16 +60,11 @@
       "targetText": "bucată de zahăr"
     },
     {
-      "sourceText": "Zuckersüß",
+      "sourceText": "zuckersüß",
       "targetText": "dulce ca zahărul"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "bitter",
-      "targetText": "amar"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich nehme zwei Löffel Zucker in meinen Kaffee.",

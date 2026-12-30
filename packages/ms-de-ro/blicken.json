@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -48,10 +48,10 @@
   "relatedWords": [
     {
       "sourceText": "ansehen",
-      "targetText": "a analiza"
+      "targetText": "a privi"
     },
     {
-      "sourceText": "blick",
+      "sourceText": "Blick",
       "targetText": "privire"
     },
     {
@@ -63,12 +63,7 @@
       "targetText": "a vedea"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verstecken",
-      "targetText": "a ascunde"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich blicke aus dem Fenster.",

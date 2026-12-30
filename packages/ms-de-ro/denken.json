@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,7 +43,7 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Verb der 4. Konjugation (-i). Wird in vielen philosophischen, kreativen und alltäglichen Kontexten verwendet. Oft kombiniert mit „la“ für „nachdenken über...“."
+    "additional": "Verb der 4. Konjugation (-i). „Denken an“ oder „nachdenken über“ heißt „a se gândi la“."
   },
   "relatedWords": [
     {
@@ -55,7 +55,7 @@
       "targetText": "părere"
     },
     {
-      "sourceText": "Nachdenken",
+      "sourceText": "nachdenken",
       "targetText": "a medita"
     },
     {
@@ -63,12 +63,7 @@
       "targetText": "reflectare"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "vergessen",
-      "targetText": "a uita"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich denke oft an unsere Reise.",

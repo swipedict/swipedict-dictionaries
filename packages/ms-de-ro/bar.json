@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -44,33 +44,27 @@
         "targetText": "„Bar” a intrat în română din franceză, iar în franceză a venit din engleză."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "Das Wort wird sowohl im Plural als auch im Singular verwendet."
+    }
   },
   "relatedWords": [
     {
-      "sourceText": "Achten",
-      "targetText": "a acorda atenție"
+      "sourceText": "Getränk",
+      "targetText": "băutură"
     },
     {
-      "sourceText": "Gedächtnis",
-      "targetText": "memorie"
+      "sourceText": "Theke",
+      "targetText": "tejghea"
     },
     {
-      "sourceText": "Lernen",
-      "targetText": "învățare"
+      "sourceText": "Barkeeper",
+      "targetText": "barman"
     },
     {
-      "sourceText": "Wissen",
-      "targetText": "cunoaștere"
+      "sourceText": "Cocktail",
+      "targetText": "cocktail"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "erinnern",
-      "targetText": "a-și aminti"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich gehe heute Abend in die Bar.",

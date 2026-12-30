@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,19 +47,6 @@
   },
   "senses": [
     {
-      "gloss": "Abrechnung",
-      "explanation": {
-        "sourceText": "Die Aussage über die Zahlung in einem bestimmten Kontext.",
-        "targetText": "Declarația despre plată într-un anumit context."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Abrechnung erfolgt am Monatsende.",
-          "targetText": "Decontarea se face la sfârșitul lunii."
-        }
-      ]
-    },
-    {
       "gloss": "bezahlen",
       "explanation": {
         "sourceText": "Synonym zu 'zahlen', häufig verwendet.",
@@ -69,19 +56,6 @@
         {
           "sourceText": "Ich möchte die Rechnung bezahlen.",
           "targetText": "Vreau să plătesc factura."
-        }
-      ]
-    },
-    {
-      "gloss": "Zahlung",
-      "explanation": {
-        "sourceText": "Verwendet für den Prozess des Geldgebens.",
-        "targetText": "Folosit pentru procesul de a da bani."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Zahlung ist fällig.",
-          "targetText": "Plata este scadentă."
         }
       ]
     }
@@ -106,8 +80,8 @@
   ],
   "antonyms": [
     {
-      "sourceText": "nehmen",
-      "targetText": "a lua"
+      "sourceText": "kassieren",
+      "targetText": "a încasa"
     }
   ],
   "examples": [

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -71,19 +71,6 @@
           "targetText": "Eu șterg fișierul."
         }
       ]
-    },
-    {
-      "gloss": "stillschweigend entfernen",
-      "explanation": {
-        "sourceText": "Betrifft das Entfernen ohne Sichtbarkeit.",
-        "targetText": "Se referă la eliminarea fără a fi observată."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Informationen löschte ich stillschweigend.",
-          "targetText": "Am șters informațiile fără a le menționa."
-        }
-      ]
     }
   ],
   "relatedWords": [
@@ -106,8 +93,8 @@
   ],
   "antonyms": [
     {
-      "sourceText": "einschalten",
-      "targetText": "a activa"
+      "sourceText": "speichern",
+      "targetText": "a salva"
     }
   ],
   "examples": [

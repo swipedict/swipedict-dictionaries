@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -49,10 +49,10 @@
   },
   "senses": [
     {
-      "gloss": "trocken (emotionale Zustände)",
+      "gloss": "trocken (Körper)",
       "explanation": {
-        "sourceText": "Für Gefühle, die als 'trocken' beschrieben werden.",
-        "targetText": "Pentru sentimente descrise ca „uscat“."
+        "sourceText": "Wenn ein Körperteil keine Feuchtigkeit hat, zum Beispiel die Kehle.",
+        "targetText": "Când o parte a corpului nu are umezeală, de exemplu gâtul."
       },
       "examples": [
         {
@@ -109,7 +109,7 @@
   "antonyms": [
     {
       "sourceText": "nass",
-      "targetText": "umed"
+      "targetText": "ud"
     }
   ],
   "examples": [

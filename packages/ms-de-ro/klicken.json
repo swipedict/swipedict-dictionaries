@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -63,12 +63,7 @@
       "targetText": "buton"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "drücken",
-      "targetText": "a apăsa"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich klicke auf das Symbol, um das Programm zu öffnen.",

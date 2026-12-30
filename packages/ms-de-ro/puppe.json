@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,7 +45,7 @@
       },
       "source": "AI, Wiktionary"
     },
-    "additional": "Im Rumänien ist die Puppe ein beliebtes Spielzeug für Mädchen."
+    "additional": "Mehrzahl „păpuși“, mit Artikel „păpușa“."
   },
   "senses": [
     {
@@ -72,20 +72,15 @@
       "targetText": "copil"
     },
     {
-      "sourceText": "Sitzen",
-      "targetText": "a sta"
+      "sourceText": "Puppenhaus",
+      "targetText": "casă de păpuși"
     },
     {
       "sourceText": "Spielzeug",
       "targetText": "jucărie"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Junge",
-      "targetText": "băiat"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Das Mädchen spielt mit ihrer Puppe.",

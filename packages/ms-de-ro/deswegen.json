@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -42,15 +42,14 @@
         "targetText": "Expresia „din acest motiv“ înseamnă „din acest motiv“ și este o expresie comună pentru indicarea cauzelor."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "Wird oft in offiziellen Angelegenheiten verwendet."
+    }
   },
   "senses": [
     {
       "gloss": "daher",
       "explanation": {
-        "sourceText": "Seine Verwendung ist ähnlich wie 'warum'.",
-        "targetText": "Utilizarea sa este similară cu „de ce“."
+        "sourceText": "Nennt eine Folge, ähnlich wie „daher“.",
+        "targetText": "Exprimă o consecință, asemănător cu „de aceea”."
       },
       "examples": [
         {
@@ -87,16 +86,11 @@
       "targetText": "motive"
     },
     {
-      "sourceText": "ursache",
+      "sourceText": "Ursache",
       "targetText": "cauză"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "aus anderen Gründen",
-      "targetText": "nu din acest motiv"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Es ist laut, deswegen kann ich nicht schlafen.",

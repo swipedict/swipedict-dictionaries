@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -50,7 +50,7 @@
       "gloss": "ausschütten",
       "explanation": {
         "sourceText": "Verwendet für das Ausgießen einer Flüssigkeit.",
-        "targetText": "Folosit pentru a turna o lichidă dintr-un recipient."
+        "targetText": "Folosit pentru a turna un lichid dintr-un recipient."
       },
       "examples": [
         {
@@ -70,20 +70,15 @@
       "targetText": "găleată"
     },
     {
-      "sourceText": "Schütte",
-      "targetText": "a vărsa"
+      "sourceText": "gießen",
+      "targetText": "a turna"
     },
     {
       "sourceText": "Wasser",
       "targetText": "apă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "aufnehmen",
-      "targetText": "a lua"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich schütte das Wasser aus.",

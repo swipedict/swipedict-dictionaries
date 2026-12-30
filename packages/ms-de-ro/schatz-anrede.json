@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -49,8 +49,8 @@
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Geliebte/r",
-      "targetText": "dragoste"
+      "sourceText": "Geliebte",
+      "targetText": "iubită"
     },
     {
       "sourceText": "Kosewort",
@@ -65,12 +65,7 @@
       "targetText": "comoară"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Fremder",
-      "targetText": "străin"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Hallo, mein Schatz! Wie war dein Tag?",

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "AI",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -66,24 +66,19 @@
       "targetText": "a mânca"
     },
     {
-      "sourceText": "getreide",
+      "sourceText": "Getreide",
       "targetText": "cereale"
     },
     {
-      "sourceText": "snack",
+      "sourceText": "Snack",
       "targetText": "gustare"
     },
     {
-      "sourceText": "zahn",
+      "sourceText": "Zahn",
       "targetText": "dinte"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "schlucken",
-      "targetText": "înghiți"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich kaue das Brot.",

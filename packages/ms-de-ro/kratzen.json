@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Vor lauter Jucken kratzt er sich wund.",
-          "targetText": "El se zgârie de mâncărime."
+          "sourceText": "Er zerkratzt sich den Arm, weil es juckt.",
+          "targetText": "Își zgârie brațul din cauza mâncărimii."
         }
       ]
     }
@@ -84,7 +84,7 @@
     },
     {
       "sourceText": "Kratzer",
-      "targetText": "zgârieturi"
+      "targetText": "zgârietură"
     },
     {
       "sourceText": "Schmerz",

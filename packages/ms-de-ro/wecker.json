@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,8 +43,7 @@
         "targetText": "Termenul este format de la „ceas”, împrumutat din slavona veche „časŭ” („timp, oră”), și „a deștepta”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "Zusammensetzung aus Substantiv und Partizip Präsens als Adjektiv."
+    }
   },
   "senses": [],
   "relatedWords": [
@@ -61,16 +60,11 @@
       "targetText": "ceas"
     },
     {
-      "sourceText": "Wecken",
+      "sourceText": "wecken",
       "targetText": "a trezi"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Schlafen",
-      "targetText": "a dormi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich stelle den Wecker auf 7 Uhr.",

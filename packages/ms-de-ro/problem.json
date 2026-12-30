@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -44,33 +44,27 @@
         "targetText": "Cuvântul românesc „problemă“ provine din latinescul „problema“ și desemnează o situație dificilă sau o întrebare care trebuie rezolvată. Cuvântul a intrat în română pe filieră franceză, din „problème”."
       },
       "source": "Etymological Dictionaries, Wiktionary"
-    },
-    "additional": "Problemele werden oft als Herausforderungen betrachtet, die es zu bewältigen gilt."
+    }
   },
   "relatedWords": [
     {
-      "sourceText": "Abholung",
-      "targetText": "ridicare"
+      "sourceText": "Lösung",
+      "targetText": "soluție"
     },
     {
-      "sourceText": "Lieferung",
-      "targetText": "livrare"
+      "sourceText": "Schwierigkeit",
+      "targetText": "dificultate"
     },
     {
-      "sourceText": "überreichen",
-      "targetText": "a înmâna"
+      "sourceText": "Frage",
+      "targetText": "întrebare"
     },
     {
-      "sourceText": "Vorlage",
-      "targetText": "prezentare"
+      "sourceText": "Fehler",
+      "targetText": "greșeală"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "bekommen",
-      "targetText": "a primi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich habe ein Problem mit meinem Computer.",

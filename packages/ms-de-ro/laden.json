@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich lade die App.",
-          "targetText": "Încărc aplicația."
+          "sourceText": "Ich lade die Datei hoch.",
+          "targetText": "Încarc fișierul."
         }
       ]
     }
@@ -79,12 +79,12 @@
       "targetText": "mașină"
     },
     {
-      "sourceText": "Bett",
-      "targetText": "pat"
+      "sourceText": "Lkw",
+      "targetText": "camion"
     },
     {
-      "sourceText": "Essen",
-      "targetText": "mâncare"
+      "sourceText": "Ladung",
+      "targetText": "încărcătură"
     },
     {
       "sourceText": "Koffer",

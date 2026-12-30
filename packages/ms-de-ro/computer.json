@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 6,
+    "contentVersion": 7,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -51,7 +51,7 @@
     {
       "gloss": "Calculator (Gerät)",
       "explanation": {
-        "sourceText": "Wie im Deutschen: dient anstelle eines Computers.",
+        "sourceText": "Elektronisches Gerät zum Rechnen und zur Datenverarbeitung.",
         "targetText": "Dispozitiv folosit pentru calcul și procesare de date."
       },
       "examples": [
@@ -93,12 +93,7 @@
       "targetText": "tastatură"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Papier",
-      "targetText": "document"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Mein Computer ist sehr schnell.",

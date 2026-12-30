@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,8 +47,8 @@
   },
   "relatedWords": [
     {
-      "sourceText": "Kussmund",
-      "targetText": "buze sărutătoare"
+      "sourceText": "Kuss",
+      "targetText": "sărut"
     },
     {
       "sourceText": "Liebe",
@@ -63,12 +63,7 @@
       "targetText": "afecțiune"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "abstoßen",
-      "targetText": "respinge"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich küsse meine Mutter.",

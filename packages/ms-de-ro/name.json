@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -77,28 +77,23 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "abliefern",
-      "targetText": "a livra"
+      "sourceText": "Vorname",
+      "targetText": "prenume"
     },
     {
-      "sourceText": "spenden",
-      "targetText": "a dona"
+      "sourceText": "Nachname",
+      "targetText": "nume de familie"
     },
     {
-      "sourceText": "überreichen",
-      "targetText": "a înmâna"
+      "sourceText": "Spitzname",
+      "targetText": "poreclă"
     },
     {
-      "sourceText": "verschicken",
-      "targetText": "a trimite"
+      "sourceText": "heißen",
+      "targetText": "a se numi"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "entgegennehmen",
-      "targetText": "a primi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Mein Name ist Anna.",

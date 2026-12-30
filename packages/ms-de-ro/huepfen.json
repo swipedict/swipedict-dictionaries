@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -79,24 +79,19 @@
       "targetText": "mișcare"
     },
     {
-      "sourceText": "Laufen",
+      "sourceText": "laufen",
       "targetText": "a alerga"
     },
     {
-      "sourceText": "Spielen",
+      "sourceText": "spielen",
       "targetText": "a se juca"
     },
     {
-      "sourceText": "Springen",
+      "sourceText": "springen",
       "targetText": "a sări"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "fallen",
-      "targetText": "a cădea"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich hüpfe im Park.",

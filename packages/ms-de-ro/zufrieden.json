@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -48,15 +48,15 @@
   },
   "senses": [
     {
-      "gloss": "Frieden",
+      "gloss": "zufrieden (innere Ruhe)",
       "explanation": {
         "sourceText": "'Mulțumit' kann auch Frieden darstellen, wenn du innerlich ruhig bist.",
         "targetText": "'Mulțumit' poate exprima și pace interioară, când ești liniștit în suflet."
       },
       "examples": [
         {
-          "sourceText": "Ich fühle Zufriedenheit in meinem Herzen.",
-          "targetText": "Simt mulțumire în inima mea."
+          "sourceText": "Ich bin mit meinem Leben zufrieden.",
+          "targetText": "Sunt mulțumit de viața mea."
         }
       ]
     },
@@ -81,11 +81,11 @@
     },
     {
       "sourceText": "Glück",
-      "targetText": "noroc"
+      "targetText": "fericire"
     },
     {
       "sourceText": "Wohlbefinden",
-      "targetText": "binestare"
+      "targetText": "bunăstare"
     },
     {
       "sourceText": "Zufriedenheit",

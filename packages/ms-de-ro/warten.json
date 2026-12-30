@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,28 +47,23 @@
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Erwarten",
-      "targetText": "a aștepta (cu o conotație de anticipare)"
+      "sourceText": "erwarten",
+      "targetText": "a se aștepta la"
     },
     {
       "sourceText": "Geduld",
       "targetText": "răbdare"
     },
     {
-      "sourceText": "Verzögern",
+      "sourceText": "verzögern",
       "targetText": "a întârzia"
     },
     {
-      "sourceText": "Warten auf",
+      "sourceText": "warten auf",
       "targetText": "a aștepta pe cineva"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "eilen",
-      "targetText": "a se grăbi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich warte auf den Bus.",

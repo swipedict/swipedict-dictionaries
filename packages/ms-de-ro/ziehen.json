@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,11 +43,11 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Verb der 3. Konjugation (-e). Weitgehend verwendet in physischen und metaphorischen Kontexten, z.B. „jemanden ziehen“. Es hat eine enge Beziehung zu „a purta“ (tragen)."
+    "additional": "Verb der 3. Konjugation (-e): „trag, tragi, trage“."
   },
   "senses": [
     {
-      "gloss": "Anziehen",
+      "gloss": "heranziehen",
       "explanation": {
         "sourceText": "Im Sinne von 'jemand zieht etwas an sich heran'.",
         "targetText": "În sensul de a atrage ceva către sine."
@@ -60,10 +60,10 @@
       ]
     },
     {
-      "gloss": "Entfernen",
+      "gloss": "näher ziehen",
       "explanation": {
-        "sourceText": "In einem Kontext des Herausziehens oder Auseinanderziehens.",
-        "targetText": "Acțiunea de a scoate sau separa prin tragere."
+        "sourceText": "Etwas durch Ziehen näher heranholen.",
+        "targetText": "A aduce ceva mai aproape trăgând."
       },
       "examples": [
         {
@@ -92,15 +92,15 @@
       "targetText": "mișcare"
     },
     {
-      "sourceText": "Heben",
+      "sourceText": "heben",
       "targetText": "a ridica"
     },
     {
-      "sourceText": "Schieben",
+      "sourceText": "schieben",
       "targetText": "a împinge"
     },
     {
-      "sourceText": "Transportieren",
+      "sourceText": "transportieren",
       "targetText": "a transporta"
     }
   ],

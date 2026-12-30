@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -64,28 +64,23 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "abliefern",
-      "targetText": "a livra"
+      "sourceText": "Musik",
+      "targetText": "muzică"
     },
     {
-      "sourceText": "entgeben",
-      "targetText": "a oferi"
+      "sourceText": "Platte",
+      "targetText": "disc"
     },
     {
-      "sourceText": "geben",
-      "targetText": "a oferi"
+      "sourceText": "CD-Player",
+      "targetText": "CD player"
     },
     {
-      "sourceText": "überreichen",
-      "targetText": "a înmâna"
+      "sourceText": "Album",
+      "targetText": "album"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "behalten",
-      "targetText": "a păstra"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich habe die neue CD von meinem Lieblingskünstler gekauft.",

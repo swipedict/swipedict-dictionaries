@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -55,7 +55,7 @@
       "targetText": "mâini"
     },
     {
-      "sourceText": "Krabbeln",
+      "sourceText": "krabbeln",
       "targetText": "a se târî"
     },
     {
@@ -63,12 +63,7 @@
       "targetText": "animal"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "laufen",
-      "targetText": "a alerga"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich krieche über den Boden.",

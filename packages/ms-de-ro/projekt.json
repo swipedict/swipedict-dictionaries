@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -58,19 +58,6 @@
         {
           "sourceText": "Das Projekt erfordert viel Planung.",
           "targetText": "Proiectul necesită multă planificare."
-        }
-      ]
-    },
-    {
-      "gloss": "Projektdokumentation",
-      "explanation": {
-        "sourceText": "Betrifft die Dokumentation von Projektfortschritten.",
-        "targetText": "Se referă la documentarea progresului proiectului."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Projektdokumentation muss rechtzeitig abgeschlossen werden.",
-          "targetText": "Documentația proiectului trebuie finalizată la timp."
         }
       ]
     }
@@ -117,20 +104,7 @@
       "targetText": "obiectiv"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Routine",
-      "targetText": "rutină"
-    },
-    {
-      "sourceText": "Stillstand",
-      "targetText": "stagnare"
-    },
-    {
-      "sourceText": "Zufall",
-      "targetText": "întâmplare"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Das Projekt wird nächste Woche starten.",

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -64,12 +64,7 @@
       "targetText": "număr"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "eins",
-      "targetText": "unu"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Die Zahl Null ist weder positiv noch negativ.",

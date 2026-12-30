@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -77,28 +77,23 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "abliefern",
-      "targetText": "a preda"
+      "sourceText": "Umwelt",
+      "targetText": "mediu înconjurător"
     },
     {
-      "sourceText": "ausgeben",
-      "targetText": "a cheltui"
+      "sourceText": "Landschaft",
+      "targetText": "peisaj"
     },
     {
-      "sourceText": "liefern",
-      "targetText": "a livra"
+      "sourceText": "natürlich",
+      "targetText": "natural"
     },
     {
-      "sourceText": "überreichen",
-      "targetText": "a înmâna"
+      "sourceText": "Wald",
+      "targetText": "pădure"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "nehmen",
-      "targetText": "a lua"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich liebe die Natur.",

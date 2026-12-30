@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -46,19 +46,6 @@
     "additional": "„A vizita“ wird häufig verwendet, um den Besuch bei Personen oder Orten zu beschreiben."
   },
   "senses": [
-    {
-      "gloss": "Besuchszeit",
-      "explanation": {
-        "sourceText": "Der Zeitraum, in dem jemand besucht wird.",
-        "targetText": "Perioada în care are loc o vizită."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Besuchszeit ist von 3 bis 5 Uhr.",
-          "targetText": "Programul de vizite este de la 3 la 5."
-        }
-      ]
-    },
     {
       "gloss": "Besucht werden",
       "explanation": {
@@ -94,7 +81,7 @@
   "antonyms": [
     {
       "sourceText": "verlassen",
-      "targetText": "a pleca"
+      "targetText": "a părăsi"
     }
   ],
   "examples": [

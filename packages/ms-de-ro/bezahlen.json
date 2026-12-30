@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "gloss": "Plati pentru un produs",
+      "gloss": "ein Produkt bezahlen",
       "explanation": {
         "sourceText": "Das Wort wird auch verwendet, um den Kauf eines Produkts zu beschreiben.",
         "targetText": "Cuvântul este folosit și pentru a descrie plata pentru un produs."
@@ -112,10 +112,6 @@
     {
       "sourceText": "eintreiben",
       "targetText": "a încasa"
-    },
-    {
-      "sourceText": "schulden",
-      "targetText": "a datora"
     }
   ],
   "examples": [

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -79,7 +79,7 @@
       "targetText": "prieten"
     },
     {
-      "sourceText": "Helfen",
+      "sourceText": "helfen",
       "targetText": "a ajuta"
     },
     {
@@ -91,12 +91,7 @@
       "targetText": "scop"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verderben",
-      "targetText": "distruge"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich diene dem Volk.",

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -69,7 +69,7 @@
     },
     {
       "sourceText": "Kalender",
-      "targetText": "calendariu"
+      "targetText": "calendar"
     },
     {
       "sourceText": "Montag",
@@ -80,12 +80,7 @@
       "targetText": "sfârșit de săptămână"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Tag",
-      "targetText": "zi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Die Woche beginnt am Montag.",

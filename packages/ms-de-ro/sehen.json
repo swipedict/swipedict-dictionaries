@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -59,16 +59,11 @@
       "targetText": "a putea vedea"
     },
     {
-      "sourceText": "Visier",
-      "targetText": "vizor"
+      "sourceText": "Brille",
+      "targetText": "ochelari"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verstecken",
-      "targetText": "a ascunde"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich sehe den Sonnenuntergang.",

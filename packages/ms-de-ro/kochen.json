@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -46,19 +46,6 @@
     "additional": "„A găti“ wird in vielen kulinarischen Kontexten verwendet und reicht von der Zubereitung einfacher Gerichte bis hin zu komplexen Rezepten."
   },
   "senses": [
-    {
-      "gloss": "Emotionen kochen",
-      "explanation": {
-        "sourceText": "Im übertragenen Sinne für starke Emotionen verwendet.",
-        "targetText": "Folosit metaforic pentru emoții puternice."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Gemüter kochen über.",
-          "targetText": "Spiritele se încing."
-        }
-      ]
-    },
     {
       "gloss": "Kochen als Zubereiten",
       "explanation": {
@@ -95,12 +82,7 @@
       "targetText": "ingrediente"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "essen",
-      "targetText": "a mânca"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich koche eine Suppe.",

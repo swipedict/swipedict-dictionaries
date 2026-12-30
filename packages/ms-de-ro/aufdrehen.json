@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -60,19 +60,6 @@
       ]
     },
     {
-      "gloss": "auseinandernehmen",
-      "explanation": {
-        "sourceText": "Mit „a desface“ sagt man auch, dass man ein Gerät in seine Teile zerlegt.",
-        "targetText": "„A desface” înseamnă și a demonta un aparat în părțile lui."
-      },
-      "examples": [
-        {
-          "sourceText": "Wir bauen den Ventilator auseinander.",
-          "targetText": "Noi desfacem ventilatorul."
-        }
-      ]
-    },
-    {
       "gloss": "Wasserhahn aufdrehen",
       "explanation": {
         "sourceText": "Das Öffnen des Wasserhahns durch Drehen des Griffs.",
@@ -93,15 +80,15 @@
     },
     {
       "sourceText": "Regler",
-      "targetText": "reglator"
+      "targetText": "regulator"
     },
     {
-      "sourceText": "Robinet",
+      "sourceText": "Wasserhahn",
       "targetText": "robinet"
     },
     {
-      "sourceText": "Tür",
-      "targetText": "ușă"
+      "sourceText": "Deckel",
+      "targetText": "capac"
     }
   ],
   "antonyms": [

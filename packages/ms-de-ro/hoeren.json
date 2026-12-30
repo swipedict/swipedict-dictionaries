@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,16 +43,16 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb der 4. Konjugation (-i). Wird oft verwendet, um das Hören im Sinne des Verstehens zu beschreiben."
+    "additional": "Verb der 4. Konjugation (-i): „aud, auzi, aude“. Zuhören heißt „a asculta“."
   },
   "relatedWords": [
     {
       "sourceText": "Geräusch",
-      "targetText": "sunet"
+      "targetText": "zgomot"
     },
     {
       "sourceText": "Laut",
-      "targetText": "zgomot"
+      "targetText": "sunet"
     },
     {
       "sourceText": "Musik",
@@ -63,12 +63,7 @@
       "targetText": "voce"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "sehen",
-      "targetText": "a vedea"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich höre die Musik laut.",

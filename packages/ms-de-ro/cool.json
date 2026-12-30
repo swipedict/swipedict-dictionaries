@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -75,28 +75,23 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "abliefern",
-      "targetText": "a aduce"
+      "sourceText": "lässig",
+      "targetText": "relaxat"
     },
     {
-      "sourceText": "liefern",
-      "targetText": "a livra"
+      "sourceText": "toll",
+      "targetText": "grozav"
     },
     {
-      "sourceText": "übergeben",
-      "targetText": "a preda"
+      "sourceText": "modern",
+      "targetText": "modern"
     },
     {
-      "sourceText": "überreichen",
-      "targetText": "a înmâna"
+      "sourceText": "entspannt",
+      "targetText": "destins"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "behalten",
-      "targetText": "a păstra"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Er hat einen coolen Stil.",

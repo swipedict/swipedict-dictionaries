@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -49,19 +49,6 @@
   },
   "senses": [
     {
-      "gloss": "Schimpfwort",
-      "explanation": {
-        "sourceText": "'Cuvânt' kann auch als Schimpfwort oder unhöflicher Ausdruck verwendet werden.",
-        "targetText": "'Cuvânt' poate fi folosit și ca insultă sau expresie nepoliticoasă."
-      },
-      "examples": [
-        {
-          "sourceText": "Sein Wort war äußerst unhöflich.",
-          "targetText": "Vorba lui a fost extrem de nepoliticoasă."
-        }
-      ]
-    },
-    {
       "gloss": "Wort (Sprache)",
       "explanation": {
         "sourceText": "Das Wort 'cuvânt' bezeichnet die Grundbausteine der Sprache.",
@@ -77,28 +64,23 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "abliefern",
-      "targetText": "a livra"
+      "sourceText": "Satz",
+      "targetText": "propoziție"
     },
     {
-      "sourceText": "geben",
-      "targetText": "a oferi"
+      "sourceText": "Sprache",
+      "targetText": "limbă"
     },
     {
-      "sourceText": "reichen",
-      "targetText": "a întinde"
+      "sourceText": "Wörterbuch",
+      "targetText": "dicționar"
     },
     {
-      "sourceText": "überreichen",
-      "targetText": "a înmâna"
+      "sourceText": "Buchstabe",
+      "targetText": "literă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "nehmen",
-      "targetText": "a lua"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Jedes Wort hat seine Bedeutung.",

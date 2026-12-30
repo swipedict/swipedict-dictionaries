@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -44,12 +44,11 @@
         "targetText": "Termenul combină „stație“, derivat din latină, cu „autobuz“, un împrumut din franceză."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "Alle großen Städte in Rumänien haben ausgebaute Busstationen mit Wartebereichen."
+    }
   },
   "senses": [
     {
-      "gloss": "Bushaltstelle (Busstation)",
+      "gloss": "Bushaltestelle (Busstation)",
       "explanation": {
         "sourceText": "Ein Platz, wo Busse anhalten, um Passagiere zu befördern.",
         "targetText": "Un loc unde autobuzele opresc pentru a îmbarca sau debarca pasageri."
@@ -58,19 +57,6 @@
         {
           "sourceText": "Wo ist die nächste Bushaltestelle?",
           "targetText": "Unde este cea mai apropiată stație de autobuz?"
-        }
-      ]
-    },
-    {
-      "gloss": "Sammelpunkt",
-      "explanation": {
-        "sourceText": "Ein allgemeiner Sammelpunkt für Passagiere.",
-        "targetText": "Un punct de adunare pentru pasageri."
-      },
-      "examples": [
-        {
-          "sourceText": "An der Bushaltestelle stehen viele Passagiere.",
-          "targetText": "La stația de autobuz stau mulți pasageri."
         }
       ]
     }
@@ -93,12 +79,7 @@
       "targetText": "coadă de așteptare"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Fahrzeug",
-      "targetText": "mașină"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Die nächste Bushaltestelle ist gleich um die Ecke.",

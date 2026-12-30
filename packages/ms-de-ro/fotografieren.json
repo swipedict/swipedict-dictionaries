@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -56,19 +56,14 @@
     },
     {
       "sourceText": "Kamera",
-      "targetText": "cameră"
+      "targetText": "aparat foto"
     },
     {
       "sourceText": "Schnappschuss",
       "targetText": "instantaneu"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "löschen",
-      "targetText": "a șterge"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich fotografiere die Landschaft.",

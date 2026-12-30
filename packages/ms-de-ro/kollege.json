@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -73,8 +73,8 @@
       },
       "examples": [
         {
-          "sourceText": "Wir haben gemeinsam in der Bibliothek gelernt.",
-          "targetText": "Am învățat împreună în bibliotecă."
+          "sourceText": "Mein Studienkollege lernt in der Bibliothek.",
+          "targetText": "Colegul meu de facultate învață la bibliotecă."
         }
       ]
     }
@@ -97,12 +97,7 @@
       "targetText": "echipă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Gegner",
-      "targetText": "adversar"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Mein Kollege hat die Präsentation vorbereitet.",

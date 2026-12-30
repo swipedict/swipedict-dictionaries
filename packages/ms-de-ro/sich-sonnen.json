@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -48,7 +48,7 @@
   "relatedWords": [
     {
       "sourceText": "Bräune",
-      "targetText": "bronzează"
+      "targetText": "bronz"
     },
     {
       "sourceText": "Sonne",
@@ -56,19 +56,14 @@
     },
     {
       "sourceText": "Sonnenbad",
-      "targetText": "băi de soare"
+      "targetText": "baie de soare"
     },
     {
       "sourceText": "sonnig",
       "targetText": "însorit"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "sich verstecken",
-      "targetText": "a se ascunde"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich sonne mich gern am Strand im Sommer.",

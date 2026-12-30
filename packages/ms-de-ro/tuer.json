@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -64,16 +64,7 @@
       "targetText": "poartă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "geschlossen",
-      "targetText": "închis"
-    },
-    {
-      "sourceText": "offen",
-      "targetText": "deschis"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Die Tür ist geschlossen.",

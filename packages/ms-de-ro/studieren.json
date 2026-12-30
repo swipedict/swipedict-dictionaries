@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,42 +45,15 @@
     },
     "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Im Rumänischen wird es oft in akademischen Zusammenhängen verwendet, ähnlich wie im Deutschen."
   },
-  "senses": [
-    {
-      "gloss": "Studierender",
-      "explanation": {
-        "sourceText": "Ein 'Studierender' ist jemand, der lernt oder studiert.",
-        "targetText": "„Studierender“ este o persoană care învață sau studiază."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Studierende hat viele Fragen.",
-          "targetText": "Studentul are multe întrebări."
-        }
-      ]
-    },
-    {
-      "gloss": "Studium",
-      "explanation": {
-        "sourceText": "Das Wort 'Studium' wird verwendet, um den akademischen Prozess zu beschreiben.",
-        "targetText": "Cuvântul „studium“ descrie procesul academic de învățare."
-      },
-      "examples": [
-        {
-          "sourceText": "Mein Studium beginnt im Oktober.",
-          "targetText": "Studiile mele încep în octombrie."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Kurs",
       "targetText": "curs"
     },
     {
-      "sourceText": "Lernen",
-      "targetText": "învățare"
+      "sourceText": "lernen",
+      "targetText": "a învăța"
     },
     {
       "sourceText": "Student",

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -52,7 +52,7 @@
       "targetText": "asistență"
     },
     {
-      "sourceText": "Helfen",
+      "sourceText": "helfen",
       "targetText": "a ajuta"
     },
     {
@@ -64,12 +64,7 @@
       "targetText": "sprijin"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Hindernis",
-      "targetText": "obstacol"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich brauche Hilfe bei den Hausaufgaben.",

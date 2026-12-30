@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -44,8 +44,7 @@
         "targetText": "„Tren” provine din franțuzescul „train”, de la „traîner” (a trage)."
       },
       "source": "Wiktionary, Etymological Dictionaries"
-    },
-    "additional": "„Tren“ wird in vielen Ländern als Synonym für „Zug“ verwendet, insbesondere in den romanischen Sprachen."
+    }
   },
   "senses": [
     {
@@ -80,12 +79,7 @@
       "targetText": "călătorie cu trenul"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Auto",
-      "targetText": "vehicul"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Der Zug fährt um 10 Uhr ab.",

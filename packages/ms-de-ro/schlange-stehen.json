@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,7 +54,7 @@
       "targetText": "rând"
     },
     {
-      "sourceText": "Warten",
+      "sourceText": "warten",
       "targetText": "a aștepta"
     },
     {
@@ -62,12 +62,7 @@
       "targetText": "coadă de așteptare"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "direkt bedient werden",
-      "targetText": "a fi servit direct"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich musste lange Schlange stehen, um Tickets zu kaufen.",

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -42,12 +42,12 @@
       },
       "source": "Dicționare etimologice românești și franceze"
     },
-    "additional": "Verb regulat, conjugat cu terminația -a."
+    "additional": "Verb der 1. Konjugation (-a): „claxonez, claxonezi, claxonează“."
   },
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "das Horn",
+      "sourceText": "Hupe",
       "targetText": "claxon"
     },
     {
@@ -63,12 +63,7 @@
       "targetText": "a avertiza"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "leise fahren",
-      "targetText": "a merge încet și fără zgomot"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich hupte, um die Fußgänger zu warnen.",

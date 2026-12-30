@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,27 +43,14 @@
       },
       "source": "AI, Wiktionary"
     },
-    "additional": "„A bate“ kann in vielen Kontexten verwendet werden, von physischen Aktionen bis hin zu metaphorischen Ausdrücken wie z.B. das „Schlagen eines neuen Weges“."
+    "additional": "„A bate“ heißt auch „schlagen“. „A bate la ușă“ heißt „an die Tür klopfen“."
   },
   "senses": [
     {
-      "gloss": "Klopfen zur Begrüßung",
-      "explanation": {
-        "sourceText": "'A bate' kann verwendet werden, um zur Begrüßung zu klopfen.",
-        "targetText": "„A bate“ poate fi folosit pentru a bate la salut."
-      },
-      "examples": [
-        {
-          "sourceText": "Sie klopfen zur Begrüßung.",
-          "targetText": "Ei bat pentru salut."
-        }
-      ]
-    },
-    {
       "gloss": "Laut klopfen",
       "explanation": {
-        "sourceText": "'A bate' kann auch bedeutet 'laut schlagen'.",
-        "targetText": "„A bate“ poate însemna și „a lovi tare“."
+        "sourceText": "„A bate“ kann auch „laut schlagen“ bedeuten.",
+        "targetText": "„A bate” poate însemna și „a lovi tare”."
       },
       "examples": [
         {
@@ -104,12 +91,7 @@
       "targetText": "perete"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "leise",
-      "targetText": "tăcut"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Es klopft an der Tür.",

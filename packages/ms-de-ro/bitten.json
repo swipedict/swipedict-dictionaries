@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -80,7 +80,7 @@
     },
     {
       "sourceText": "Bitte",
-      "targetText": "rugăciune"
+      "targetText": "rugăminte"
     },
     {
       "sourceText": "Freund",
@@ -91,12 +91,7 @@
       "targetText": "ajutor"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "antworten",
-      "targetText": "a răspunde"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich bitte um deine Unterstützung.",

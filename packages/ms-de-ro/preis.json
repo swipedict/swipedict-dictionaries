@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -44,8 +44,7 @@
         "targetText": "Cuvântul românesc „preț“ provine din latinescul „pretium“ și desemnează valoarea stabilită pentru bunuri sau servicii."
       },
       "source": "Etymological Dictionaries, Wiktionary"
-    },
-    "additional": "Prețuri werden in Geschäften, Restaurants und Märkten angegeben."
+    }
   },
   "senses": [
     {
@@ -93,12 +92,7 @@
       "targetText": "plată"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "wertlos",
-      "targetText": "fără valoare"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Der Preis für das Auto ist zu hoch.",

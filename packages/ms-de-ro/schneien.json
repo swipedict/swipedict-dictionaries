@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -52,7 +52,7 @@
     },
     {
       "sourceText": "kalt",
-      "targetText": "frig"
+      "targetText": "rece"
     },
     {
       "sourceText": "Schnee",
@@ -60,15 +60,10 @@
     },
     {
       "sourceText": "Winter",
-      "targetText": "iarna"
+      "targetText": "iarnă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "regnen",
-      "targetText": "a ploua"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Es schneit heute den ganzen Tag.",

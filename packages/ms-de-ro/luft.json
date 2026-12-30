@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -44,12 +44,11 @@
         "targetText": "„Aer“ provine din latină, din „aer“, care a fost preluat prin greaca „ἀήρ“ (aer) și înseamnă „aer“."
       },
       "source": "Etymological Dictionaries, Wiktionary"
-    },
-    "additional": "„Aer“ beschreibt nicht nur die Luft, sondern kann auch als Metapher für Freiheit verwendet werden."
+    }
   },
   "relatedWords": [
     {
-      "sourceText": "Atmen",
+      "sourceText": "atmen",
       "targetText": "a respira"
     },
     {
@@ -65,12 +64,7 @@
       "targetText": "vânt"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Wasser",
-      "targetText": "lichid"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Die Luft ist frisch und rein.",

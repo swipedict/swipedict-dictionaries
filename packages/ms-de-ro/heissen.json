@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -51,8 +51,8 @@
       "targetText": "a numi"
     },
     {
-      "sourceText": "Beruf",
-      "targetText": "meserie"
+      "sourceText": "Vorname",
+      "targetText": "prenume"
     },
     {
       "sourceText": "Identität",
@@ -63,12 +63,7 @@
       "targetText": "nume"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "vergessen",
-      "targetText": "a uita"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich heiße Maria.",

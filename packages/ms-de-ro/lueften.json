@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -59,16 +59,11 @@
       "targetText": "aer"
     },
     {
-      "sourceText": "lüften (Nomen)",
+      "sourceText": "Lüften",
       "targetText": "aerisire"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "abdichten",
-      "targetText": "a izola"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich lüfte das Zimmer jeden Morgen.",

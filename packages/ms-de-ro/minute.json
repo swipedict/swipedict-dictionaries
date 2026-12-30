@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -49,7 +49,7 @@
   },
   "senses": [
     {
-      "gloss": "Minut (in der Uhrzeit)",
+      "gloss": "Minute (in der Uhrzeit)",
       "explanation": {
         "sourceText": "Zeitangabe in Stunden und Minuten.",
         "targetText": "Indică minutele în cadrul orei."
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "gloss": "Minut (kurze Zeit)",
+      "gloss": "Minute (kurze Zeit)",
       "explanation": {
         "sourceText": "Auch verwendet, um eine kurze Zeitspanne zu beschreiben.",
         "targetText": "Este folosit și pentru a descrie o perioadă scurtă de timp."
@@ -106,12 +106,7 @@
       "targetText": "săptămână"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Stunde",
-      "targetText": "oră"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Eine Minute ist sehr kurz.",

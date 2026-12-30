@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,10 +47,10 @@
   },
   "senses": [
     {
-      "gloss": "Erregen",
+      "gloss": "laut rufen",
       "explanation": {
-        "sourceText": "Im übertragenen Sinne kann es auch Wut oder Aufregung beinhalten.",
-        "targetText": "Poate însemna și furie sau agitație în sens figurat."
+        "sourceText": "Laut rufen, zum Beispiel aus Not, Wut oder Aufregung.",
+        "targetText": "A striga tare, de exemplu la nevoie, de furie sau de agitație."
       },
       "examples": [
         {
@@ -62,7 +62,7 @@
     {
       "gloss": "stark rufen",
       "explanation": {
-        "sourceText": "Gebrauch im Sinne von laut emotionalem Überählen.",
+        "sourceText": "Laut rufen, oft aus einem starken Gefühl heraus.",
         "targetText": "Folosit pentru a exprima un strigăt puternic, adesea emoțional."
       },
       "examples": [
@@ -75,7 +75,7 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "Lachen",
+      "sourceText": "lachen",
       "targetText": "a râde"
     },
     {
@@ -87,7 +87,7 @@
       "targetText": "voce"
     },
     {
-      "sourceText": "Weinen",
+      "sourceText": "weinen",
       "targetText": "a plânge"
     }
   ],

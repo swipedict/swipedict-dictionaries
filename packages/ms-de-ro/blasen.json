@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -62,7 +62,7 @@
     {
       "gloss": "Luft blasen",
       "explanation": {
-        "sourceText": "Aufblase Luft, die durch etwas gepustet werden soll.",
+        "sourceText": "Luft durch etwas pusten, zum Beispiel um es aufzublasen.",
         "targetText": "A sufla aer prin ceva pentru a-l umfla."
       },
       "examples": [
@@ -79,7 +79,7 @@
       "targetText": "balon"
     },
     {
-      "sourceText": "blasen",
+      "sourceText": "aufblasen",
       "targetText": "a umfla"
     },
     {
@@ -91,12 +91,7 @@
       "targetText": "fluier"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "absaugen",
-      "targetText": "a elimina"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich blase die Kerzen aus.",

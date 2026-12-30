@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,10 +47,10 @@
   },
   "senses": [
     {
-      "gloss": "Haus",
+      "gloss": "wohnen (Haus oder Wohnung)",
       "explanation": {
-        "sourceText": "'A locui' ist für das Wohnen in einem Haus.",
-        "targetText": "'A locui' se referă la a locui într-o casă."
+        "sourceText": "An einem Ort leben, zum Beispiel in einem Haus oder einer Wohnung.",
+        "targetText": "A trăi într-un loc, de exemplu într-o casă sau într-un apartament."
       },
       "examples": [
         {
@@ -91,12 +91,7 @@
       "targetText": "apartament"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "verlassen",
-      "targetText": "a părăsi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich wohne in Berlin.",

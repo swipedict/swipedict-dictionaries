@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,14 +43,14 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Unregelmäßiges Verb der 2. Konjugation (-ea). Beschwerden und Freuden des Trinkens werden oft in Redewendungen und Sprichwörtern verwendet, z.B. „a bea apă“ (Wasser trinken)."
+    "additional": "Unregelmäßiges Verb der 2. Konjugation (-ea): „beau, bei, bea“."
   },
   "senses": [
     {
-      "gloss": "Sich etwas gönnen",
+      "gloss": "etwas trinken gehen",
       "explanation": {
-        "sourceText": "'Bea' bedeutet auch, sich etwas Gutes zu tun.",
-        "targetText": "„Bea“ înseamnă și a-ți face o plăcere."
+        "sourceText": "Gemeinsam ausgehen, um etwas zu trinken.",
+        "targetText": "A ieși împreună la o băutură."
       },
       "examples": [
         {
@@ -91,12 +91,7 @@
       "targetText": "apă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "essen",
-      "targetText": "a mânca"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich trinke Wasser.",

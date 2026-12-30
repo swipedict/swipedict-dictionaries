@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -77,28 +77,23 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "Bett",
-      "targetText": "pat"
+      "sourceText": "singen",
+      "targetText": "a cânta"
     },
     {
-      "sourceText": "Pod",
-      "targetText": "pod"
+      "sourceText": "Sänger",
+      "targetText": "cântăreț"
     },
     {
-      "sourceText": "Sofa",
-      "targetText": "canapea"
+      "sourceText": "Melodie",
+      "targetText": "melodie"
     },
     {
-      "sourceText": "Tisch",
-      "targetText": "masă"
+      "sourceText": "Musik",
+      "targetText": "muzică"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "stehen",
-      "targetText": "a sta în picioare"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Dieses Lied hat eine wunderschöne Melodie.",

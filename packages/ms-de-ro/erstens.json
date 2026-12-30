@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,28 +47,23 @@
   },
   "relatedWords": [
     {
-      "sourceText": "abholen",
-      "targetText": "a ridica"
+      "sourceText": "zweitens",
+      "targetText": "în al doilea rând"
     },
     {
-      "sourceText": "geben",
-      "targetText": "a oferi"
+      "sourceText": "drittens",
+      "targetText": "în al treilea rând"
     },
     {
-      "sourceText": "liefern",
-      "targetText": "a livra"
+      "sourceText": "zuerst",
+      "targetText": "mai întâi"
     },
     {
-      "sourceText": "überreichen",
-      "targetText": "a înmâna"
+      "sourceText": "Reihenfolge",
+      "targetText": "ordine"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "behalten",
-      "targetText": "a păstra"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Erstens müssen wir das Problem identifizieren.",

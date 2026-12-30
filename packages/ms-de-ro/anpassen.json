@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,7 +47,7 @@
   },
   "relatedWords": [
     {
-      "sourceText": "Ändern",
+      "sourceText": "ändern",
       "targetText": "a schimba"
     },
     {
@@ -63,12 +63,7 @@
       "targetText": "îmbunătățire"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "unpassend",
-      "targetText": "a nu se potrivi"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich passe die Einstellungen an.",

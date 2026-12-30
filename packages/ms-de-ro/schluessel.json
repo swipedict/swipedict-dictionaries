@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -64,19 +64,6 @@
           "targetText": "Cheia este în încuietoare."
         }
       ]
-    },
-    {
-      "gloss": "Schlüssel (Symbol für Lösungen)",
-      "explanation": {
-        "sourceText": "Schlüssel können auch symbolisch für Lösungen stehen.",
-        "targetText": "Cheile pot simboliza și soluții."
-      },
-      "examples": [
-        {
-          "sourceText": "Ohne Schlüssel kommst du nicht ins Haus.",
-          "targetText": "Fără cheie nu intri în casă."
-        }
-      ]
     }
   ],
   "relatedWords": [
@@ -93,12 +80,7 @@
       "targetText": "ușă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Sperre",
-      "targetText": "blocare"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich habe den Schlüssel zur Tür verloren.",

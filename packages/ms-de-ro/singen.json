@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -60,19 +60,6 @@
       ]
     },
     {
-      "gloss": "Lieder festigen",
-      "explanation": {
-        "sourceText": "Ein Lied wird oft im Gedächtnis behalten.",
-        "targetText": "Un cântec este adesea memorat."
-      },
-      "examples": [
-        {
-          "sourceText": "Man muss die Texte lernen, um gut zu singen.",
-          "targetText": "Trebuie să înveți versurile pentru a cânta bine."
-        }
-      ]
-    },
-    {
       "gloss": "Soli oder Duette singen",
       "explanation": {
         "sourceText": "Das Wort wird auch für das Singen mit anderen verwendet.",
@@ -89,7 +76,7 @@
   "relatedWords": [
     {
       "sourceText": "Chor",
-      "targetText": "coro"
+      "targetText": "cor"
     },
     {
       "sourceText": "Lied",
@@ -104,12 +91,7 @@
       "targetText": "voce"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "schweigen",
-      "targetText": "a tăcea"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich singe ein Lied.",

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,34 +45,7 @@
     },
     "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Häufig verwendet in formellen und informellen Kontexten."
   },
-  "senses": [
-    {
-      "gloss": "Erklärung",
-      "explanation": {
-        "sourceText": "'Erklärung' kann auch als 'explicație' verwendet werden.",
-        "targetText": "'Explicație' oferită cuiva."
-      },
-      "examples": [
-        {
-          "sourceText": "Er hat uns klar über die Regeln informiert.",
-          "targetText": "Ne-a informat clar despre reguli."
-        }
-      ]
-    },
-    {
-      "gloss": "Nachricht",
-      "explanation": {
-        "sourceText": "'Nachricht' kann auch als 'informație' übersetzt werden.",
-        "targetText": "'Mesaj' sau 'informație' transmisă."
-      },
-      "examples": [
-        {
-          "sourceText": "Sie hat mich über die gute Nachricht informiert.",
-          "targetText": "M-a informat despre vestea cea bună."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Botschaft",
@@ -94,7 +67,7 @@
   "antonyms": [
     {
       "sourceText": "verschweigen",
-      "targetText": "a tăcea"
+      "targetText": "a ascunde"
     }
   ],
   "examples": [

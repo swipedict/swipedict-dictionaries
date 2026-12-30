@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -64,8 +64,8 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "Kauen",
-      "targetText": "mesteca"
+      "sourceText": "kauen",
+      "targetText": "a mesteca"
     },
     {
       "sourceText": "Mund",
@@ -80,12 +80,7 @@
       "targetText": "gingie"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "Kiefer",
-      "targetText": "maxilar"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Ich muss unbedingt zum Zahnarzt.",

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,7 +43,7 @@
       },
       "source": "DEX, Wiktionary"
     },
-    "additional": "Conjuncție concluzivă sehr häufig in gesprochener und geschriebener Sprache."
+    "additional": "Folgernde Konjunktion, sehr häufig in gesprochener und geschriebener Sprache."
   },
   "senses": [
     {
@@ -99,16 +99,7 @@
       "targetText": "așadar"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "dennoch",
-      "targetText": "totuși"
-    },
-    {
-      "sourceText": "obwohl",
-      "targetText": "deși"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
       "sourceText": "Es ist spät, also sollten wir nach Hause gehen.",
