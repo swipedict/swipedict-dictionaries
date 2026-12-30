@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -60,19 +60,6 @@
       ]
     },
     {
-      "gloss": "Nicht hören",
-      "explanation": {
-        "sourceText": "Bedeutet, auf Geräusche oder Stimmen nicht zu reagieren.",
-        "targetText": "Înseamnă a nu reacționa la sunete sau voci."
-      },
-      "examples": [
-        {
-          "sourceText": "Ignorierst du mich heute?",
-          "targetText": "Mă ignori azi?"
-        }
-      ]
-    },
-    {
       "gloss": "Vernachlässigen",
       "explanation": {
         "sourceText": "Bedeutet, etwas absichtlich nicht zu beachten oder zu vernachlässigen.",
@@ -88,20 +75,20 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "ausliefern",
-      "targetText": "a livra"
+      "sourceText": "beachten",
+      "targetText": "a ține cont de"
     },
     {
-      "sourceText": "geben",
-      "targetText": "a oferi"
+      "sourceText": "übersehen",
+      "targetText": "a trece cu vederea"
     },
     {
-      "sourceText": "spenden",
-      "targetText": "a dona"
+      "sourceText": "vernachlässigen",
+      "targetText": "a neglija"
     },
     {
-      "sourceText": "übergeben",
-      "targetText": "a înmâna"
+      "sourceText": "wahrnehmen",
+      "targetText": "a observa"
     }
   ],
   "antonyms": [
@@ -128,7 +115,7 @@
       "targetText": "Noi ignorăm problemele."
     },
     {
-      "sourceText": "Ignoriert ihr die Nachrichten?",
+      "sourceText": "Ignoriert ihr die Menschen um euch herum?",
       "targetText": "Îi ignorați pe cei din jur?"
     },
     {
@@ -159,11 +146,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an Synonyme wie „a neglija“ (vernachlässigen), um dein Vokabular zu erweitern."
+      "text": "Präsens ohne „-ez“: „eu ignor, tu ignori, el ignoră, noi ignorăm“."
     },
     {
       "lang": "de",
-      "text": "Stelle dir vor, du ignorierst absichtlich eine Nachricht – so merkst du dir die Bedeutung von „a ignora“."
+      "text": "Vorsicht: Das Adjektiv „ignorant“ heißt auf Rumänisch vor allem „unwissend“."
     },
     {
       "lang": "de",

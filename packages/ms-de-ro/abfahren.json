@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -56,19 +56,6 @@
         {
           "sourceText": "Die Abfahrt ist um 16 Uhr.",
           "targetText": "Plecarea este la ora 16."
-        }
-      ]
-    },
-    {
-      "gloss": "Umsiedlung",
-      "explanation": {
-        "sourceText": "Bedeutet auch, sich an einen neuen Ort zu bewegen.",
-        "targetText": "Înseamnă și mutarea într-un loc nou."
-      },
-      "examples": [
-        {
-          "sourceText": "Er plant eine Umsiedlung.",
-          "targetText": "El planifică o plecare."
         }
       ]
     }
@@ -136,25 +123,21 @@
     },
     {
       "sourceText": "Fahre jetzt ab!",
-      "targetText": "Plecă acum!"
+      "targetText": "Pleacă acum!"
     },
     {
-      "sourceText": "Abfahrend, ließ er alles hinter sich.",
+      "sourceText": "Bei der Abfahrt ließ er alles hinter sich.",
       "targetText": "Plecând, a lăsat totul în urmă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „abfahren“ beginnt mit „ab-“ wie „weg“ und das rumänische „a pleca“ klingt wie „plecare“ (Abfahrt), so kannst du dir die Bedeutung leicht merken."
+      "text": "„Plecare“ ist die Abfahrt: „Plecarea este la ora 8“ heißt „Die Abfahrt ist um 8 Uhr“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du „fährst ab“ und „pleci“ – beide Wörter beginnen mit einem klaren „p“ oder „f“ Klang, der Bewegung signalisiert."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „a pleca“ mit dem deutschen Wort „plötzlich“ – wenn etwas plötzlich wegfährt, dann „pleci“ du auch schnell!"
+      "text": "Formen: „eu plec, tu pleci, el pleacă, noi plecăm“. „A pleca“ heißt auch einfach „weggehen“."
     }
   ],
   "media": {

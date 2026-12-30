@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,14 +43,14 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Oft verwendet, um Neuigkeiten oder Informationen zu übermitteln."
+    "additional": "Regelmäßiges Verb der 1. Konjugation: aflu, afli, află. Man benutzt es, wenn man etwas Neues erfährt."
   },
   "senses": [
     {
-      "gloss": "Erfahren",
+      "gloss": "herausfinden",
       "explanation": {
-        "sourceText": "In der Bedeutung des Lernens durch Fachwissen.",
-        "targetText": "A învăța prin cunoștințe specializate."
+        "sourceText": "Etwas Neues über ein Thema herausfinden.",
+        "targetText": "A afla lucruri noi despre un subiect."
       },
       "examples": [
         {
@@ -60,14 +60,14 @@
       ]
     },
     {
-      "gloss": "Erfahren",
+      "gloss": "mitbekommen",
       "explanation": {
-        "sourceText": "Verwendet auch in alltäglichen Kontexten.",
-        "targetText": "Folosit și în contexte cotidiene."
+        "sourceText": "Im Alltag eine Nachricht hören oder mitbekommen.",
+        "targetText": "A auzi o veste în viața de zi cu zi."
       },
       "examples": [
         {
-          "sourceText": "Ich erfahren die Neuigkeiten gerne.",
+          "sourceText": "Ich erfahre die Neuigkeiten gerne.",
           "targetText": "Îmi place să aflu știrile."
         }
       ]
@@ -81,18 +81,18 @@
       "examples": [
         {
           "sourceText": "Erfahren Sie die neuesten Neuigkeiten!",
-          "targetText": "Află ultimele știri!"
+          "targetText": "Aflați ultimele știri!"
         }
       ]
     }
   ],
   "relatedWords": [
     {
-      "sourceText": "Informieren",
+      "sourceText": "informieren",
       "targetText": "a informa"
     },
     {
-      "sourceText": "Lehren",
+      "sourceText": "lehren",
       "targetText": "a învăța"
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "sourceText": "Erfährst du die Details am Montag?",
-      "targetText": "Aflai detalii luni?"
+      "targetText": "Afli detaliile luni?"
     },
     {
       "sourceText": "Sie erfährt viel über die Kultur.",
@@ -129,10 +129,10 @@
     },
     {
       "sourceText": "Erfahrt ihr die Geschichte des Ortes?",
-      "targetText": "Aflati povestea locului?"
+      "targetText": "Aflați povestea locului?"
     },
     {
-      "sourceText": "Sie (Pl.) erfahren das Ergebnis heute.",
+      "sourceText": "Sie erfahren das Ergebnis heute.",
       "targetText": "Ei află rezultatul astăzi."
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "sourceText": "Erfuhr er oft von den Ereignissen?",
-      "targetText": "Află el adesea despre evenimente?"
+      "targetText": "Afla el adesea despre evenimente?"
     },
     {
       "sourceText": "Ich hatte die Wahrheit schon erfahren, als du ankamst.",
@@ -160,7 +160,7 @@
       "targetText": "El o să afle veștile mâine."
     },
     {
-      "sourceText": "Ich würde das Ergebnis erfahren, wenn ich gefragt werde.",
+      "sourceText": "Ich würde das Ergebnis erfahren, wenn ich gefragt würde.",
       "targetText": "Aș afla rezultatul, dacă aș fi întrebat."
     },
     {
@@ -173,37 +173,33 @@
     },
     {
       "sourceText": "Erfahren Sie die Details!",
-      "targetText": "Află detaliile!"
+      "targetText": "Aflați detaliile!"
     },
     {
-      "sourceText": "Die erfahrene Lehrerin ist sehr kompetent.",
-      "targetText": "Profesora experimentată este foarte competentă."
+      "sourceText": "Die Lehrerin hat die Neuigkeit gestern erfahren.",
+      "targetText": "Profesora a aflat vestea ieri."
     },
     {
-      "sourceText": "Die Ergebnisse sind nun erfahren.",
+      "sourceText": "Die Ergebnisse sind jetzt bekannt geworden.",
       "targetText": "Rezultatele au fost aflate acum."
     },
     {
       "sourceText": "Indem ich oft lese, erfahre ich viel über die Welt.",
-      "targetText": "Aflând des, învăț mult despre lume."
+      "targetText": "Citind des, aflu multe despre lume."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Afla“ wird oft in Gesprächen über Neuigkeiten benutzt – stelle dir vor, wie du Nachrichten bekommst."
+      "text": "„Am aflat că …“ heißt „Ich habe erfahren, dass …“."
     },
     {
       "lang": "de",
-      "text": "Bilde Sätze mit „Ich habe erfahren, dass...“ – so verknüpfst du die Bedeutung mit Alltagssituationen."
+      "text": "„A se afla“ heißt „sich befinden“: „Unde se află gara?“"
     },
     {
       "lang": "de",
       "text": "Übe die Konjugation: „aflu“ (ich erfahre), „afli“ (du erfährst), „aflăm“ (wir erfahren) – so bleibt das Verb im Gedächtnis."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „erfahren“ mit „a afla“ durch die Vorstellung, dass du plötzlich eine wichtige Neuigkeit erfährst."
     }
   ],
   "media": {

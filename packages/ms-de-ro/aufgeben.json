@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,23 +47,10 @@
   },
   "senses": [
     {
-      "gloss": "Abgeben (im Sinne von übergeben)",
-      "explanation": {
-        "sourceText": "Kann auch in der Bedeutung von etwas übergeben werden.",
-        "targetText": "Poate însemna și a preda sau a da ceva."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich gebe das in deine Hände.",
-          "targetText": "Renunț la asta în mâinile tale."
-        }
-      ]
-    },
-    {
       "gloss": "Aufgeben (im Sinne von etwas nicht weiterführen)",
       "explanation": {
-        "sourceText": "Wie im deutschen Gebrauch; etwas aufhören.",
-        "targetText": "Ca în germană; a înceta ceva."
+        "sourceText": "Etwas nicht weiterführen.",
+        "targetText": "A nu mai continua ceva."
       },
       "examples": [
         {
@@ -118,11 +105,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an „renunț” – wie ein aktives Loslassen von etwas, was dich belastet."
+      "text": "Mit „la“: „renunț la fumat“ heißt „ich höre mit dem Rauchen auf“. Vor einem Verb: „renunț să …“."
     },
     {
       "lang": "de",
-      "text": "Merke dir „aufgeben“ als einen Weg, sagen zu können: „Ich lasse es los!“ – eine mentale Entlastung!"
+      "text": "Formen: „eu renunț, tu renunți, el renunță“. Ein Paket bei der Post aufgeben heißt „a expedia un colet“."
     }
   ],
   "media": {

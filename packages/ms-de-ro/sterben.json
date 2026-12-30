@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,41 +47,15 @@
   },
   "senses": [
     {
-      "gloss": "nutritional death",
+      "gloss": "vor Hunger sterben",
       "explanation": {
-        "sourceText": "Verwendung des Begriffs für Hunger.",
-        "targetText": "Utilizarea termenului pentru foame."
+        "sourceText": "Umgangssprachlich für sehr großen Hunger.",
+        "targetText": "Expresie colocvială pentru o foame foarte mare."
       },
       "examples": [
         {
           "sourceText": "Wir sterben vor Hunger.",
           "targetText": "Morim de foame."
-        }
-      ]
-    },
-    {
-      "gloss": "sterben im übertragenen Sinne",
-      "explanation": {
-        "sourceText": "Metaphorische Nutzung, um extreme Zustände zu beschreiben.",
-        "targetText": "Utilizare metaforică pentru a descrie stări extreme."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich würde sterben, wenn ich nicht esse.",
-          "targetText": "Aș muri dacă nu mănânc."
-        }
-      ]
-    },
-    {
-      "gloss": "stirbt in einem Film",
-      "explanation": {
-        "sourceText": "Der Tod als dramatisches Element in Filmen.",
-        "targetText": "Moartea ca element dramatic în filme."
-      },
-      "examples": [
-        {
-          "sourceText": "Er stirbt in den letzten Minuten des Films.",
-          "targetText": "El moare în ultimele minute ale filmului."
         }
       ]
     },
@@ -106,7 +80,7 @@
     },
     {
       "sourceText": "lebendig",
-      "targetText": "însuflețit"
+      "targetText": "viu"
     },
     {
       "sourceText": "Tod",
@@ -149,15 +123,15 @@
       "targetText": "Ei mor în acest oraș."
     },
     {
-      "sourceText": "Ich habe gestern fast gestorben.",
-      "targetText": "Am murit aproape ieri."
+      "sourceText": "Ich bin gestern fast gestorben.",
+      "targetText": "Ieri aproape că am murit."
     },
     {
       "sourceText": "Ich werde morgen sterben.",
       "targetText": "Voi muri mâine."
     },
     {
-      "sourceText": "Ich würde sterben, wenn ich nicht esse.",
+      "sourceText": "Ich würde sterben, wenn ich nichts essen würde.",
       "targetText": "Aș muri dacă nu mănânc."
     },
     {
@@ -168,15 +142,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A muri“ ist ein häufiges Wort, das du oft hörst. Verbinde es mit dem englischen „to die“, um die Bedeutung zu verankern."
+      "text": "Formen: eu mor, tu mori, el moare, noi murim. „a murit“ heißt „ist gestorben“."
     },
     {
       "lang": "de",
-      "text": "Ein Merksatz: Wenn du hungern musst, könntest du „mori“ vor Hunger sagen – so bleibt das Wort lebendig."
+      "text": "„Mor de foame“ und „mor de plictiseală“ sagt man wie im Deutschen: ich sterbe vor Hunger, vor Langeweile."
     },
     {
       "lang": "de",
-      "text": "Merke dir die Vergangenheitsform „am murit“ (ich bin gestorben) als wichtige Form für Erzählungen."
+      "text": "Der Tod heißt „moarte“, tot heißt „mort“ – beide gehören zu „a muri“."
     }
   ],
   "media": {

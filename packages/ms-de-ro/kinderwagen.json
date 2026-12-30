@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:people-society",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,18 +33,17 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "căruț pentru copii",
+    "headword": "cărucior pentru copii",
     "genus": "neuter",
-    "definition": "Un cărucior special conceput pentru transportul copiilor mici.",
-    "pronunciation": "/kəˈrut͡s ˈpen.tru koˈpij/",
+    "definition": "Un vehicul mic cu roți, împins cu mâna, în care sunt plimbați copiii mici.",
+    "pronunciation": "/kə.ruˈt͡ʃor ˈpen.tru koˈpij/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „căruț” stammt vom lateinischen 'carrus' ab, was 'Wagen' oder 'Karren' bedeutet, und wurde im Rumänischen mit dem Zusatz 'pentru copii' (für Kinder) kombiniert, um die Bedeutung zu spezifizieren.",
-        "targetText": "Cuvântul românesc „căruț” provine din latinul 'carrus', care înseamnă 'căruță' sau 'car', iar expresia „pentru copii” specifică destinația pentru copii."
+        "sourceText": "„cărucior“ ist eine rumänische Verkleinerung von „căruț“ (kleiner Wagen).",
+        "targetText": "„Cărucior” este format de la „căruț” cu sufixul „-ior”."
       },
       "source": "Dicționar etimologic român"
-    },
-    "additional": "Substantiv compus, maskulin, folosit frecvent în limbajul cotidian."
+    }
   },
   "senses": [],
   "relatedWords": [
@@ -69,25 +68,25 @@
   "examples": [
     {
       "sourceText": "Der Kinderwagen steht vor dem Haus.",
-      "targetText": "Căruțul pentru copii este în fața casei."
+      "targetText": "Căruciorul pentru copii este în fața casei."
     },
     {
       "sourceText": "Sie schob den Kinderwagen durch den Park.",
-      "targetText": "Ea împingea căruțul pentru copii prin parc."
+      "targetText": "Ea împingea căruciorul pentru copii prin parc."
     },
     {
       "sourceText": "Im Kinderwagen schläft das Baby friedlich.",
-      "targetText": "Bebelușul doarme liniștit în căruțul pentru copii."
+      "targetText": "Bebelușul doarme liniștit în cărucior."
     },
     {
       "sourceText": "Wir haben einen neuen Kinderwagen gekauft.",
-      "targetText": "Am cumpărat un căruț nou pentru copii."
+      "targetText": "Am cumpărat un cărucior nou pentru copii."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „căruț“ klingt ähnlich wie das deutsche „Karussell“ – beide drehen sich um Bewegung und Fahrzeuge, aber „căruț“ ist ein Wagen."
+      "text": "„cărucior“ ist sächlich: „un cărucior“, „căruciorul“, Mehrzahl „cărucioare“."
     },
     {
       "lang": "de",
@@ -95,11 +94,11 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir „căruț” als kleines Fahrzeug, ähnlich wie „Wagen”, und verbinde es mit „copii” (Kinder), um den ganzen Begriff zu verstehen."
+      "text": "Im Alltag sagt man meist nur „cărucior“. Auch der Einkaufswagen heißt so: „cărucior de cumpărături“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du schiebst einen kleinen Wagen („căruț”) mit deinen Kindern („copii“) darin – so merkst du dir die Bedeutung von „căruț pentru copii“."
+      "text": "„ci“ vor „o“ klingt wie „tsch“: kă-ru-TSCHOR."
     }
   ],
   "media": {

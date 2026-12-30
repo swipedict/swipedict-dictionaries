@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Samen",
     "genus": "masculine",
-    "definition": "Die männlichen Fortpflanzungszellen von Pflanzen oder Tieren, die zur Vermehrung dienen.",
+    "definition": "Teil der Pflanze, aus dem eine neue Pflanze wachsen kann; auch die männliche Samenflüssigkeit.",
     "pronunciation": "/ˈzaːmən/",
     "etymology": {
       "explanation": {
@@ -35,12 +35,12 @@
     "lang": "ro",
     "headword": "sămânță",
     "genus": "feminine",
-    "definition": "Celulele reproducătoare masculine ale plantelor sau animalelor, folosite pentru înmulțire.",
+    "definition": "Partea plantei din care crește o plantă nouă; și lichidul reproducător masculin.",
     "pronunciation": "/səˈmɨn.t͡sə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „sămânță“ stammt vom lateinischen 'semen, seminis' ab, das 'Saatgut' oder 'Keim' bedeutet und die Grundlage für viele romanische Wörter mit ähnlicher Bedeutung bildet.",
-        "targetText": "Cuvântul românesc „sămânță” provine din latinescul 'semen, seminis', care înseamnă 'sămânță' sau 'germen' și stă la baza multor cuvinte romanice cu sens similar."
+        "sourceText": "„sămânță“ kommt vom volkslateinischen „sementia“.",
+        "targetText": "„Sămânță” provine din latinescul popular „sementia”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -77,7 +77,7 @@
     },
     {
       "sourceText": "Die Samen werden in die Erde gepflanzt, um neue Pflanzen zu ziehen.",
-      "targetText": "Sămânțele se plantează în pământ pentru a crește plante noi."
+      "targetText": "Semințele se plantează în pământ pentru a crește plante noi."
     },
     {
       "sourceText": "Der Samen enthält alle notwendigen Nährstoffe für das Wachstum.",
@@ -85,25 +85,21 @@
     },
     {
       "sourceText": "Manche Samen können lange Zeit keimfähig bleiben.",
-      "targetText": "Unele sămânțe pot rămâne viabile pentru o perioadă lungă."
+      "targetText": "Unele semințe pot rămâne viabile pentru o perioadă lungă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das „să-“ am Anfang erinnert an das deutsche 'saftig', was Pflanzen und Wachstum verbindet."
+      "text": "Die Mehrzahl ist unregelmäßig: „o sămânță“, „două semințe“."
     },
     {
       "lang": "de",
-      "text": "Das lateinische Ursprungswort 'semen' findest du auch im deutschen Wort 'semen' (medizinisch), was dir die Herkunft zeigt."
+      "text": "Auch die Sonnenblumen- oder Kürbiskerne zum Knabbern heißen „semințe“."
     },
     {
       "lang": "de",
       "text": "Das rumänische Wort „sămânță“ klingt ähnlich wie das deutsche Wort „Samen“, was das Lernen erleichtert."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie aus einer kleinen „Sămânță“ eine große Pflanze wächst – so wie aus dem Wort ein ganzer Satz entstehen kann."
     }
   ],
   "media": {

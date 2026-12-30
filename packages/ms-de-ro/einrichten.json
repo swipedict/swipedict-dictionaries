@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -43,13 +43,13 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Zweifelsohne wichtig beim Einrichten eines neuen Zimmers oder Büros. Das Verb kann auch im übertragenen Sinne verwendet werden, um nicht nur Räume, sondern auch Prozesse zu organisieren."
+    "additional": "Wird vor allem für Wohnungen, Räume und Gärten verwendet. Für Geräte und Software sagt man „a configura“."
   },
   "senses": [
     {
       "gloss": "einrichten (Möbel aufstellen)",
       "explanation": {
-        "sourceText": "Bezeugt die Nutzung für die Einrichtung von Möbeln in einem Raum.",
+        "sourceText": "Gemeint ist, Möbel in einem Raum aufzustellen und anzuordnen.",
         "targetText": "Se referă la aranjarea mobilierului într-o cameră."
       },
       "examples": [
@@ -58,25 +58,12 @@
           "targetText": "Eu amenajez sufrageria."
         }
       ]
-    },
-    {
-      "gloss": "einrichten (System konfigurieren)",
-      "explanation": {
-        "sourceText": "Verwendet in der Technik für Systeme und Software.",
-        "targetText": "Folosit în tehnologie pentru configurarea sistemelor."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich richte das neue System ein.",
-          "targetText": "Eu amenajez noul sistem."
-        }
-      ]
     }
   ],
   "relatedWords": [
     {
       "sourceText": "Dekoration",
-      "targetText": "decorează"
+      "targetText": "decorațiune"
     },
     {
       "sourceText": "Möbel",
@@ -122,11 +109,7 @@
     },
     {
       "lang": "de",
-      "text": "Stell dir einen schön eingerichteten Raum vor, um die positive Bedeutung von „a amenaja“ zu verankern."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „amenaja“ mit dem deutschen „anlegen“ oder „arrangieren“ – so merkst du dir das Einrichten eines Raumes."
+      "text": "„amenajat“ heißt „eingerichtet“, „mobilat“ bedeutet „möbliert“."
     }
   ],
   "media": {

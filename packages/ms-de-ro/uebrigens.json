@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -32,13 +32,13 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "apropos",
+    "headword": "apropo",
     "definition": "Adverb folosit pentru a introduce o observație suplimentară sau o remarcă în treacăt.",
-    "pronunciation": "/aproˈpos/",
+    "pronunciation": "/a.proˈpo/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „apropos“ stammt aus dem Französischen 'à propos', was 'passend' oder 'übrigens' bedeutet.",
-        "targetText": "Cuvântul românesc „apropos” provine din franceza 'à propos', care înseamnă 'potrivit' sau 'apropos'."
+        "sourceText": "„apropo“ kommt vom französischen „à propos“ (übrigens).",
+        "targetText": "„Apropo” provine din franțuzescul „à propos”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -55,7 +55,7 @@
     },
     {
       "sourceText": "übrigens",
-      "targetText": "apropos"
+      "targetText": "apropo"
     },
     {
       "sourceText": "zusätzlich",
@@ -66,37 +66,29 @@
   "examples": [
     {
       "sourceText": "Übrigens, hast du die Nachricht schon gehört?",
-      "targetText": "Apropos, ai auzit deja vestea?"
+      "targetText": "Apropo, ai auzit deja vestea?"
     },
     {
       "sourceText": "Ich wollte dir übrigens noch etwas sagen.",
-      "targetText": "Voiam să-ți spun apropos ceva."
+      "targetText": "Apropo, voiam să-ți mai spun ceva."
     },
     {
       "sourceText": "Übrigens, das Wetter wird morgen besser.",
-      "targetText": "Apropos, vremea va fi mai bună mâine."
+      "targetText": "Apropo, vremea va fi mai bună mâine."
     },
     {
       "sourceText": "Das ist übrigens sehr wichtig zu wissen.",
-      "targetText": "Asta este apropos foarte important de știut."
+      "targetText": "Apropo, asta e foarte important de știut."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort 'übrigens' kannst du dir merken, indem du an 'über' + 'igen' denkst – etwas, das 'über' dem Hauptthema 'übrig' bleibt."
+      "text": "Rumänisch schreibt man „apropo“ ohne s. Im Deutschen kennst du „apropos“."
     },
     {
       "lang": "de",
-      "text": "Das Wort hilft dir, Gespräche flüssiger zu machen, indem du beiläufig neue Themen einführst."
-    },
-    {
-      "lang": "de",
-      "text": "Im Rumänischen ist 'apropos' ein Lehnwort aus dem Französischen – denk an eine passende Bemerkung, die du 'apropos' machst."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du etwas 'übrigens' sagst, gibst du eine zusätzliche Information – stell dir vor, du legst etwas 'oben drauf'."
+      "text": "„apropo de“ heißt „was … angeht“: „Apropo de vacanță, când plecăm?“"
     }
   ],
   "media": {

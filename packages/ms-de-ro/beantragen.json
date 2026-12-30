@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,41 +47,15 @@
   },
   "senses": [
     {
-      "gloss": "Anforderung",
+      "gloss": "anfordern",
       "explanation": {
-        "sourceText": "Das Wort bezieht sich auch auf das Anfordern von Dienstleistungen.",
+        "sourceText": "Auch: Unterlagen oder Dienstleistungen anfordern.",
         "targetText": "Se referă și la solicitarea unor servicii."
       },
       "examples": [
         {
-          "sourceText": "Ich habe die Anforderung eingereicht.",
+          "sourceText": "Ich habe die Anfrage eingereicht.",
           "targetText": "Am depus solicitarea."
-        }
-      ]
-    },
-    {
-      "gloss": "Antrag stellen",
-      "explanation": {
-        "sourceText": "Verwendung im gleichen Kontext wie im Deutschen.",
-        "targetText": "Folosit în același context ca în germană."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich muss einen Antrag stellen.",
-          "targetText": "Trebuie să fac o cerere."
-        }
-      ]
-    },
-    {
-      "gloss": "Formular ausfüllen",
-      "explanation": {
-        "sourceText": "Das Ausfüllen eines Antragsformulars.",
-        "targetText": "Completarea unui formular de cerere."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich fülle das Formular aus, um zu beantragen.",
-          "targetText": "Completez formularul pentru a solicita."
         }
       ]
     },
@@ -114,7 +88,7 @@
     },
     {
       "sourceText": "Genehmigung",
-      "targetText": "aprobat"
+      "targetText": "aprobare"
     }
   ],
   "antonyms": [
@@ -154,23 +128,23 @@
     },
     {
       "sourceText": "Sie beantragte die Mitgliedschaft.",
-      "targetText": "Ea solicita membrarea."
+      "targetText": "Ea a solicitat calitatea de membru."
     },
     {
-      "sourceText": "Ich werde einen neuen Antrag beantragen.",
+      "sourceText": "Ich werde ein neues Antragsformular anfordern.",
       "targetText": "Voi solicita o nouă cerere."
     },
     {
-      "sourceText": "Ich würde die Informationen beantragen, falls nötig.",
+      "sourceText": "Ich würde die Informationen anfordern, falls nötig.",
       "targetText": "Aș solicita informațiile, dacă este necesar."
     },
     {
-      "sourceText": "Beantrage die Rechnung!",
+      "sourceText": "Fordere die Rechnung an!",
       "targetText": "Solicită factura!"
     },
     {
       "sourceText": "Der beantragte Urlaub wurde genehmigt.",
-      "targetText": "Vacanța solicitată a fost aprobată."
+      "targetText": "Concediul solicitat a fost aprobat."
     }
   ],
   "learningTips": [
@@ -180,11 +154,7 @@
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du stellst einen Antrag und sagst „solicit“ – das hilft dir, die Verbindung zu behalten."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „beantragen“ mit „a solicita“ – beide bedeuten, etwas offiziell zu fordern oder zu bitten."
+      "text": "Formen ohne -ez: „eu solicit“, „el solicită“, Perfekt „am solicitat“."
     }
   ],
   "media": {

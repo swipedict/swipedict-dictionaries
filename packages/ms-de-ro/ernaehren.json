@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "ernähren",
-    "definition": "durch Nahrungsaufnahme für den Lebensunterhalt sorgen",
+    "definition": "jemandem Nahrung geben oder für seinen Unterhalt sorgen",
     "pronunciation": "/ɛʁˈnɛː.ʁən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a hrăni",
-    "definition": "a asigura hrana pentru a trai",
+    "definition": "a da de mâncare sau a asigura hrana cuiva",
     "pronunciation": "/a hɾəˈni/",
     "etymology": {
       "explanation": {
@@ -47,28 +47,15 @@
   },
   "senses": [
     {
-      "gloss": "Nahrungsaufnahme",
-      "explanation": {
-        "sourceText": "Bedeutet auch, eine Mahlzeit zu sich zu nehmen.",
-        "targetText": "Înseamnă și a lua o masă."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich werde jetzt zu Abend essen.",
-          "targetText": "Acum voi lua cina."
-        }
-      ]
-    },
-    {
       "gloss": "Pflege von Lebewesen",
       "explanation": {
-        "sourceText": "Das Kümmert sich speziell um Tiere oder Kinder.",
-        "targetText": "Se referă la îngrijirea animalelor sau copiilor."
+        "sourceText": "Besonders: Tieren oder Kindern zu essen geben.",
+        "targetText": "Mai ales: a da de mâncare animalelor sau copiilor."
       },
       "examples": [
         {
-          "sourceText": "Die Familie kümmert sich gut um ihre Haustiere.",
-          "targetText": "Familia are grijă bună de animalele lor de companie."
+          "sourceText": "Die Familie ernährt ihre Haustiere gut.",
+          "targetText": "Familia își hrănește bine animalele de companie."
         }
       ]
     }
@@ -76,7 +63,7 @@
   "relatedWords": [
     {
       "sourceText": "Ernährung",
-      "targetText": "alimentatie"
+      "targetText": "alimentație"
     },
     {
       "sourceText": "Essenszubereitung",
@@ -114,11 +101,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a hrăni“ klingt wie „Happiness“ und „Nahrung“ kombiniert – verbinde es mit Freude und Essen."
+      "text": "„A se hrăni“ heißt „sich ernähren“: „Mă hrănesc sănătos.“"
     },
     {
       "lang": "de",
-      "text": "Übe das Wort mit Begriffen rund ums Essen und Kochen, um die Bedeutung lebendig zu halten."
+      "text": "„Hrană“ ist die Nahrung. Formen: „hrănesc, hrănești, hrănește“."
     }
   ],
   "media": {

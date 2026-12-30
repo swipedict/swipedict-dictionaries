@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,34 +47,7 @@
     },
     "additional": "Der Begriff wird häufig in statistischen Berechnungen verwendet."
   },
-  "senses": [
-    {
-      "gloss": "Durchschnittsgeschwindigkeit",
-      "explanation": {
-        "sourceText": "Bezieht sich auf die Durchschnittsgeschwindigkeit.",
-        "targetText": "Se referă la viteza medie."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Durchschnittsgeschwindigkeit lag bei 50 km/h.",
-          "targetText": "Viteza medie a fost de 50 km/h."
-        }
-      ]
-    },
-    {
-      "gloss": "Mittelwert",
-      "explanation": {
-        "sourceText": "Der Mittelwert ist der Durchschnitt.",
-        "targetText": "Mediul este valoarea medie."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Mittelwert der Punktzahl beträgt 5.",
-          "targetText": "Mediul punctajului este de 5."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Gruppe",
@@ -82,7 +55,7 @@
     },
     {
       "sourceText": "Mittel",
-      "targetText": "mediu"
+      "targetText": "mijloc"
     },
     {
       "sourceText": "Statistik",
@@ -113,8 +86,8 @@
       "targetText": "Prețul mediu a crescut."
     },
     {
-      "sourceText": "Die Zulassungen liegen im Durchschnitt bei 80%.",
-      "targetText": "Admiterea este de 80% în medie."
+      "sourceText": "Die Zulassungsquote liegt im Durchschnitt bei 80 %.",
+      "targetText": "Rata de admitere este în medie de 80%."
     },
     {
       "sourceText": "Der Durchschnittswert wurde errechnet.",
@@ -128,19 +101,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Assoziiere „medie“ mit dem Mittelwert, den du beim Einkaufen oder bei Bewertungen berechnest."
+      "text": "„în medie“ heißt „im Durchschnitt“: „Dorm în medie șapte ore.“"
     },
     {
       "lang": "de",
-      "text": "Erinnere dich an deine Schulnoten – „medie“ ist der Durchschnitt, den du oft berechnet hast."
+      "text": "„medie“ ist weiblich, anders als „der Durchschnitt“; „media“ heißt „der Durchschnitt“."
     },
     {
       "lang": "de",
-      "text": "Verdecke das Wort „medie“ in einem Mathebuch, um es nachhaltig zu lernen."
-    },
-    {
-      "lang": "de",
-      "text": "Visualisiere „medie“ als die goldene Mitte zwischen hohen und niedrigen Zahlen."
+      "text": "Verwechslungsgefahr: „mediu“ heißt „mittel“ oder „Umwelt“, „medie“ ist der Durchschnitt."
     }
   ],
   "media": {

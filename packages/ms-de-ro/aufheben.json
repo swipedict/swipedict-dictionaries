@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "aufheben",
-    "definition": "etwas an einen anderen Ort bringen oder entfernen, etwas aufbrechen",
+    "definition": "etwas hochnehmen oder ein Verbot für ungültig erklären",
     "pronunciation": "/ˈaʊ̯fˌheːbən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a ridica",
-    "definition": "a muta sau a îndepărta ceva",
+    "definition": "a lua ceva de jos sau a înlătura o interdicție",
     "pronunciation": "/a ri.diˈka/",
     "etymology": {
       "explanation": {
@@ -47,10 +47,10 @@
   },
   "senses": [
     {
-      "gloss": "aufräumen",
+      "gloss": "vom Boden aufheben",
       "explanation": {
-        "sourceText": "Benutzt für das Aufräumen oder das Beseitigen von Chaos.",
-        "targetText": "Folosit pentru a face ordine sau a elimina dezordinea."
+        "sourceText": "Etwas Heruntergefallenes hochnehmen.",
+        "targetText": "A lua de jos ceva căzut."
       },
       "examples": [
         {
@@ -62,12 +62,12 @@
     {
       "gloss": "physisch anheben",
       "explanation": {
-        "sourceText": "Auf etwas körperlich anheben, wie beim Anheben von Gegenständen.",
-        "targetText": "A ridica fizic un obiect, cum ar fi ridicarea unui obiect."
+        "sourceText": "Etwas in die Höhe heben.",
+        "targetText": "A ridica un obiect de la locul lui."
       },
       "examples": [
         {
-          "sourceText": "Ich hebe die Box.",
+          "sourceText": "Ich hebe die Kiste hoch.",
           "targetText": "Ridic cutia."
         }
       ]
@@ -80,28 +80,28 @@
       },
       "examples": [
         {
-          "sourceText": "Die Regel wurde aufgehoben.",
-          "targetText": "Regula a fost ridicată."
+          "sourceText": "Das Verbot wurde aufgehoben.",
+          "targetText": "Interdicția a fost ridicată."
         }
       ]
     }
   ],
   "relatedWords": [
     {
-      "sourceText": "Aufräumen",
-      "targetText": "A face curățenie"
+      "sourceText": "aufräumen",
+      "targetText": "a face curățenie"
     },
     {
-      "sourceText": "Bewegen",
-      "targetText": "Mișcare"
+      "sourceText": "bewegen",
+      "targetText": "a mișca"
     },
     {
-      "sourceText": "Heben",
-      "targetText": "Ridicare"
+      "sourceText": "heben",
+      "targetText": "a ridica"
     },
     {
       "sourceText": "Sammlung",
-      "targetText": "Colecție"
+      "targetText": "colecție"
     }
   ],
   "antonyms": [
@@ -127,15 +127,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „aufheben“ und das rumänische „a ridica“ verbinden sich durch die Vorstellung des Hochhebens – denk an das Bild eines Hebels, der etwas anhebt."
+      "text": "Formen: „eu ridic, tu ridici, el ridică“. „Ridică-te!“ heißt „Steh auf!“"
     },
     {
       "lang": "de",
-      "text": "Merke dir: Wenn du „aufheben“ sagst, stell dir vor, wie du eine Regel „hochhebst“ und damit aufhebst – genau wie „a ridica“ im übertragenen Sinne."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie du etwas hochhebst („aufheben“) – genau wie „a ridica“ im Rumänischen, das klingt ähnlich und bedeutet dasselbe!"
+      "text": "„Aufheben“ im Sinne von „aufbewahren“ heißt nicht „a ridica“, sondern „a păstra“."
     }
   ],
   "media": {

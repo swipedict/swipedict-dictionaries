@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "bedienen",
-    "definition": "etwas in Betrieb nehmen oder jemandem helfen, etwas zu nutzen",
+    "definition": "ein Gerät steuern oder Gäste und Kunden versorgen",
     "pronunciation": "/bəˈdiːnən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a deservi",
-    "definition": "a folosi sau a ajuta pe cineva să folosească ceva",
+    "definition": "a mânui un aparat sau a servi clienți",
     "pronunciation": "/a de.serˈvi/",
     "etymology": {
       "explanation": {
@@ -43,7 +43,7 @@
       },
       "source": "Etymological Dictionaries, Wiktionary"
     },
-    "additional": "Regelmäßiges Verb der 4. Konjugation (-i). Oft im Bezug auf den Service von Kunden oder die Bedienung von Maschinen verwendet."
+    "additional": "Verb der 4. Konjugation (-i) mit „-esc“. Im Restaurant sagt man meist „a servi“, bei Geräten „a folosi“."
   },
   "relatedWords": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "sourceText": "Die Kellnerin bedient die Gäste.",
-      "targetText": "Camerista deservește oaspeții."
+      "targetText": "Chelnerița deservește oaspeții."
     },
     {
       "sourceText": "Wir bedienen die Maschinen.",
@@ -88,7 +88,7 @@
     },
     {
       "sourceText": "Bedient ihr die neue Software?",
-      "targetText": "Deserveți noua aplicație?"
+      "targetText": "Deserviți noua aplicație?"
     },
     {
       "sourceText": "Sie bedienen die Geräte.",
@@ -100,7 +100,7 @@
     },
     {
       "sourceText": "Er bediente die Maschine täglich.",
-      "targetText": "El deservi mașina zilnic."
+      "targetText": "El deservea mașina zilnic."
     },
     {
       "sourceText": "Ich werde die Gäste bedienen.",

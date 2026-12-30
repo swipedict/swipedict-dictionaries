@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "einschließen",
-    "definition": "etwas oder jemanden in etwas integrieren oder umfassen",
+    "definition": "Etwas oder jemanden in einem Raum oder Behälter verschließen.",
     "pronunciation": "/aɪnˈʃliːsən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a închide",
-    "definition": "a integra sau a cuprinde ceva sau pe cineva",
+    "definition": "A pune ceva sau pe cineva într-un loc închis.",
     "pronunciation": "/a ɨnˈkide/",
     "etymology": {
       "explanation": {
@@ -43,11 +43,11 @@
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Das Verb wird oft in der Bedeutung verwendet, etwas sicher zu machen, sei es eine Tür oder ein Fahrzeug."
+    "additional": "„a închide“ heißt allgemein „schließen“. Für „abschließen“ mit dem Schlüssel sagt man „a încuia“."
   },
   "relatedWords": [
     {
-      "sourceText": "einschluss",
+      "sourceText": "Einschluss",
       "targetText": "includere"
     },
     {
@@ -71,24 +71,24 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich schließe das Fenster ein.",
-      "targetText": "Eu închid fereastra."
+      "sourceText": "Ich schließe die Katze in der Küche ein.",
+      "targetText": "Închid pisica în bucătărie."
     },
     {
       "sourceText": "Sie schließt das Kind im Raum ein.",
       "targetText": "Ea închide copilul în cameră."
     },
     {
-      "sourceText": "Wir haben die wertvollen Stücke eingeschlossen.",
-      "targetText": "Am închis obiectele valoroase."
+      "sourceText": "Wir haben die wertvollen Stücke im Tresor eingeschlossen.",
+      "targetText": "Am închis obiectele valoroase în seif."
     },
     {
-      "sourceText": "Ich werde die Tür einschließen.",
-      "targetText": "Voi închide ușa."
+      "sourceText": "Ich werde den Schmuck im Tresor einschließen.",
+      "targetText": "Voi închide bijuteriile în seif."
     },
     {
-      "sourceText": "Schließe alles ein!",
-      "targetText": "Închide tot!"
+      "sourceText": "Schließe alles im Schrank ein!",
+      "targetText": "Închide tot în dulap!"
     }
   ],
   "learningTips": [
@@ -98,11 +98,11 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir „einschließen“ durch die Verbindung von „ein-“ (hinein) und „schließen“ (zumachen). Im Rumänischen heißt es „a închide“ – auch mit dem Präfix „în-“ für ‚hinein‘."
+      "text": "Formen: eu închid, tu închizi, el închide; Perfekt „am închis“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du schließt eine Tür ein, um etwas sicher zu halten – genau wie „a închide“ im Rumänischen."
+      "text": "Für „einschließen“ im Sinne von „mit einrechnen“ sagst du „a include“: „TVA inclus“."
     }
   ],
   "media": {

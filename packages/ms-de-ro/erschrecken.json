@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -55,7 +55,7 @@
       "examples": [
         {
           "sourceText": "Die Nachricht hat viele erschreckt.",
-          "targetText": "Știrea a speriat pe mulți."
+          "targetText": "Știrea i-a speriat pe mulți."
         }
       ]
     },
@@ -76,11 +76,11 @@
   "relatedWords": [
     {
       "sourceText": "Angst",
-      "targetText": "frica"
+      "targetText": "frică"
     },
     {
       "sourceText": "Furcht",
-      "targetText": "teama"
+      "targetText": "teamă"
     },
     {
       "sourceText": "Schreck",
@@ -99,7 +99,7 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich erschrecke über lautem Geräusch.",
+      "sourceText": "Ich erschrecke über ein lautes Geräusch.",
       "targetText": "Eu mă sperii de un zgomot tare."
     },
     {
@@ -127,8 +127,8 @@
       "targetText": "M-am speriat când a bătut la ușă."
     },
     {
-      "sourceText": "Sie haben sich beim Schreck erschreckt.",
-      "targetText": "Ei s-au speriat de frică."
+      "sourceText": "Sie haben sich sehr erschrocken.",
+      "targetText": "Ei s-au speriat tare."
     },
     {
       "sourceText": "Er erschreckte sich bei jeder Überraschung.",
@@ -136,7 +136,7 @@
     },
     {
       "sourceText": "Ich hatte mich erschrocken, bevor sie den Scherz erklärte.",
-      "targetText": "M-am speriat înainte să explice gluma."
+      "targetText": "Mă speriasem înainte să explice gluma."
     },
     {
       "sourceText": "Ich werde mich nicht erschrecken.",
@@ -163,26 +163,22 @@
       "targetText": "Nu vă speriați!"
     },
     {
-      "sourceText": "Der erschreckte Käufer ging schnell hinaus.",
+      "sourceText": "Der erschrockene Käufer ging schnell hinaus.",
       "targetText": "Cumpărătorul speriat a ieșit repede."
     },
     {
-      "sourceText": "Indem er die Geschichte hörte, erschreckte er sich.",
+      "sourceText": "Als er die Geschichte hörte, erschrak er.",
       "targetText": "Ascultând povestea, s-a speriat."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a speria“ klingt ähnlich wie das englische „spooky“ – verbinde es mit Angst und Schrecken."
+      "text": "„Jemanden erschrecken“ ist „a speria“, „sich erschrecken“ ist „a se speria“: „M-am speriat!“"
     },
     {
       "lang": "de",
-      "text": "Stelle dir vor, wie du plötzlich erschrickst – so merkst du dir „a speria“ als ‚erschrecken‘."
-    },
-    {
-      "lang": "de",
-      "text": "Übe das Verb mit gruseligen Geschichten oder Filmen, um die Bedeutung lebendig zu halten."
+      "text": "„Sperietoare“ ist die Vogelscheuche: Sie soll die Vögel erschrecken."
     }
   ],
   "media": {

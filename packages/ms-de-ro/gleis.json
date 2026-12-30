@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:germanic",
+    "etymology:latin",
     "topic:transport-movement",
     "register:neutral",
     "property:concrete"
@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Gleis",
     "genus": "neuter",
-    "definition": "Eine Schiene oder ein Gleis, auf dem Züge fahren.",
+    "definition": "Der Fahrweg der Züge aus zwei Schienen; am Bahnhof wird er mit einer Nummer bezeichnet.",
     "pronunciation": "/ɡlaɪ̯s/",
     "etymology": {
       "explanation": {
@@ -33,14 +33,14 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "șină",
+    "headword": "linie",
     "genus": "feminine",
-    "definition": "O bucată metalică pe care circulă trenurile.",
-    "pronunciation": "/ˈʃi.nə/",
+    "definition": "Cale formată din două șine, pe care circulă trenurile; în gară este numerotată.",
+    "pronunciation": "/ˈli.ni.e/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „șină“ stammt vom lateinischen 'scena' ab, das ursprünglich 'Bühne' bedeutete, später aber auch für 'Schiene' verwendet wurde. Ins Rumänische wurde das Wort aus dem Deutschen entlehnt, von „Schiene“.",
-        "targetText": "Cuvântul românesc „șină” provine din latină, din 'scena', care inițial însemna 'scenă', dar a evoluat să desemneze și 'șină' (cale ferată). În română cuvântul a fost împrumutat din germană, din „Schiene”."
+        "sourceText": "„linie“ kommt vom lateinischen „linea“ und deutschen „Linie“.",
+        "targetText": "„Linie” provine din latinescul „linea” și germanul „Linie”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -68,37 +68,33 @@
   "examples": [
     {
       "sourceText": "Der Zug fährt auf Gleis 5 ab.",
-      "targetText": "Trenul pleacă de pe șina 5."
+      "targetText": "Trenul pleacă de la linia 5."
     },
     {
       "sourceText": "Das Gleis ist gut sichtbar am Bahnhof markiert.",
-      "targetText": "Șina este bine marcată în gară."
+      "targetText": "Linia este marcată clar în gară."
     },
     {
-      "sourceText": "Bitte warten Sie am Gleis auf den Zug.",
-      "targetText": "Vă rugăm să așteptați trenul pe șină."
+      "sourceText": "Bitte warten Sie an Gleis 3 auf den Zug.",
+      "targetText": "Vă rugăm să așteptați trenul la linia 3."
     },
     {
       "sourceText": "Die Gleise sind aus Stahl gefertigt.",
-      "targetText": "Șinele sunt făcute din oțel."
+      "targetText": "Liniile de cale ferată sunt din oțel."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische Wort 'șină' klingt ähnlich wie 'Szene' im Deutschen, aber hier bedeutet es 'Schiene' – merke dir die Verbindung zur Bahn."
+      "text": "Das Gleis mit Nummer heißt am Bahnhof „linia“: „Trenul pleacă de la linia 5“ (Der Zug fährt von Gleis 5 ab)."
     },
     {
       "lang": "de",
-      "text": "Das Wort beginnt mit 'ș', einem speziellen rumänischen Buchstaben, der wie 'sch' klingt – wie in 'Schiene'."
+      "text": "Die einzelne Schiene heißt „șină“, Mehrzahl „șine“. Das „ș“ klingt wie „sch“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, die 'șină' ist die Bühne (Szene) für den Zug – so kannst du dir das Wort leichter merken."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'Gleis' mit 'șină' durch die gemeinsame Bedeutung von Bahn und Schiene."
+      "text": "„linie“ ist weiblich, Mehrzahl „linii“. Es heißt auch „Linie“ und „Strich“: „linie de autobuz“ ist die Buslinie."
     }
   ],
   "media": {

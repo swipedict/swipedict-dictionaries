@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:french",
     "topic:concepts-abstract",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "Etymological Dictionaries, Linguistic Analysis",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -40,8 +40,8 @@
     "pronunciation": "/ne.t͡ʃeˈsar/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „necesar“ stammt vom lateinischen „necessarius“, was „notwendig“ oder „erforderlich“ bedeutet. Es wurde direkt in die rumänische Sprache übernommen.",
-        "targetText": "Cuvântul românesc „necesar“ provine din latină, de la „necessarius“, care înseamnă „necesar“ sau „obligatoriu“. A fost preluat direct în limba română."
+        "sourceText": "„necesar“ kommt vom französischen „nécessaire“ und lateinischen „necessarius“.",
+        "targetText": "„Necesar” provine din franțuzescul „nécessaire” și latinescul „necessarius”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
@@ -49,23 +49,23 @@
   },
   "senses": [
     {
-      "gloss": "Erforderlichkeit",
+      "gloss": "erforderlich",
       "explanation": {
-        "sourceText": "Bedeutet auch die Notwendigkeit für eine bestimmte Situation.",
-        "targetText": "Înseamnă și necesitatea pentru o anumită situație."
+        "sourceText": "Für einen bestimmten Zweck gebraucht.",
+        "targetText": "De care este nevoie într-un anumit scop."
       },
       "examples": [
         {
-          "sourceText": "Die erforderlichen Informationen sind nötig.",
-          "targetText": "Informațiile necesare sunt necesare."
+          "sourceText": "Für die Anmeldung sind einige Angaben erforderlich.",
+          "targetText": "Pentru înscriere sunt necesare câteva informații."
         }
       ]
     },
     {
-      "gloss": "Notwendigkeit",
+      "gloss": "unbedingt nötig",
       "explanation": {
-        "sourceText": "Wie im Deutschen: etwas, das unbedingt erforderlich ist.",
-        "targetText": "Ca în germană: ceva care este absolut necesar."
+        "sourceText": "Etwas, worauf man nicht verzichten kann.",
+        "targetText": "Ceva fără de care nu se poate."
       },
       "examples": [
         {
@@ -81,12 +81,12 @@
       "targetText": "necesitate"
     },
     {
-      "sourceText": "Erforderlichkeit",
-      "targetText": "obligativitate"
+      "sourceText": "Notwendigkeit",
+      "targetText": "necesitate"
     },
     {
-      "sourceText": "Essenzialität",
-      "targetText": "esențialitate"
+      "sourceText": "unentbehrlich",
+      "targetText": "indispensabil"
     },
     {
       "sourceText": "Wichtigkeit",
@@ -114,7 +114,7 @@
     },
     {
       "sourceText": "Es sind wichtige Informationen notwendig, um das Projekt abzuschließen.",
-      "targetText": "Informațiile importante sunt necesare pentru a finaliza proiectul."
+      "targetText": "Sunt necesare informații importante pentru a finaliza proiectul."
     },
     {
       "sourceText": "Manchmal ist es notwendig, unangenehme Entscheidungen zu treffen.",
@@ -128,19 +128,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „notwendig“ ist wie ein Lichtstrahl in der Dunkelheit – es zeigt dir, was unerlässlich ist."
+      "text": "Formen: „necesar“, „necesară“, „necesari“, „necesare“."
     },
     {
       "lang": "de",
-      "text": "Formuliere den Satz „Es ist notwendig, dass ich dies lerne“ und übersetze ihn als „Este necesar să învăț aceasta“."
+      "text": "Nach „este necesar“ folgt „să“: „Este necesar să învăț“ (Es ist nötig, dass ich lerne)."
     },
     {
       "lang": "de",
-      "text": "Merke dir „necesar“ als „nächste Sache“, die unbedingt erledigt werden muss – so bleibt das Wort im Gedächtnis!"
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „necesar“ mit Dingen, die du im Alltag unbedingt brauchst, wie Wasser oder Luft!"
+      "text": "Im Alltag sagt man oft „e nevoie“: „E nevoie de timp“ (Man braucht Zeit)."
     }
   ],
   "media": {

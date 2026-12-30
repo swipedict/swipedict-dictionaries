@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,14 +33,14 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "șervet de masă",
+    "headword": "suport de farfurie",
     "genus": "neuter",
-    "definition": "Un mic material textil decorativ plasat pe masă sub vesela pentru a proteja și înfrumuseța masa.",
-    "pronunciation": "/ʃerˈvet de ˈma.sə/",
+    "definition": "O mică bucată de material așezată pe masă sub farfurie, pentru a proteja și a înfrumuseța masa.",
+    "pronunciation": "/suˈport de far.fuˈri.e/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „șervet” stammt vom französischen 'serviette' ab, das wiederum aus dem lateinischen 'servire' (dienen) abgeleitet ist. „Masă“ ist das rumänische Wort für 'Tisch', das direkt aus dem Lateinischen 'mensa' stammt.",
-        "targetText": "Cuvântul românesc „șervet” provine din francezul 'serviette', care la rândul său derivă din latină 'servire' (a servi). „Masă” este cuvântul românesc pentru 'masă', provenind direct din latina 'mensa'."
+        "sourceText": "„suport“ kommt vom französischen „support“ (Stütze).",
+        "targetText": "„Suport” provine din franțuzescul „support”."
       },
       "source": "Dicționare etimologice, Analiză lingvistică"
     }
@@ -68,37 +68,37 @@
   "examples": [
     {
       "sourceText": "Das Platzdeckchen schützt den Tisch vor Flecken.",
-      "targetText": "Șervetul de masă protejează masa de pete."
+      "targetText": "Suportul de farfurie protejează masa de pete."
     },
     {
       "sourceText": "Ich habe neue Platzdeckchen für das Abendessen gekauft.",
-      "targetText": "Am cumpărat șervete de masă noi pentru cină."
+      "targetText": "Am cumpărat suporturi noi de farfurie pentru cină."
     },
     {
       "sourceText": "Auf dem Platzdeckchen steht das Glas.",
-      "targetText": "Paharul este așezat pe șervetul de masă."
+      "targetText": "Paharul este pe suportul de farfurie."
     },
     {
       "sourceText": "Die Platzdeckchen sind aus Baumwolle gefertigt.",
-      "targetText": "Șervetele de masă sunt făcute din bumbac."
+      "targetText": "Suporturile de farfurie sunt din bumbac."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'șervet' klingt ähnlich wie das französische 'serviette', was dir hilft, die Bedeutung als Tuch oder Serviette zu merken."
+      "text": "Wörtlich „Unterlage für den Teller“: „suport“ ist die Unterlage, „farfurie“ der Teller."
     },
     {
       "lang": "de",
-      "text": "Denke an 'Platz' als den Platz auf dem Tisch und 'Deckchen' als kleine Decke – zusammen ergibt das 'Platzdeckchen', also ein kleines Tuch für den Platz auf dem Tisch."
+      "text": "„suport“ ist sächlich: „un suport“, Mehrzahl „suporturi“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du servierst (servi) Essen auf einem 'șervet de masă' – das hilft dir, das Wort mit dem französischen Ursprung und der Bedeutung zu verknüpfen."
+      "text": "Ein „șervețel“ ist dagegen die Serviette."
     },
     {
       "lang": "de",
-      "text": "Verbinde 'masă' mit dem deutschen 'Masse' – beide stammen vom lateinischen 'mensa' ab und bedeuten Tisch."
+      "text": "Genauso gebildet: „suport de pahar“ ist der Untersetzer für das Glas."
     }
   ],
   "media": {

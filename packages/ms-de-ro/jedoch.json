@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -38,12 +38,12 @@
     "pronunciation": "/ˈɨn.sə/",
     "etymology": {
       "explanation": {
-        "sourceText": "„Însă“ ist ein rumänisches Wort, das als Konjunktion verwendet wird, um einen Gegensatz oder eine Einschränkung auszudrücken.",
-        "targetText": "„Însă“ este un cuvânt românesc folosit ca conjuncție pentru a exprima un contrast sau o restricție."
+        "sourceText": "„însă“ kommt vom lateinischen „ipsa“ (sie selbst).",
+        "targetText": "„Însă” provine din latinescul „ipsa” („ea însăși”)."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "additional": "Kann leicht mit „dar“ verwechselt werden, das ebenfalls „aber“ bedeutet, aber in anderem Kontext verwendet wird."
+    "additional": "Bedeutet wie „dar“ „aber“, klingt aber etwas gehobener."
   },
   "senses": [
     {
@@ -55,20 +55,7 @@
       "examples": [
         {
           "sourceText": "Das ist teuer, jedoch wertvoll.",
-          "targetText": "Este scump, însă valorează."
-        }
-      ]
-    },
-    {
-      "gloss": "trotzdem",
-      "explanation": {
-        "sourceText": "'Însă' kann auch den Sinn von 'trotzdem' haben.",
-        "targetText": "'Însă' poate avea și sensul de „trotzdem“."
-      },
-      "examples": [
-        {
-          "sourceText": "Es wird regnen, jedoch gehe ich ins Freie.",
-          "targetText": "Va ploua, însă ies afară."
+          "targetText": "Este scump, însă valoros."
         }
       ]
     }
@@ -100,7 +87,7 @@
   "examples": [
     {
       "sourceText": "Ich wollte gehen, jedoch blieb ich hier.",
-      "targetText": "Vroiam să plec, însă am rămas aici."
+      "targetText": "Voiam să plec, însă am rămas aici."
     },
     {
       "sourceText": "Er hat es nicht verstanden, jedoch hat er eine gute Idee.",
@@ -120,25 +107,17 @@
     },
     {
       "sourceText": "Das Angebot war verlockend, jedoch habe ich abgelehnt.",
-      "targetText": "Ofertele erau tentante, însă am refuzat."
+      "targetText": "Oferta era tentantă, însă am refuzat."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Însă“ ist ein starkes „aber“ im Rumänischen – denke an Drama und Widerspruch."
+      "text": "„însă“ kann auch nach dem ersten Wort stehen: „Eu însă rămân.“ (Ich aber bleibe.)"
     },
     {
       "lang": "de",
-      "text": "Nutze „jedoch“ in formellen Situationen, um deinen Wortschatz zu erweitern und Eindruck zu machen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir „jedoch“ als Hut vor, der signalisiert, dass etwas anders läuft – ein Hinweis im Gespräch."
-    },
-    {
-      "lang": "de",
-      "text": "Verknüpfe „jedoch“ mit „jedem“ und merke dir: „Jedermanns Geduld endet, jedoch nicht heute.“"
+      "text": "Betont wird die erste Silbe. „î“ ist ein dumpfes i, „ă“ klingt wie das e in „bitte“."
     }
   ],
   "media": {

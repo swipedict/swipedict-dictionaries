@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,14 +47,14 @@
   },
   "senses": [
     {
-      "gloss": "Freuen",
+      "gloss": "sich freuen",
       "explanation": {
-        "sourceText": "'Bucurie' im rumänischen bedeutet auch 'Freuen'.",
-        "targetText": "'Bucurie' în română înseamnă și „bucurie“ sau „fericire“."
+        "sourceText": "„a se bucura“ heißt auch einfach „sich freuen“.",
+        "targetText": "A simți bucurie pentru ceva."
       },
       "examples": [
         {
-          "sourceText": "Ich freue mich auf das Fest.",
+          "sourceText": "Ich freue mich über das Fest.",
           "targetText": "Mă bucur de sărbătoare."
         }
       ]
@@ -86,7 +86,7 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich jubel über den Sieg.",
+      "sourceText": "Ich juble über den Sieg.",
       "targetText": "Mă bucur de victorie."
     },
     {
@@ -110,12 +110,12 @@
       "targetText": "Ei se bucură toată noaptea."
     },
     {
-      "sourceText": "Ich habe beim Spiel jubeln dürfen.",
+      "sourceText": "Ich habe beim Spiel gejubelt.",
       "targetText": "M-am bucurat la meci."
     },
     {
-      "sourceText": "Sie haben über den Sieg jubeln müssen.",
-      "targetText": "Au trebuit să se bucure de victorie."
+      "sourceText": "Sie haben über den Sieg gejubelt.",
+      "targetText": "S-au bucurat de victorie."
     },
     {
       "sourceText": "Er jubelte, als das Team gewann.",
@@ -127,7 +127,7 @@
     },
     {
       "sourceText": "Jubeln wir!",
-      "targetText": "Bucură-te!"
+      "targetText": "Să ne bucurăm!"
     }
   ],
   "learningTips": [
@@ -137,7 +137,7 @@
     },
     {
       "lang": "de",
-      "text": "Verbinde „jubeln“ mit „bucura“ durch die Vorstellung von Festivals und Feiern."
+      "text": "Es ist reflexiv: „mă bucur, te bucuri, se bucură“. Worüber, steht mit „de“: „mă bucur de victorie“."
     }
   ],
   "media": {

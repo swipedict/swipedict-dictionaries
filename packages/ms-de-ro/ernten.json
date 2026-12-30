@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,34 +45,7 @@
     },
     "additional": "Verb der 3. Konjugation (-e). Häufig im landwirtschaftlichen Kontext."
   },
-  "senses": [
-    {
-      "gloss": "Culegere (von Pflanzen)",
-      "explanation": {
-        "sourceText": "'Culegere' bedeutet auch das Sammeln von Pflanzen.",
-        "targetText": "„Culegere“ înseamnă și adunarea plantelor."
-      },
-      "examples": [
-        {
-          "sourceText": "Wir machen eine Culegere de plante.",
-          "targetText": "Facem o culegere de plante."
-        }
-      ]
-    },
-    {
-      "gloss": "Ernte (von Früchten)",
-      "explanation": {
-        "sourceText": "So wie im Deutschen: für die Ernte von reifen Früchten.",
-        "targetText": "La fel ca în germană: pentru recoltarea fructelor coapte."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich freue mich auf die Ernte.",
-          "targetText": "Mă bucur de recoltă."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Bauernhof",
@@ -112,14 +85,14 @@
     },
     {
       "sourceText": "Wir ernten in diesem Jahr viel Obst.",
-      "targetText": "Noi culesc în acest an multe fructe."
+      "targetText": "Noi culegem în acest an multe fructe."
     },
     {
       "sourceText": "Erntet ihr die Beeren?",
-      "targetText": "Culegeți vișinele?"
+      "targetText": "Culegeți fructele de pădure?"
     },
     {
-      "sourceText": "Sie (Pl.) ernten die Kulturpflanzen.",
+      "sourceText": "Sie ernten die Kulturpflanzen.",
       "targetText": "Ei culeg plantele agricole."
     },
     {
@@ -143,7 +116,7 @@
       "targetText": "Voi culege fructele săptămâna viitoare."
     },
     {
-      "sourceText": "Sie werden morgen die Kulturpflanzen ernten.",
+      "sourceText": "Sie wird morgen die Kulturpflanzen ernten.",
       "targetText": "Ea o să culeagă plantele agricole mâine."
     },
     {
@@ -167,22 +140,18 @@
       "targetText": "Merele culese sunt proaspete."
     },
     {
-      "sourceText": "Beim Ernten der Trauben, lerne ich viel über die Erntezeit.",
+      "sourceText": "Beim Ernten der Trauben lerne ich viel über die Erntezeit.",
       "targetText": "Culegând strugurii, învăț multe despre perioada de recoltare."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Beachte die Präsensendung „-ez“ bei „culeg“-Formen, z.B. „culeg“, „culegi“ – übe sie laut."
+      "text": "3. Konjugation: „eu culeg, tu culegi, el culege“. Vor e und i klingt g wie dsch."
     },
     {
       "lang": "de",
-      "text": "Das rumänische „a culege“ klingt anders als „ernten“, aber beide bedeuten das Sammeln von Früchten – stelle dir einen glücklichen Landwirt vor, der erntet."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „a culege“ mit Orten, an denen man Früchte und Gemüse sammelt, um die Bedeutung zu verankern."
+      "text": "„A culege“ heißt auch „pflücken“ oder „sammeln“: „Culegem ciuperci“ (Wir sammeln Pilze)."
     }
   ],
   "media": {

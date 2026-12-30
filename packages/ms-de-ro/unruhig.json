@@ -4,7 +4,7 @@
   "part_of_speech": "adjective",
   "tags": [
     "level:b1",
-    "etymology:slavic",
+    "etymology:internal",
     "topic:emotions-character",
     "register:neutral",
     "property:quality"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "unruhig",
-    "definition": "unruhig beschreibt einen Zustand der inneren Unruhe oder Nervosität",
+    "definition": "innerlich angespannt, nervös oder ständig in Bewegung",
     "pronunciation": "/ʊnˈʁu.ɪç/",
     "etymology": {
       "explanation": {
@@ -35,56 +35,28 @@
     "lang": "ro",
     "headword": "neliniștit",
     "genus": "masculine",
-    "definition": "neliniștit descrie o stare de anxietate sau nervozitate",
+    "definition": "care este agitat, îngrijorat sau nervos",
     "pronunciation": "/ne.li.niʃˈtit/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „neliniștit“ stammt von „neliniște“, was „Unruhe“ bedeutet. Es beschreibt einen Zustand des inneren Unbehagens und der Anspannung.",
-        "targetText": "Cuvântul românesc „neliniștit“ derivă din „neliniște“ (lipsa liniștii), format prin prefixul negativ „ne-“ și „liniște“."
+        "sourceText": "„neliniștit“ ist im Rumänischen aus „ne“ (un-) und „liniștit“ (ruhig) gebildet.",
+        "targetText": "„Neliniștit” este format în română din „ne” și „liniștit”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "In vielen Kulturen kann Unruhe Unbehagen bezüglich zukünftiger Entwicklungen darstellen."
-  },
-  "senses": [
-    {
-      "gloss": "Anxiety / Angst",
-      "explanation": {
-        "sourceText": "'Neliniște' implică o stare de anxietate sau frică.",
-        "targetText": "„Neliniște“ implică o stare de anxietate sau teamă."
-      },
-      "examples": [
-        {
-          "sourceText": "Er hat ständig Unruhe wegen der Prüfungen.",
-          "targetText": "El are neliniște din cauza examenelor."
-        }
-      ]
-    },
-    {
-      "gloss": "Unruhe / Unbequemlichkeit",
-      "explanation": {
-        "sourceText": "Neliniște se referă de asemenea la o stare de disconfort.",
-        "targetText": "Neliniște se referă și la o stare de disconfort fizic sau emoțional."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich fühle Unruhe in meinem Bauch.",
-          "targetText": "Simt neliniște în stomac."
-        }
-      ]
     }
-  ],
+  },
+  "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Ängstlich",
+      "sourceText": "ängstlich",
       "targetText": "anxios"
     },
     {
-      "sourceText": "Besorgt",
+      "sourceText": "besorgt",
       "targetText": "îngrijorat"
     },
     {
-      "sourceText": "Nervös",
+      "sourceText": "nervös",
       "targetText": "nervos"
     },
     {
@@ -101,7 +73,7 @@
   "examples": [
     {
       "sourceText": "Er fühlte sich unruhig vor dem großen Ereignis.",
-      "targetText": "El se simțea neliniștit înainte de marea eveniment."
+      "targetText": "El se simțea neliniștit înainte de marele eveniment."
     },
     {
       "sourceText": "Die unruhige Nacht führte zu Müdigkeit am nächsten Tag.",
@@ -127,19 +99,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Denke an „unruhig“ als „nicht ruhig“ – das hilft dir, die Bedeutung zu verstehen und zu merken!"
+      "text": "Gebaut wie „un-ruhig“: „ne“ und „liniștit“ (ruhig). „Liniște!“ heißt „Ruhe!“"
     },
     {
       "lang": "de",
-      "text": "Stell dir eine wütende, unruhige Menschenmenge vor, um das Wort bildlich zu verankern."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „unruhig“ mit dem Bild eines unruhigen Meeres, das ständig in Bewegung ist."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du „neliniștit“ hörst, stelle dir vor, du sitzt auf einem heißen Stuhl und kannst nicht stillsitzen."
+      "text": "Formen: neliniștit, neliniștită, neliniștiți, neliniștite. Die Unruhe heißt „neliniște“."
     }
   ],
   "media": {

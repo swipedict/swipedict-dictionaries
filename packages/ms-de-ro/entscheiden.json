@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -46,19 +46,6 @@
     "additional": "Verb der 3. Konjugation (-e). Häufig verwendet in persönlichen, beruflichen und gesellschaftlichen Entscheidungen."
   },
   "senses": [
-    {
-      "gloss": "Bestimmung",
-      "explanation": {
-        "sourceText": "Das Wort kann auch verwendet werden, um eine endgültige Entscheidung oder Regel zu beschreiben.",
-        "targetText": "Cuvântul poate desemna și o hotărâre definitivă sau o regulă."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Bestimmung wurde getroffen.",
-          "targetText": "Hotărârea a fost luată."
-        }
-      ]
-    },
     {
       "gloss": "Urteil",
       "explanation": {
@@ -100,15 +87,15 @@
   "examples": [
     {
       "sourceText": "Ich entscheide mich für den blauen Stift.",
-      "targetText": "Eu decid cu stiloul albastru."
+      "targetText": "Mă decid pentru stiloul albastru."
     },
     {
       "sourceText": "Entscheidest du dich für das Angebot?",
-      "targetText": "Decizi pentru ofertă?"
+      "targetText": "Te decizi pentru ofertă?"
     },
     {
       "sourceText": "Er entscheidet sich für einen neuen Weg.",
-      "targetText": "El decide pentru o nouă cale."
+      "targetText": "El se decide pentru o nouă cale."
     },
     {
       "sourceText": "Wir entscheiden uns, das Projekt zu starten.",
@@ -116,14 +103,14 @@
     },
     {
       "sourceText": "Entscheidet ihr euch für das richtige Timing?",
-      "targetText": "Decideți-vă pentru timpul potrivit?"
+      "targetText": "Vă decideți pentru momentul potrivit?"
     },
     {
       "sourceText": "Sie entscheiden sich für die neue Strategie.",
-      "targetText": "Ei decid pentru noua strategie."
+      "targetText": "Ei se decid pentru noua strategie."
     },
     {
-      "sourceText": "Ich habe dich richtig entschieden.",
+      "sourceText": "Ich habe mich richtig entschieden.",
       "targetText": "M-am decis corect."
     },
     {
@@ -151,7 +138,7 @@
       "targetText": "M-aș decide imediat, dacă aș avea mai multe informații."
     },
     {
-      "sourceText": "Es ist wichtig, dass du dich auch richtig entscheidest.",
+      "sourceText": "Es ist wichtig, dass du dich richtig entscheidest.",
       "targetText": "Este important să te decizi corect."
     },
     {
@@ -171,30 +158,22 @@
       "targetText": "Decizia este acum luată."
     },
     {
-      "sourceText": "Indem ich mich entschieden habe, habe ich eine wichtige Wahl getroffen.",
+      "sourceText": "Mit meiner Entscheidung habe ich eine wichtige Wahl getroffen.",
       "targetText": "Decizându-mă, am făcut o alegere importantă."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „entscheiden“ und das rumänische „a decide“ sind eng verwandt – beide bedeuten, eine Wahl zu treffen."
+      "text": "„Sich entscheiden“ heißt „a se decide“: „Mă decid pentru …“ (Ich entscheide mich für …)."
     },
     {
       "lang": "de",
-      "text": "Ein lustiger Merksatz: „Wenn du dich nicht entscheidest, bleibt alles unentschieden!“"
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir „a decide“ als das Verb, mit dem du deine Meinung oder Wahl ausdrückst – fast wie eine kleine innere Abstimmung."
+      "text": "„Decizie“ ist die Entscheidung: „a lua o decizie“ (eine Entscheidung treffen)."
     },
     {
       "lang": "de",
       "text": "Übe die Formen „Eu decid“ (ich entscheide) und „Eu am decis“ (ich habe entschieden), um die Anwendung zu festigen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde das Wort mit Alltagssituationen, z.B. „Decid să beau o cafea“ (Ich entscheide, einen Kaffee zu trinken)."
     }
   ],
   "media": {

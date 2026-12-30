@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -49,26 +49,13 @@
     {
       "gloss": "Erraten",
       "explanation": {
-        "sourceText": "Das direkte 'Erkennen' von etwas durch Gedanken.",
-        "targetText": "Recunoașterea directă a ceva prin gândire."
+        "sourceText": "Durch Nachdenken herausfinden, was nicht gesagt wurde.",
+        "targetText": "A descoperi prin gândire ceva ce nu a fost spus."
       },
       "examples": [
         {
           "sourceText": "Es ist schwer zu erraten, was sie denkt.",
           "targetText": "E greu să ghicești ce gândește."
-        }
-      ]
-    },
-    {
-      "gloss": "Vermuten",
-      "explanation": {
-        "sourceText": "Eine Annahme basierend auf Anzeichen oder Indizien.",
-        "targetText": "O presupunere bazată pe indicii sau semne."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich vermute, dass du die Antwort weißt.",
-          "targetText": "Presupun că știi răspunsul."
         }
       ]
     }
@@ -99,12 +86,12 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich rate die Lösung.",
+      "sourceText": "Ich errate die Lösung.",
       "targetText": "Eu ghicesc soluția."
     },
     {
-      "sourceText": "Ratest du die Antwort?",
-      "targetText": "Ghițești răspunsul?"
+      "sourceText": "Errätst du die Antwort?",
+      "targetText": "Ghicești răspunsul?"
     },
     {
       "sourceText": "Sie errät die Nummer.",
@@ -115,8 +102,8 @@
       "targetText": "Noi ghicim locul."
     },
     {
-      "sourceText": "Ratet ihr die richtige Antwort?",
-      "targetText": "Ghiți răspunsul corect?"
+      "sourceText": "Erratet ihr die richtige Antwort?",
+      "targetText": "Ghiciți răspunsul corect?"
     },
     {
       "sourceText": "Sie (Pl.) erraten die Lösung des Rätsels.",
@@ -132,7 +119,7 @@
     },
     {
       "sourceText": "Er erriet die Antwort schnell.",
-      "targetText": "El ghicea răspunsul repede."
+      "targetText": "El a ghicit repede răspunsul."
     },
     {
       "sourceText": "Ich hatte die Frage richtig erraten, bevor er sie gestellt hatte.",
@@ -155,11 +142,11 @@
       "targetText": "Ar fi bine să ghicești întrebarea."
     },
     {
-      "sourceText": "Rate die Antwort!",
-      "targetText": "Ghidează răspunsul!"
+      "sourceText": "Errate die Antwort!",
+      "targetText": "Ghicește răspunsul!"
     },
     {
-      "sourceText": "Ratet die Lösung!",
+      "sourceText": "Erratet die Lösung!",
       "targetText": "Ghiciți soluția!"
     },
     {
@@ -167,22 +154,18 @@
       "targetText": "Răspunsul ghicit a fost surprinzător."
     },
     {
-      "sourceText": "Beim Erraten der Antwort, lernte ich viel über das Thema.",
+      "sourceText": "Beim Erraten der Antwort lernte ich viel über das Thema.",
       "targetText": "Ghiceind răspunsul, am învățat multe despre subiect."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Erraten“ und „a ghici“ sind Kognaten – verbinde sie mit Ratespielen wie „20 Fragen“, um das Wort lebendig zu halten."
+      "text": "„Ghicitoare“ ist das Rätsel, aber auch die Wahrsagerin; „a ghici“ heißt auch „wahrsagen“."
     },
     {
       "lang": "de",
-      "text": "Achte auf die Verbendungen und übe spielerisch die Konjugation von „a ghici“."
-    },
-    {
-      "lang": "de",
-      "text": "Das Wort „ghici“ klingt eingängig – nutze Klangassoziation, um es dir leicht zu merken."
+      "text": "In „a ghici“ klingt „ghi“ wie in „Gitarre“ und „ci“ wie „tschi“."
     }
   ],
   "media": {

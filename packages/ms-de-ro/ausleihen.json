@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -46,19 +46,6 @@
     "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Verwendet, wenn man etwas von jemandem leiht oder jemand anderem etwas gibt."
   },
   "senses": [
-    {
-      "gloss": "ausleihen (Erfahrung)",
-      "explanation": {
-        "sourceText": "Kann auch im Sinne von einer Erfahrung entleihen verwendet werden.",
-        "targetText": "Poate fi folosit și pentru a „împrumuta“ o experiență."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich leihe mir eine Erfahrung aus.",
-          "targetText": "Îmi împrumut o experiență."
-        }
-      ]
-    },
     {
       "gloss": "ausleihen (Objekt)",
       "explanation": {
@@ -107,7 +94,7 @@
       "targetText": "Împrumuți un film?"
     },
     {
-      "sourceText": "Sie leiht sich ein Werkzeug aus.",
+      "sourceText": "Sie leiht sich Werkzeug aus.",
       "targetText": "Ea împrumută unelte."
     },
     {
@@ -115,7 +102,7 @@
       "targetText": "Noi împrumutăm materialele necesare."
     },
     {
-      "sourceText": "Lehnt ihr die Bücher aus der Bibliothek aus?",
+      "sourceText": "Leiht ihr die Bücher aus der Bibliothek aus?",
       "targetText": "Împrumutați cărțile din bibliotecă?"
     },
     {
@@ -132,21 +119,17 @@
     },
     {
       "sourceText": "Leih dir ein Auto aus!",
-      "targetText": "Împrumută-ți o mașină!"
+      "targetText": "Împrumută o mașină!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A împrumuta“ klingt ähnlich wie „imprumut“ (Leihgabe) – stelle dir vor, wie du etwas vorübergehend bekommst und später zurückgibst."
+      "text": "„A împrumuta“ heißt ausleihen und verleihen: „Îmi împrumuți cartea?“ bedeutet „Leihst du mir das Buch?“"
     },
     {
       "lang": "de",
-      "text": "Merke dir: „împrumuta“ endet auf -a, typisch für rumänische Verben der 1. Konjugation, genau wie viele deutsche Verben mit „-en“."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „ausleihen“ mit „împrumuta“ durch die gemeinsame Idee des temporären Gebens und Nehmens."
+      "text": "Formen: „eu împrumut, tu împrumuți, el împrumută“. Das Darlehen heißt „împrumut“."
     }
   ],
   "media": {

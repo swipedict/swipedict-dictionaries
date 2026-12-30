@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,15 +47,15 @@
   },
   "senses": [
     {
-      "gloss": "bitten um Informationen",
+      "gloss": "um Auskunft bitten",
       "explanation": {
         "sourceText": "In offiziellen Kontexten verwendet.",
         "targetText": "Folosit în contexte oficiale pentru a solicita informații."
       },
       "examples": [
         {
-          "sourceText": "Ich bitte um Auskunft.",
-          "targetText": "Cer informații."
+          "sourceText": "Ich frage am Schalter nach.",
+          "targetText": "Întreb la ghișeu."
         }
       ]
     },
@@ -69,19 +69,6 @@
         {
           "sourceText": "Ich frage nach Informationen.",
           "targetText": "Eu întreb despre informații."
-        }
-      ]
-    },
-    {
-      "gloss": "Nachricht senden",
-      "explanation": {
-        "sourceText": "In der Kommunikation verwendet, um um Informationen zu bitten.",
-        "targetText": "Folosit în comunicare pentru a solicita informații."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich sende eine Anfrage.",
-          "targetText": "Trimit o întrebare."
         }
       ]
     }
@@ -141,15 +128,15 @@
     },
     {
       "sourceText": "Er fragte häufig nach Hilfe.",
-      "targetText": "El întreba adesea de ajutor."
+      "targetText": "El întreba adesea dacă îl poate ajuta cineva."
     },
     {
       "sourceText": "Ich werde nach den Details fragen.",
       "targetText": "Voi întreba despre detalii."
     },
     {
-      "sourceText": "Ich würde nach Rat fragen.",
-      "targetText": "Aș întreba despre sfaturi."
+      "sourceText": "Ich würde jemanden um Rat fragen.",
+      "targetText": "Aș întreba pe cineva ce să fac."
     },
     {
       "sourceText": "Frag nach!",
@@ -159,11 +146,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Verb ist einfach strukturiert – nutze es, um viele Sätze zu bilden und so die Anwendung zu üben."
+      "text": "Formen: „eu întreb, tu întrebi, el întreabă“. Die Frage heißt „întrebare“."
     },
     {
       "lang": "de",
-      "text": "Verbinde 'a întreba' mit dem Bild einer Person, die eine Frage stellt – das macht es leicht merkbar."
+      "text": "Nach etwas fragen heißt „a întreba de“ oder „despre“. „A cere“ heißt dagegen „verlangen, bitten“."
     }
   ],
   "media": {

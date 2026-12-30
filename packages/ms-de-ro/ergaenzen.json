@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "ergänzen",
-    "definition": "etwas überreichen oder abliefern",
+    "definition": "etwas vervollständigen, indem man Fehlendes hinzufügt",
     "pronunciation": "/ɛʁˈɡɛnt͡sən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a completa",
-    "definition": "a preda sau a livra ceva",
+    "definition": "a face ceva complet adăugând ce lipsește",
     "pronunciation": "/a kom.pleˈta/",
     "etymology": {
       "explanation": {
@@ -47,20 +47,20 @@
   },
   "relatedWords": [
     {
-      "sourceText": "abliefern",
-      "targetText": "a livra"
+      "sourceText": "vervollständigen",
+      "targetText": "a completa"
     },
     {
-      "sourceText": "ausliefern",
-      "targetText": "a expedia"
+      "sourceText": "hinzufügen",
+      "targetText": "a adăuga"
     },
     {
-      "sourceText": "Lieferung",
-      "targetText": "livrare"
+      "sourceText": "Ergänzung",
+      "targetText": "completare"
     },
     {
-      "sourceText": "übergeben",
-      "targetText": "a preda"
+      "sourceText": "fehlen",
+      "targetText": "a lipsi"
     }
   ],
   "antonyms": [
@@ -94,7 +94,7 @@
     },
     {
       "lang": "de",
-      "text": "Das lateinische „completare“ steckt in „a completa“ – das hilft dir, die Bedeutung des Vervollständigens zu behalten."
+      "text": "„Completare“ ist die Ergänzung. Auch ein Formular ausfüllen heißt „a completa“."
     }
   ],
   "media": {

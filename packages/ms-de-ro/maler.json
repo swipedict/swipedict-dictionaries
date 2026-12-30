@@ -14,14 +14,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Maler",
     "genus": "masculine",
-    "definition": "eine Person, die Wände, Decken oder andere Oberflächen mit Farbe behandelt",
+    "definition": "Eine Person, die Bilder malt; ein Künstler, der mit Farben arbeitet.",
     "pronunciation": "/ˈmaːlɐ/",
     "etymology": {
       "explanation": {
@@ -36,7 +36,7 @@
     "lang": "ro",
     "headword": "pictor",
     "genus": "masculine",
-    "definition": "o persoană care aplică vopsea pe pereți, plafon sau alte suprafețe",
+    "definition": "O persoană care pictează tablouri; un artist care lucrează cu culori.",
     "pronunciation": "/ˈpik.tor/",
     "etymology": {
       "explanation": {
@@ -51,8 +51,8 @@
     {
       "gloss": "Maler (Beruf)",
       "explanation": {
-        "sourceText": "Person, die Farben aufträgt.",
-        "targetText": "Persoană care aplică vopsea."
+        "sourceText": "Wer das Malen von Bildern als Beruf ausübt.",
+        "targetText": "Persoană care pictează tablouri ca profesie."
       },
       "examples": [
         {
@@ -66,28 +66,15 @@
       ]
     },
     {
-      "gloss": "Maler (Künstler)",
-      "explanation": {
-        "sourceText": "Beschreibung eines künstlerischen Schaffens.",
-        "targetText": "Descriere a activității artistice."
-      },
-      "examples": [
-        {
-          "sourceText": "Ein bekannter Maler wird eine Ausstellung haben.",
-          "targetText": "Un pictor celebru va avea o expoziție."
-        }
-      ]
-    },
-    {
       "gloss": "Wandmaler",
       "explanation": {
-        "sourceText": "Spezialisiert auf das Malen von Wänden.",
-        "targetText": "Specializat în pictura pe pereți."
+        "sourceText": "Künstler, der große Bilder auf Wände malt.",
+        "targetText": "Artist care pictează imagini mari pe pereți."
       },
       "examples": [
         {
           "sourceText": "Der Wandmaler verschönert die Schule.",
-          "targetText": "Pictorul de pereți împodobește școala."
+          "targetText": "Pictorul muralist înfrumusețează școala."
         }
       ]
     }
@@ -145,7 +132,7 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Ein lustiger Satz: „Der Maler ist ein bunter Pictor!“"
+      "text": "„Pictor“ ist der Kunstmaler. Wer Wände streicht, heißt „zugrav“."
     },
     {
       "lang": "de",
@@ -153,11 +140,7 @@
     },
     {
       "lang": "de",
-      "text": "Stelle dir einen Maler vor, der mit seinem Pinsel die Welt bunt macht – das ist der „pictor“."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „Maler“ und „pictor“ mit Farbe und Kunst, um die Wörter leichter zu behalten."
+      "text": "Verwandt: „a picta“ (malen) und „pictură“ (Gemälde, Malerei)."
     }
   ],
   "media": {

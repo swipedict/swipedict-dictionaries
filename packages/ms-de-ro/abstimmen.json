@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -55,20 +55,7 @@
       "examples": [
         {
           "sourceText": "Die Abstimmung war sehr knapp.",
-          "targetText": "Votarea a fost foarte strânsă."
-        }
-      ]
-    },
-    {
-      "gloss": "Wahl",
-      "explanation": {
-        "sourceText": "Das Wort wird verwendet, wenn es um eine Wahl oder Entscheidung geht.",
-        "targetText": "Cuvântul este folosit pentru a desemna o alegere sau decizie."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Wahl findet nächste Woche statt.",
-          "targetText": "Alegerea are loc săptămâna viitoare."
+          "targetText": "Votul a fost foarte strâns."
         }
       ]
     }
@@ -103,7 +90,7 @@
       "targetText": "Eu votez asupra propunerii."
     },
     {
-      "sourceText": "Stimmst du für dieses Projekt ab?",
+      "sourceText": "Stimmst du für dieses Projekt?",
       "targetText": "Votezi pentru acest proiect?"
     },
     {
@@ -115,15 +102,15 @@
       "targetText": "Noi votăm împreună."
     },
     {
-      "sourceText": "Stimmt ihr gegen den Vorschlag ab?",
+      "sourceText": "Stimmt ihr gegen den Vorschlag?",
       "targetText": "Votați împotriva propunerii?"
     },
     {
-      "sourceText": "Sie (Pl.) stimmen für den neuen Plan ab.",
+      "sourceText": "Sie stimmen für den neuen Plan.",
       "targetText": "Ei votează pentru noul plan."
     },
     {
-      "sourceText": "Ich habe dafür abgestimmt.",
+      "sourceText": "Ich habe dafür gestimmt.",
       "targetText": "Am votat pentru asta."
     },
     {
@@ -142,15 +129,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „vota“ klingt ähnlich wie das deutsche Wort „Nota“ (Note) – stell dir vor, du gibst eine Note, wenn du wählst."
+      "text": "„Vot“ ist die Stimme bei einer Wahl (Mehrzahl „voturi“): „dreptul de vot“ ist das Wahlrecht."
     },
     {
       "lang": "de",
-      "text": "Denk daran: Beim „vota“ kannst du deine Meinung ausdrücken – sei mutig und stimme ab!"
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „a vota“ mit wichtigen Entscheidungen, z.B. einer Wahl, die den Kurs eines Landes bestimmt."
+      "text": "Formen: „eu votez, tu votezi, el votează“. „A vota pentru“ heißt dafür stimmen, „a vota împotrivă“ dagegen."
     }
   ],
   "media": {

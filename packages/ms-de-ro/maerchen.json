@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -72,7 +72,7 @@
   ],
   "examples": [
     {
-      "sourceText": "Das Märchen erzählt von einem mutigen Helden.",
+      "sourceText": "Märchen erzählen von einem mutigen Helden.",
       "targetText": "Basmele povestesc despre un erou curajos."
     },
     {
@@ -84,8 +84,8 @@
       "targetText": "Multe basme au un mesaj moral."
     },
     {
-      "sourceText": "Das bekannte Märchen der Gebrüder Grimm ist 'Rotkäppchen'.",
-      "targetText": "Basmul cunoscut al Fraților Grimm este „Scufița Roșie”."
+      "sourceText": "Ein bekanntes Märchen der Brüder Grimm ist „Rotkäppchen“.",
+      "targetText": "Un basm cunoscut al Fraților Grimm este „Scufița Roșie”."
     },
     {
       "sourceText": "In Märchen kommen oft Zauberer und Feen vor.",
@@ -95,19 +95,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort „Märchen“ ist ein Diminutiv von „Mär“ – ähnlich kurz und prägnant ist auch das rumänische „basm“."
+      "text": "Sächlich: „un basm“, „două basme“; mit Artikel „basmul“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische Wort „basm“ klingt wie das deutsche Wort „Basel“ mit einem ‚m‘ am Ende – stell dir vor, in Basel erzählt man fantastische Geschichten, also „basm“."
+      "text": "„Poveste“ ist allgemein eine Geschichte, „basm“ das Märchen mit Zauber, Feen und Drachen."
     },
     {
       "lang": "de",
-      "text": "Merke dir „basm“ als eine kurze Geschichte, die dich „basma“ (verwirrt) mit ihren wundersamen Elementen – so bleibt das Wort im Gedächtnis."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „basm“ mit dem lateinischen Ursprung „basium“ (Kuss) – so kannst du dir vorstellen, dass ein Märchen wie ein Kuss der Fantasie ist."
+      "text": "Typischer Märchenanfang: „A fost odată ca niciodată“ (Es war einmal)."
     }
   ],
   "media": {

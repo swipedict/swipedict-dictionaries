@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -33,7 +33,7 @@
   "target": {
     "lang": "ro",
     "headword": "a decola",
-    "definition": "A ridica un avion de la sol și a începe zborul.",
+    "definition": "A se desprinde de la sol cu un avion și a începe zborul.",
     "pronunciation": "/a dekoˈla/",
     "etymology": {
       "explanation": {
@@ -79,33 +79,25 @@
     },
     {
       "sourceText": "Das Flugzeug startete bei schlechtem Wetter.",
-      "targetText": "Avionul decola în condiții meteo nefavorabile."
+      "targetText": "Avionul a decolat în condiții meteo nefavorabile."
     },
     {
       "sourceText": "Das Flugzeug wird in fünf Minuten starten.",
       "targetText": "Avionul va decola în cinci minute."
     },
     {
-      "sourceText": "Starte das Flugzeug vorsichtig!",
-      "targetText": "Decolează avionul cu grijă!"
+      "sourceText": "Starte vorsichtig!",
+      "targetText": "Decolează cu grijă!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „starten“ kommt aus dem Englischen, aber im Rumänischen benutzt man ein ganz anderes Wort, das mit ‚de-‘ beginnt – das hilft dir, die beiden Sprachen auseinanderzuhalten."
+      "text": "„a decola“ kommt vom französischen „décoller“, wörtlich „sich ablösen“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische Verb „a decola“ beginnt mit „de-“, was oft eine Bewegung weg oder nach oben anzeigt – hier das Abheben vom Boden."
-    },
-    {
-      "lang": "de",
-      "text": "Merke: ‚a decola‘ klingt wie ‚de‘ + ‚cola‘. Denk an ‚weg‘ und ‚aufsteigen‘ – so kannst du dir das Starten eines Flugzeugs gut merken."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie ein Flugzeug „de“ (weg) vom Boden „cola“ (wie ein Sieb, das etwas durchlässt) – also es löst sich vom Boden und steigt auf."
+      "text": "Das Gegenteil ist „a ateriza“ (landen); der Start heißt „decolare“."
     }
   ],
   "media": {

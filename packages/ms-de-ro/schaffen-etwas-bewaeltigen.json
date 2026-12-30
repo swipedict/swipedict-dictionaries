@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -71,7 +71,7 @@
   "examples": [
     {
       "sourceText": "Ich schaffe die Prüfung.",
-      "targetText": "Eu reușesc examenul."
+      "targetText": "Eu reușesc la examen."
     },
     {
       "sourceText": "Gestern habe ich es geschafft.",
@@ -86,26 +86,22 @@
       "targetText": "Voi reuși."
     },
     {
-      "sourceText": "Schaff das!",
-      "targetText": "Reușește asta!"
+      "sourceText": "Sieh zu, dass du es schaffst!",
+      "targetText": "Vezi să reușești!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das 'reu-' in 'a reuși' erinnert an 'erreichen' und 'gelingen', was dir hilft, die Bedeutung zu merken."
+      "text": "„a reuși să“ + Verb heißt „es schaffen zu“: „am reușit să vin“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische 'a reuși' klingt wie 'to reuse' im Englischen – stell dir vor, du nutzt deine Fähigkeiten immer wieder, um etwas zu schaffen."
+      "text": "„o reușită“ ist ein Erfolg, „reușit“ heißt „gelungen“."
     },
     {
       "lang": "de",
       "text": "Merke dir die Konjugation: eu reușesc, tu reușești, el/ea reușește – typisch für Verben auf '-i'."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde 'schaffen' mit 'a reuși' als Erfolgserlebnis, etwas zu bewältigen."
     }
   ],
   "media": {

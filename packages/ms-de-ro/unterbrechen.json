@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "unterbrechen",
-    "definition": "etwas kurz stoppen oder eine Handlung unterbrechen",
+    "definition": "etwas, das gerade läuft, für kurze Zeit anhalten",
     "pronunciation": "/ˌʊntɐˈbʁɛxən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a întrerupe",
-    "definition": "a opri temporar ceva sau a întrerupe o acțiune",
+    "definition": "a opri pentru scurt timp ceva aflat în desfășurare",
     "pronunciation": "/a ɨn.treˈru.pe/",
     "etymology": {
       "explanation": {
@@ -45,34 +45,7 @@
     },
     "additional": "Wird häufig verwendet, um auszudrücken, dass eine Handlung gestoppt oder unterbrochen wird, sei es in Gesprächen oder Aktivitäten."
   },
-  "senses": [
-    {
-      "gloss": "Pausen während der Arbeit",
-      "explanation": {
-        "sourceText": "Unterbruch kann auch für Pausen während der Arbeit verwendet werden.",
-        "targetText": "„Întreruperea“ poate desemna și pauze în timpul muncii."
-      },
-      "examples": [
-        {
-          "sourceText": "Während der Arbeit ist es wichtig, Pausen zu machen.",
-          "targetText": "Este important să faci pauze în timpul muncii."
-        }
-      ]
-    },
-    {
-      "gloss": "Unterbrechung von Gesprächen",
-      "explanation": {
-        "sourceText": "Wenn Deckung fehlt, kommt es zu Unterbrechungen.",
-        "targetText": "Când nu există continuitate, apar întreruperi."
-      },
-      "examples": [
-        {
-          "sourceText": "Das ständige Telefon unterbricht die Gespräche.",
-          "targetText": "Telefonul constant întrerupe discuțiile."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Aktion",
@@ -100,7 +73,7 @@
   "examples": [
     {
       "sourceText": "Ich unterbreche unsere Diskussion.",
-      "targetText": "Întrebupt discuția noastră."
+      "targetText": "Întrerup discuția noastră."
     },
     {
       "sourceText": "Ich habe das Gespräch unterbrochen.",
@@ -114,11 +87,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Unterbrechen“ und „a întrerupe“ teilen die Betonung auf „-bre-“ und „-rup-“, beide bedeuten ‚brechen‘ oder ‚stoppen‘ – verbinde diese Klangähnlichkeit!"
+      "text": "Darin steckt „a rupe“ (brechen) – wie in „unter-brechen“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, wie du ein Gespräch ‚unterbrichst‘, indem du den Fluss ‚brichst‘ – so merkst du dir die Bedeutung von „a întrerupe“."
+      "text": "Formen: eu întrerup, tu întrerupi, el întrerupe. Das Partizip ist „întrerupt“."
     }
   ],
   "media": {

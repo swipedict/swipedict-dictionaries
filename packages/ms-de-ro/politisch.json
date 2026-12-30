@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "politisch",
-    "definition": "die Politik betreffend; die politisch handelnden Personen oder Strukturen betreffend",
+    "definition": "die Politik, den Staat oder das öffentliche Leben betreffend",
     "pronunciation": "/poˈlɪt͡sɪʃ/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "politic",
-    "definition": "referitor la politică; referitor la persoanele sau structurile die politisch handeln",
+    "definition": "referitor la politică, la stat sau la viața publică",
     "pronunciation": "/poˈli.tik/",
     "etymology": {
       "explanation": {
@@ -42,37 +42,9 @@
         "targetText": "Cuvântul românesc „politic“ provine din grecescul „politikos“ și desemnează tot ce ține de politică. Cuvântul a intrat în română pe filieră franceză, din „politique”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "„Politic“ wird in politischen Kontexten im Rumänischen verwendet."
-  },
-  "senses": [
-    {
-      "gloss": "Politik",
-      "explanation": {
-        "sourceText": "'Politic' bezeichnet auch das politische System oder die Politik.",
-        "targetText": "'Politic' desemnează și sistemul politic sau politica."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Politik beeinflusst unser Leben.",
-          "targetText": "Politica influențează viața noastră."
-        }
-      ]
-    },
-    {
-      "gloss": "Politiker",
-      "explanation": {
-        "sourceText": "'Politician' ist der rumänische Begriff für 'Politiker'.",
-        "targetText": "'Politician' este termenul românesc pentru 'Politiker'."
-      },
-      "examples": [
-        {
-          "sourceText": "Der Politiker hielt eine Rede.",
-          "targetText": "Politicianul a susținut un discurs."
-        }
-      ]
     }
-  ],
+  },
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Bürger",
@@ -104,7 +76,7 @@
     },
     {
       "sourceText": "Das politische Klima verändert sich ständig.",
-      "targetText": "Clima politică se schimbă constant."
+      "targetText": "Climatul politic se schimbă constant."
     },
     {
       "sourceText": "Es gab viele politische Debatten im Fernsehen.",
@@ -116,7 +88,7 @@
     },
     {
       "sourceText": "Eine politisch engagierte Jugend ist wichtig.",
-      "targetText": "O tineretă politică angajată este importantă."
+      "targetText": "Un tineret angajat politic este important."
     },
     {
       "sourceText": "Wir diskutierten über politische Ideen.",
@@ -126,19 +98,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Assoziiere „politic“ mit dem griechischen Ursprung „politikos“ – das hilft beim Erinnern."
+      "text": "Die Formen: „politic“, „politică“, „politici“, „politice“, zum Beispiel „o decizie politică“."
     },
     {
       "lang": "de",
-      "text": "Schreibe verschiedene politische Begriffe auf und vergleiche sie in Deutsch und Rumänisch."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „politic“ mit „Politik“ und erinnere dich an politische Nachrichten oder Figuren."
-    },
-    {
-      "lang": "de",
-      "text": "Vergleiche politische Begriffe in beiden Sprachen, um das Verständnis von „politisch“ und „politic“ zu vertiefen."
+      "text": "„politică“ ist als Hauptwort „die Politik“. Der Politiker heißt „politician“."
     }
   ],
   "media": {

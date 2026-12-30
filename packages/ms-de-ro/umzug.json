@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:places-geography",
     "topic:people-society",
     "register:neutral",
@@ -15,14 +15,14 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "Umzug",
     "genus": "masculine",
-    "definition": "Das Verlegen des Wohnsitzes oder Arbeitsplatzes an einen anderen Ort; auch eine festliche Prozession oder Parade.",
+    "definition": "Das Verlegen des Wohnsitzes oder Arbeitsplatzes an einen anderen Ort.",
     "pronunciation": "/ˈʊmˌtsuːk/",
     "etymology": {
       "explanation": {
@@ -36,12 +36,12 @@
     "lang": "ro",
     "headword": "mutare",
     "genus": "feminine",
-    "definition": "Acțiunea de a schimba locuința sau locul de muncă; de asemenea, o procesiune festivă sau paradă.",
+    "definition": "Acțiunea de a schimba locuința sau locul de muncă.",
     "pronunciation": "/muˈtare/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Substantiv „mutare“ stammt vom lateinischen Verb 'mutare' ab, das 'verändern, wechseln' bedeutet und in den romanischen Sprachen weit verbreitet ist.",
-        "targetText": "Substantivul românesc „mutare” provine din verbul latin 'mutare', care înseamnă 'a schimba, a modifica' și este răspândit în limbile romanice."
+        "sourceText": "„mutare“ ist im Rumänischen zu „a muta“ gebildet, vom lateinischen „mutare“ (bewegen, ändern).",
+        "targetText": "„Mutare” este format în română de la „a muta”, din latinescul „mutare”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -49,20 +49,20 @@
   "senses": [],
   "relatedWords": [
     {
-      "sourceText": "Parade",
-      "targetText": "paradă"
+      "sourceText": "umziehen",
+      "targetText": "a se muta"
     },
     {
-      "sourceText": "Prozession",
-      "targetText": "procesiune"
+      "sourceText": "Möbel",
+      "targetText": "mobilă"
     },
     {
       "sourceText": "Wohnung",
       "targetText": "locuință"
     },
     {
-      "sourceText": "ziehen",
-      "targetText": "a trage"
+      "sourceText": "Mieter",
+      "targetText": "chiriaș"
     }
   ],
   "antonyms": [
@@ -85,26 +85,22 @@
       "targetText": "Mutarea la noul birou a decurs fără probleme."
     },
     {
-      "sourceText": "Der Umzug zum Karneval war bunt und fröhlich.",
-      "targetText": "Procesiunea de carnaval a fost colorată și veselă."
+      "sourceText": "Der Umzug hat den ganzen Tag gedauert.",
+      "targetText": "Mutarea a durat toată ziua."
     },
     {
-      "sourceText": "Beim Umzug durch die Stadt jubelten viele Zuschauer.",
-      "targetText": "La paradă prin oraș mulți spectatori aplaudau."
+      "sourceText": "Beim Umzug haben uns viele Freunde geholfen.",
+      "targetText": "La mutare ne-au ajutat mulți prieteni."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort „Umzug“ enthält „ziehen“ – im Rumänischen hilft dir „mutare“ daran zu denken, dass du deinen Wohnort ‚veränderst‘."
+      "text": "Dazu gehört „a se muta“ (umziehen): „Mă mut la Berlin.“ (Ich ziehe nach Berlin.)"
     },
     {
       "lang": "de",
-      "text": "Das rumänische Wort „mutare“ klingt wie das deutsche Wort „mutig“ mit einem ‚a‘ am Ende – stell dir vor, du bist mutig genug, um eine neue Wohnung zu wechseln."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du machst eine bunte Parade („Umzug“ als Festumzug) und alle ‚mutieren‘ vor Freude – so merkst du dir die doppelte Bedeutung von „mutare“ als Umzug und Veränderung."
+      "text": "Ein Festumzug heißt nicht „mutare“, sondern „paradă“ oder „defilare“."
     },
     {
       "lang": "de",

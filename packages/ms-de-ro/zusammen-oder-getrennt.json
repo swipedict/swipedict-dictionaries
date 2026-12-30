@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "zusammen oder getrennt?",
-    "definition": "Frage, ob Wörter oder Ausdrücke in der deutschen Sprache als ein Wort (zusammen) oder als zwei getrennte Wörter (getrennt) geschrieben werden sollen.",
+    "definition": "Frage im Restaurant oder Café, ob eine Gruppe die Rechnung gemeinsam oder jeder für sich bezahlt.",
     "pronunciation": "/tsuˈzamən oːdɐ ɡəˈtʁɛnnt/",
     "etymology": {
       "explanation": {
@@ -33,12 +33,12 @@
   "target": {
     "lang": "ro",
     "headword": "împreună sau separat?",
-    "definition": "Întrebare dacă cuvintele sau expresiile în limba germană trebuie scrise împreună ca un singur cuvânt sau separat ca două cuvinte distincte.",
+    "definition": "Întrebare pusă la restaurant sau la cafenea: dacă nota se plătește împreună sau separat.",
     "pronunciation": "/ɨm.preˈu.nə saw se.paˈrat/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Adverb 'împreună' stammt vom lateinischen 'in' + 'prō' + 'unus' ab, was 'zusammen' oder 'vereint' bedeutet. 'Separat' kommt aus dem lateinischen 'separatus', Partizip von 'separare', was 'trennen' bedeutet.",
-        "targetText": "Adverbul românesc 'împreună' provine din latină, combinând 'in' + 'prō' + 'unus', însemnând 'împreună' sau 'unit'. 'Separat' provine din latinul 'separatus', participiul verbului 'separare', care înseamnă 'a separa'."
+        "sourceText": "„împreună“ ist lateinischer Herkunft, „separat“ kommt von „a separa“ (trennen).",
+        "targetText": "„Împreună” are origine latină, iar „separat” vine de la „a separa”."
       },
       "source": "Dicționare etimologice românești"
     }
@@ -50,12 +50,12 @@
       "targetText": "separat"
     },
     {
-      "sourceText": "Schreibweise",
-      "targetText": "ortografie"
+      "sourceText": "Rechnung",
+      "targetText": "notă de plată"
     },
     {
-      "sourceText": "Wort",
-      "targetText": "cuvânt"
+      "sourceText": "bezahlen",
+      "targetText": "a plăti"
     },
     {
       "sourceText": "zusammen",
@@ -65,26 +65,26 @@
   "antonyms": [],
   "examples": [
     {
-      "sourceText": "Schreibt man 'zusammen oder getrennt' als ein Wort oder als zwei Wörter?",
-      "targetText": "Se scrie 'împreună sau separat' ca un singur cuvânt sau ca două cuvinte?"
+      "sourceText": "Zahlen Sie zusammen oder getrennt?",
+      "targetText": "Plătiți împreună sau separat?"
     },
     {
-      "sourceText": "Manchmal ist es schwierig zu entscheiden, ob man Wörter zusammen oder getrennt schreibt.",
-      "targetText": "Uneori este dificil să decizi dacă să scrii cuvintele împreună sau separat."
+      "sourceText": "Der Kellner fragt: „Zusammen oder getrennt?“",
+      "targetText": "Chelnerul întreabă: „Împreună sau separat?”"
     },
     {
-      "sourceText": "In der deutschen Sprache gibt es viele Regeln für zusammen oder getrennt schreiben.",
-      "targetText": "În limba germană există multe reguli pentru a scrie împreună sau separat."
+      "sourceText": "Wir zahlen getrennt, bitte.",
+      "targetText": "Plătim separat, vă rog."
     },
     {
-      "sourceText": "Die Frage 'zusammen oder getrennt?' hilft beim richtigen Schreiben.",
-      "targetText": "Întrebarea 'împreună sau separat?' ajută la scrierea corectă."
+      "sourceText": "Heute zahlen wir alles zusammen.",
+      "targetText": "Astăzi plătim totul împreună."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische 'împreună' klingt wie 'impreună' – denk an 'impressum' und 'ună' (eins), also 'zusammen eins'."
+      "text": "„Împreună“ heißt „zusammen“. Beim Bezahlen hörst du: „Împreună sau separat?“"
     },
     {
       "lang": "de",
@@ -92,11 +92,7 @@
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, 'zusammen' bedeutet 'gemeinsam in einem Boot', während 'getrennt' wie zwei Boote nebeneinander sind – so merkst du dir die Bedeutung der Wörter."
-    },
-    {
-      "lang": "de",
-      "text": "Wenn du dir unsicher bist, ob man Wörter zusammen oder getrennt schreibt, kannst du dir vorstellen, ob die Wörter 'Hand in Hand' gehen (zusammen) oder 'jeder für sich' (getrennt)."
+      "text": "„Nota, vă rog!“ heißt „Die Rechnung, bitte!“ Danach kommt oft diese Frage."
     }
   ],
   "media": {

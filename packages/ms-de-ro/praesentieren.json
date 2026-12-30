@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a prezenta",
-    "definition": "a face o expunere sau a arăta ceva pentru a explica sau a derula",
+    "definition": "a expune sau a arăta ceva altora pentru a explica",
     "pronunciation": "/a pre.zenˈta/",
     "etymology": {
       "explanation": {
@@ -45,34 +45,7 @@
     },
     "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Weit verbreitet in akademischen und geschäftlichen Kontexten."
   },
-  "senses": [
-    {
-      "gloss": "Präsentation",
-      "explanation": {
-        "sourceText": "Bezieht sich auf die Aufführung oder Vorstellung.",
-        "targetText": "Se referă la expunerea sau prezentarea unui subiect."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Präsentation war sehr informativ.",
-          "targetText": "Prezentarea a fost foarte informativă."
-        }
-      ]
-    },
-    {
-      "gloss": "Vorführung",
-      "explanation": {
-        "sourceText": "Eine Möglichkeit, etwas zu demonstrieren.",
-        "targetText": "O metodă de a arăta sau demonstra ceva."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich mache eine Vorführung.",
-          "targetText": "Fac o demonstrație."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Publikum",
@@ -171,7 +144,7 @@
       "targetText": "Ideea este acum prezentată."
     },
     {
-      "sourceText": "Indem sie präsentierte, fasste sie Aufmerksamkeit.",
+      "sourceText": "Mit ihrer Präsentation gewann sie die Aufmerksamkeit.",
       "targetText": "Prezentând, a captat atenția."
     }
   ],
@@ -182,11 +155,11 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir: „präsentieren“ = „a prezenta“ – beide Wörter beginnen mit „pr“, was dir hilft, die Verbindung zu behalten."
+      "text": "„a prezenta“ heißt auch „jemanden vorstellen“: „Ți-l prezint pe fratele meu.“"
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du hältst eine Präsentation vor einem Publikum – du „präsentierst“ deine Ideen, also „a prezenta“ in Rumänisch."
+      "text": "Es wird ohne „-ez“ gebeugt: „eu prezint, tu prezinți, el prezintă, noi prezentăm“."
     }
   ],
   "media": {

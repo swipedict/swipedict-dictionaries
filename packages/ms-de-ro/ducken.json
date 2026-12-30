@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "El duckt sich vor dem Ball.",
-          "targetText": "El se apleacă de mingea."
+          "sourceText": "Er duckt sich vor dem Ball.",
+          "targetText": "El se apleacă să evite mingea."
         }
       ]
     },
@@ -63,11 +63,11 @@
       "gloss": "sich bücken",
       "explanation": {
         "sourceText": "Wie im Deutschen: die Körperhaltung senken.",
-        "targetText": "Ca în germană: a-și coborî postura corpului."
+        "targetText": "Ca în germană: a-și apleca corpul în jos."
       },
       "examples": [
         {
-          "sourceText": "Ich duckte mich unter dem Tisch.",
+          "sourceText": "Ich ducke mich unter dem Tisch.",
           "targetText": "Mă aplec sub masă."
         }
       ]
@@ -75,11 +75,11 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "Bücken",
+      "sourceText": "sich bücken",
       "targetText": "a se apleca"
     },
     {
-      "sourceText": "Geduckt",
+      "sourceText": "geduckt",
       "targetText": "aplecat"
     },
     {
@@ -87,8 +87,8 @@
       "targetText": "vedere"
     },
     {
-      "sourceText": "Verstecken",
-      "targetText": "ascunde"
+      "sourceText": "verstecken",
+      "targetText": "a ascunde"
     }
   ],
   "antonyms": [
@@ -99,24 +99,24 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich duckte mich unter dem Tisch.",
+      "sourceText": "Ich ducke mich unter dem Tisch.",
       "targetText": "Mă aplec sub masă."
     },
     {
-      "sourceText": "Duckst du schnell?",
+      "sourceText": "Duckst du dich schnell?",
       "targetText": "Te apleci repede?"
     },
     {
       "sourceText": "Er duckt sich vor dem Ball.",
-      "targetText": "El se apleacă de mingea."
+      "targetText": "El se apleacă să evite mingea."
     },
     {
-      "sourceText": "Wir ducksen uns gemeinsam.",
+      "sourceText": "Wir ducken uns gemeinsam.",
       "targetText": "Ne aplecăm împreună."
     },
     {
-      "sourceText": "Ducks ihr, wenn es regnet!",
-      "targetText": "Îndoiți-vă dacă plouă!"
+      "sourceText": "Duckt euch, wenn es regnet!",
+      "targetText": "Aplecați-vă dacă plouă!"
     },
     {
       "sourceText": "Sie ducken sich vor dem Lärm.",
@@ -124,7 +124,7 @@
     },
     {
       "sourceText": "Ich habe mich vor der Tür geduckt.",
-      "targetText": "M-am aplecat înaintea ușii."
+      "targetText": "M-am aplecat în fața ușii."
     },
     {
       "sourceText": "Ich werde mich ducken müssen.",
@@ -138,15 +138,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Ducken“ bedeutet sich bücken – verbinde es mit dem Bild einer Person, die sich versteckt, um nicht gesehen zu werden."
+      "text": "Formen: mă aplec, te apleci, se apleacă. „Apleacă-te!“ heißt „Duck dich!“"
     },
     {
       "lang": "de",
       "text": "Das „se“ zeigt die Reflexivität, ähnlich wie „sich“ im Deutschen – das hilft dir, die Form zu merken."
-    },
-    {
-      "lang": "de",
-      "text": "Übe die reflexive Form „a se apleca“, indem du dir vorstellst, wie du dich bewusst beugst, um unter einem Hindernis durchzugehen."
     }
   ],
   "media": {

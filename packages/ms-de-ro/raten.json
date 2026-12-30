@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "raten",
-    "definition": "einen Vorschlag machen oder jemandem etwas empfehlen",
+    "definition": "eine Lösung oder Antwort vermuten, ohne sie sicher zu wissen",
     "pronunciation": "/ˈʁaːtən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a ghici",
-    "definition": "a face o sugestie sau a recomanda cuiva ceva",
+    "definition": "a încerca să afli un răspuns fără să-l știi sigur",
     "pronunciation": "/a ɡiˈt͡ʃi/",
     "etymology": {
       "explanation": {
@@ -45,47 +45,7 @@
     },
     "additional": "Häufig im Kontext von Spielen oder Rätseln, wird oft verwendet, um eine Vermutung zu äußern."
   },
-  "senses": [
-    {
-      "gloss": "Ratschlag",
-      "explanation": {
-        "sourceText": "'Ghici' kann auch als Ratschlag angesehen werden.",
-        "targetText": "„Ghici“ poate fi folosit și ca un sfat."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich rate dir, nicht zu zögern.",
-          "targetText": "Îți ghicesc să nu eziți."
-        }
-      ]
-    },
-    {
-      "gloss": "Schnelligkeit",
-      "explanation": {
-        "sourceText": "Das Wort wird auch für schnelles Raten verwendet.",
-        "targetText": "Cuvântul este folosit și pentru a exprima ghicirea rapidă."
-      },
-      "examples": [
-        {
-          "sourceText": "Er rät schneller als ich.",
-          "targetText": "El ghicește mai repede decât mine."
-        }
-      ]
-    },
-    {
-      "gloss": "Vermutung",
-      "explanation": {
-        "sourceText": "'Ghici' wird auch im Sinne von 'Vermutung aufstellen' verwendet.",
-        "targetText": "„Ghici“ se folosește și pentru a face o presupunere."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich rate, dass es morgen regnet.",
-          "targetText": "Ghicesc că mâine va ploua."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Beratung",
@@ -100,7 +60,7 @@
       "targetText": "consiliu"
     },
     {
-      "sourceText": "Tip",
+      "sourceText": "Tipp",
       "targetText": "sfat"
     }
   ],
@@ -116,7 +76,7 @@
       "targetText": "Eu ghicesc răspunsul corect."
     },
     {
-      "sourceText": "Ratest du, was ich denke?",
+      "sourceText": "Rätst du, was ich denke?",
       "targetText": "Ghicești ce gândesc?"
     },
     {
@@ -124,8 +84,8 @@
       "targetText": "El ghicește soluția."
     },
     {
-      "sourceText": "Wir raten das Spiel zu gewinnen.",
-      "targetText": "Noi ghicim că vom câștiga jocul."
+      "sourceText": "Wir raten, wer das Spiel gewinnt.",
+      "targetText": "Noi ghicim cine câștigă jocul."
     },
     {
       "sourceText": "Ratet ihr die Zahlen?",
@@ -140,23 +100,23 @@
       "targetText": "Am ghicit soluția."
     },
     {
-      "sourceText": "Sie haben die Frage geraten.",
+      "sourceText": "Sie haben die Frage erraten.",
       "targetText": "Ei au ghicit întrebarea."
     },
     {
-      "sourceText": "Er riet immer freundlich.",
-      "targetText": "El ghicea întotdeauna amabil."
+      "sourceText": "Er riet immer richtig.",
+      "targetText": "El ghicea întotdeauna corect."
     },
     {
       "sourceText": "Ich hatte die Lösung schon geraten.",
-      "targetText": "Ghicesem deja soluția."
+      "targetText": "Ghicisem deja soluția."
     },
     {
       "sourceText": "Ich werde raten.",
       "targetText": "Voi ghici."
     },
     {
-      "sourceText": "Sie werden die Frage raten.",
+      "sourceText": "Sie werden die Frage erraten.",
       "targetText": "Ei o să ghicească întrebarea."
     },
     {
@@ -164,7 +124,7 @@
       "targetText": "Aș ghici dacă aș ști."
     },
     {
-      "sourceText": "Es ist wichtig, dass du ratest.",
+      "sourceText": "Es ist wichtig, dass du rätst.",
       "targetText": "Este important să ghicești."
     },
     {
@@ -172,15 +132,15 @@
       "targetText": "Ghicește răspunsul!"
     },
     {
-      "sourceText": "Rate die Fragen!",
+      "sourceText": "Erratet die Fragen!",
       "targetText": "Ghiciți întrebările!"
     },
     {
-      "sourceText": "Das geratene Wort ist schwierig.",
+      "sourceText": "Das erratene Wort ist schwierig.",
       "targetText": "Cuvântul ghicit este greu."
     },
     {
-      "sourceText": "Die Antwort ist geraten worden.",
+      "sourceText": "Die Antwort ist erraten worden.",
       "targetText": "Răspunsul a fost ghicit."
     },
     {
@@ -191,19 +151,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das Wort „ghici“ klingt wie ein überraschendes „Ghic!“ – so merkst du dir, dass es ums Raten geht."
+      "text": "„ghi“ spricht man mit hartem g, „ci“ wie „tschi“: ghi-TSCHI."
     },
     {
       "lang": "de",
-      "text": "Denke an Ratespiele, bei denen du „ghici“ sagst, wenn du etwas errätst."
-    },
-    {
-      "lang": "de",
-      "text": "Übe Sätze mit „ghici“, um die verschiedenen Zeiten und Kontexte zu verstehen."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „ghici“ mit dem deutschen „raten“ – beide Wörter haben ähnliche Bedeutungen."
+      "text": "„Ghici ce!“ heißt „Rate mal!“. Raten im Sinn von empfehlen heißt dagegen „a sfătui“."
     }
   ],
   "media": {

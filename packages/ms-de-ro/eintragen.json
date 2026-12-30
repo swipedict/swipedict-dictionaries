@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -47,19 +47,6 @@
   },
   "senses": [
     {
-      "gloss": "Daten eingeben",
-      "explanation": {
-        "sourceText": "Auch spezifisch für die Erfassung von Daten, z.B. in digitalen Formularen.",
-        "targetText": "Se referă și la introducerea datelor, de exemplu în formulare digitale."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich gebe die Daten ein.",
-          "targetText": "Eu introduc datele."
-        }
-      ]
-    },
-    {
       "gloss": "Eintrag in ein Buch",
       "explanation": {
         "sourceText": "Kann auch für das Eintragen in Buchhaltungs- oder Protokollbücher verwendet werden.",
@@ -67,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Sie trägt es ins Buch ein.",
-          "targetText": "Ea o înregistrează în carte."
+          "sourceText": "Sie trägt es ins Register ein.",
+          "targetText": "Ea îl înregistrează în registru."
         }
       ]
     }
@@ -116,7 +103,7 @@
     },
     {
       "sourceText": "Tragt ihr die Angaben ein?",
-      "targetText": "Înscrieți informațiile?"
+      "targetText": "Înregistrați informațiile?"
     },
     {
       "sourceText": "Sie tragen das Produkt in die Liste ein.",
@@ -128,10 +115,10 @@
     },
     {
       "sourceText": "Sie haben die Teilnehmer eingetragen.",
-      "targetText": "Au înregistrat participanții."
+      "targetText": "I-au înregistrat pe participanți."
     },
     {
-      "sourceText": "Er trug die Daten immer zuverlässig ein.",
+      "sourceText": "Er trug die Daten immer problemlos ein.",
       "targetText": "El înregistra mereu datele cu ușurință."
     },
     {
@@ -140,11 +127,11 @@
     },
     {
       "sourceText": "Ich werde die neuen Kunden eintragen.",
-      "targetText": "Voi înregistra noii clienți."
+      "targetText": "Îi voi înregistra pe noii clienți."
     },
     {
       "sourceText": "Sie werden die Terminliste später eintragen.",
-      "targetText": "Ei o să înregistreze lista de termeni mai târziu."
+      "targetText": "Ei o să înregistreze lista de programări mai târziu."
     },
     {
       "sourceText": "Ich würde die Daten eintragen, wenn es möglich wäre.",
@@ -172,13 +159,13 @@
     },
     {
       "sourceText": "Indem ich die Adressen eintrage, helfe ich den anderen.",
-      "targetText": "Înscriind adresele, îi ajut pe ceilalți."
+      "targetText": "Înregistrând adresele, îi ajut pe ceilalți."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Eintragen“ und „a înregistra“ sind Kognaten, besonders in administrativen Kontexten – denk an das offizielle Festhalten von Daten."
+      "text": "„a se înregistra“ heißt „sich eintragen, sich registrieren“: „Mă înregistrez online.“"
     },
     {
       "lang": "de",
@@ -186,15 +173,7 @@
     },
     {
       "lang": "de",
-      "text": "Eine Eselsbrücke: Denk an „eintragen“ als das „Ein-Schreiben“ von Daten, und „înregistra“ als das „in die Aufzeichnung schreiben“."
-    },
-    {
-      "lang": "de",
-      "text": "Merke dir den Unterschied zwischen „înregistrare“ (Nomen) und „a înregistra“ (Verb) – sie sind eng verbunden."
-    },
-    {
-      "lang": "de",
-      "text": "Übe die Zeitformen: „Eu înregistrez“ (ich trage ein), „Eu am înregistrat“ (ich habe eingetragen), „Eu voi înregistra“ (ich werde eintragen)."
+      "text": "„înregistrare“ heißt „Eintrag, Registrierung“, aber auch „Aufnahme“ (Ton oder Video)."
     }
   ],
   "media": {

@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,21 +45,7 @@
     },
     "additional": "Regelmäßiges reflexives Verb. Oft in alltäglichen Kontexten verwendet, um Eile oder Dringlichkeit auszudrücken."
   },
-  "senses": [
-    {
-      "gloss": "sich beeilen",
-      "explanation": {
-        "sourceText": "'A se grăbi' wird verwendet, um ein Gefühl der Dringlichkeit auszudrücken.",
-        "targetText": "'A se grăbi' exprimă o stare de urgență sau grabă."
-      },
-      "examples": [
-        {
-          "sourceText": "Wir müssen uns beeilen.",
-          "targetText": "Trebuie să ne grăbim."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Eile",
@@ -71,7 +57,7 @@
     },
     {
       "sourceText": "Hast",
-      "targetText": "viteză"
+      "targetText": "pripă"
     },
     {
       "sourceText": "schnell",
@@ -130,8 +116,8 @@
       "targetText": "Grăbește-te!"
     },
     {
-      "sourceText": "Die sich beeilenden Personen waren nervös.",
-      "targetText": "Persoanele care se grăbesc erau nervoase."
+      "sourceText": "Die Leute, die sich beeilten, waren nervös.",
+      "targetText": "Persoanele care se grăbeau erau nervoase."
     }
   ],
   "learningTips": [

@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "streiten",
-    "definition": "eine Meinungsverschiedenheit haben oder sich schlagen",
+    "definition": "eine Meinungsverschiedenheit haben und heftig darüber reden",
     "pronunciation": "/ˈʃtʁaɪ̯tən/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a se certa",
-    "definition": "a avea o dispută sau a se combate",
+    "definition": "a avea o neînțelegere și a discuta aprins despre ea",
     "pronunciation": "/a se t͡ʃerˈta/",
     "etymology": {
       "explanation": {
@@ -45,34 +45,7 @@
     },
     "additional": "Ein reflexives Verb, das oft in emotionalen Kontexten verwendet wird, insbesondere bei Konflikten."
   },
-  "senses": [
-    {
-      "gloss": "Streit",
-      "explanation": {
-        "sourceText": "Im Deutschen wird 'Streit' auch direkt als Konflikt oder Auseinandersetzung angesehen.",
-        "targetText": "'Streit' se referă la un conflict sau o dispută între persoane."
-      },
-      "examples": [
-        {
-          "sourceText": "Es gab einen Streit zwischen den Nachbarn.",
-          "targetText": "A fost un conflict între vecini."
-        }
-      ]
-    },
-    {
-      "gloss": "Zank",
-      "explanation": {
-        "sourceText": "Im Deutschen kann 'Zank' eine informelle Art des Streits beschreiben.",
-        "targetText": "'Zank' descrie o ceartă mai puțin formală sau o dispută minoră."
-      },
-      "examples": [
-        {
-          "sourceText": "Sie haben einen Zank über das Wetter.",
-          "targetText": "Ei au avut o ceartă despre vreme."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Diskussion",
@@ -142,15 +115,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das reflexive „a se certa“ erinnert an „sich streiten“ – beide beschreiben Konflikte zwischen Menschen."
+      "text": "„a se certa“ ist reflexiv wie „sich streiten“: mă cert, te cerți, se ceartă, ne certăm."
     },
     {
       "lang": "de",
-      "text": "Merke dir den Satz „Ich streite nicht gerne“ und übersetze ihn als „Nu mă cert cu plăcere“ – so verknüpfst du die Wörter."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, wie zwei Personen sich streiten (streiten) und dabei „a se certa“ sagen – das hilft, die Bedeutung zu verankern."
+      "text": "„cu“ nennt den Gegner, „pe“ den Anlass: mă cert cu el pe bani. Der Streit heißt „ceartă“."
     }
   ],
   "media": {

@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-ausschneiden",
-  "parent": "ms-ro-a-taia-db3a5aea@744e2c59886aae76956d75865eeb8bee",
+  "parent": "ms-ro-a-decupa-9b04c299@e306738e8c89d5ac417119f563cc078b",
   "part_of_speech": "verb",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:french",
     "topic:actions-verbs",
     "register:neutral",
     "property:action"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "ausschneiden",
-    "definition": "etwas mit einer Schere oder einem Messer abtrennen oder herausnehmen",
+    "definition": "etwas mit einer Schere oder einem Messer entlang einer Linie heraustrennen",
     "pronunciation": "/ˈaʊsˌʃaɪ̯dən/",
     "etymology": {
       "explanation": {
@@ -33,46 +33,19 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "a tăia",
-    "definition": "a separa sau a îndepărta ceva cu o foarfecă sau un cuțit",
-    "pronunciation": "/a təˈja/",
+    "headword": "a decupa",
+    "definition": "a tăia ceva urmând un contur, cu foarfeca sau cu un cuțit",
+    "pronunciation": "/a de.kuˈpa/",
     "etymology": {
       "explanation": {
-        "sourceText": "„a tăia“ kommt vom vulgärlateinischen „taliare“ (schneiden).",
-        "targetText": "„A tăia” provine din latinescul popular „taliare” (a tăia)."
+        "sourceText": "„a decupa“ kommt vom französischen „découper“ (ausschneiden, zerschneiden).",
+        "targetText": "„A decupa” provine din franțuzescul „découper”."
       },
-      "source": "AI, Wiktionary, Etymological Dictionaries"
+      "source": "DEX (dexonline.ro)"
     },
-    "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Oft in künstlerischen und handwerklichen Kontexten verwendet."
+    "additional": "Verb der 1. Konjugation (-a) mit „-ez“: „decupez, decupezi, decupează“."
   },
-  "senses": [
-    {
-      "gloss": "Ausschneiden (in der Kunst)",
-      "explanation": {
-        "sourceText": "Bezieht sich auf das Ausschneiden von Formen oder Bildern.",
-        "targetText": "Se referă la decuparea formelor sau imaginilor."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich schneide ein Bild aus.",
-          "targetText": "Eu tai o imagine."
-        }
-      ]
-    },
-    {
-      "gloss": "Das Gemüse ausschneiden",
-      "explanation": {
-        "sourceText": "Verwendet in der Küche für das Schneiden von Gemüse.",
-        "targetText": "Se folosește în bucătărie pentru tăierea legumelor."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich schneide das Gemüse.",
-          "targetText": "Eu tai legumele."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Bastelmaterial",
@@ -91,70 +64,57 @@
       "targetText": "foarfecă"
     }
   ],
-  "antonyms": [
-    {
-      "sourceText": "einschneiden",
-      "targetText": "a tăia în interior"
-    }
-  ],
+  "antonyms": [],
   "examples": [
     {
-      "sourceText": "Ich schneide das Papier aus.",
-      "targetText": "Eu tai hârtia."
+      "sourceText": "Ich schneide ein Bild aus der Zeitung aus.",
+      "targetText": "Decupez o poză din ziar."
     },
     {
       "sourceText": "Schneidest du die Bilder aus?",
-      "targetText": "Tai imaginile?"
+      "targetText": "Decupezi imaginile?"
     },
     {
-      "sourceText": "Sie schneidet die Blumen aus.",
-      "targetText": "Ea taie florile."
+      "sourceText": "Sie schneidet Blumen aus buntem Papier aus.",
+      "targetText": "Ea decupează flori din hârtie colorată."
     },
     {
       "sourceText": "Wir schneiden die Form aus.",
-      "targetText": "Noi tăiem forma."
+      "targetText": "Decupăm forma."
     },
     {
       "sourceText": "Schneidet ihr die Teile aus?",
-      "targetText": "Tăiați piesele?"
+      "targetText": "Decupați piesele?"
     },
     {
-      "sourceText": "Sie (Pl.) schneiden die Karten aus.",
-      "targetText": "Ei taie cărțile."
+      "sourceText": "Die Kinder schneiden Sterne aus.",
+      "targetText": "Copiii decupează stele."
     },
     {
-      "sourceText": "Ich habe die Pause ausgeschnitten.",
-      "targetText": "Am tăiat pauza."
+      "sourceText": "Ich habe den Artikel ausgeschnitten.",
+      "targetText": "Am decupat articolul."
     },
     {
-      "sourceText": "Er schnitt das Bild aus.",
-      "targetText": "El a tăiat imaginea."
+      "sourceText": "Ich werde den Gutschein ausschneiden.",
+      "targetText": "Voi decupa cuponul."
     },
     {
-      "sourceText": "Ich werde das Gemüse ausschneiden.",
-      "targetText": "Voi tăia legumele."
-    },
-    {
-      "sourceText": "Ich würde das Papier ausschneiden.",
-      "targetText": "Aș tăia hârtia."
-    },
-    {
-      "sourceText": "Schneide das Stück aus!",
-      "targetText": "Taie bucata!"
+      "sourceText": "Schneide den Kreis aus!",
+      "targetText": "Decupează cercul!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„A tăia“ klingt wie „ta.“ – stelle dir vor, wie du ein Stück mit einem „ta-ta“ schneidest."
+      "text": "Formen mit „-ez“: „eu decupez, tu decupezi, el decupează“."
     },
     {
       "lang": "de",
-      "text": "Denke daran, dass „a tăia“ in der Küche und Kunst oft gebraucht wird – so bleibt das Wort lebendig im Kopf."
+      "text": "„a tăia“ heißt einfach „schneiden“. „a decupa“ sagt man, wenn man an einer Linie entlang etwas herausschneidet."
     },
     {
       "lang": "de",
-      "text": "Die Form „tai“ (ich schneide) beginnt mit „t“ wie das deutsche „trennen“ – das hilft beim Merken."
+      "text": "Dasselbe Wort steckt im deutschen „Decoupage“, dem Basteln mit ausgeschnittenen Bildern."
     }
   ],
   "media": {

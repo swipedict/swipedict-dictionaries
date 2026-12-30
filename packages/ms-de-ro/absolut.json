@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -35,7 +35,7 @@
     "lang": "ro",
     "headword": "absolut",
     "genus": "masculine",
-    "definition": "complet sau absolut, fără restricții",
+    "definition": "complet, total, fără restricții",
     "pronunciation": "/absoˈlut/",
     "etymology": {
       "explanation": {
@@ -48,10 +48,10 @@
   },
   "senses": [
     {
-      "gloss": "absolut",
+      "gloss": "völlig, ganz und gar",
       "explanation": {
-        "sourceText": "Das Wort ‚absolut‘ meint eine uneingeschränkte Ganzheit.",
-        "targetText": "Cuvântul „absolut“ înseamnă o totalitate fără restricții."
+        "sourceText": "Verstärkt eine Aussage.",
+        "targetText": "Întărește o afirmație."
       },
       "examples": [
         {
@@ -61,10 +61,10 @@
       ]
     },
     {
-      "gloss": "absolut",
+      "gloss": "unbedingt",
       "explanation": {
-        "sourceText": "In einer emotionalen Diskussion verwendet, um unumstößliche Überzeugung auszudrücken.",
-        "targetText": "Folosit pentru a exprima o convingere fermă într-o discuție emoțională."
+        "sourceText": "Etwas muss ohne Ausnahme geschehen.",
+        "targetText": "Ceva trebuie neapărat să se întâmple."
       },
       "examples": [
         {
@@ -76,19 +76,19 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "cert",
+      "sourceText": "sicher",
       "targetText": "cert"
     },
     {
-      "sourceText": "de plin",
-      "targetText": "de plin"
+      "sourceText": "völlig",
+      "targetText": "pe deplin"
     },
     {
       "sourceText": "total",
       "targetText": "total"
     },
     {
-      "sourceText": "totalitate",
+      "sourceText": "Gesamtheit",
       "targetText": "totalitate"
     }
   ],
@@ -131,15 +131,11 @@
     },
     {
       "lang": "de",
-      "text": "Das Wort „absolut“ ist im Deutschen und Rumänischen gleich – denk an etwas, das komplett und uneingeschränkt ist."
+      "text": "Mit „nu“ heißt es „überhaupt nicht“: „Nu am absolut nicio idee“ (Ich habe absolut keine Ahnung)."
     },
     {
       "lang": "de",
-      "text": "Merke dir „absolut“ wie eine absolute Wahrheit – etwas, das niemals zweifelhaft ist."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „absolut“ mit dem Bild eines absoluten Gewinners – der Beste ohne Zweifel!"
+      "text": "Betont wird die letzte Silbe: „absoLUT“, das u wie in „gut“."
     }
   ],
   "media": {

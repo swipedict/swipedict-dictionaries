@@ -1,10 +1,10 @@
 {
   "id": "ms-de-ro-da-konjunktion",
-  "parent": "ms-ro-ca-96007b21@43448b7b74dfadd1cf03a19fb53ca54d",
+  "parent": "ms-ro-fiindca-f3be7ac5@f81452cce7760531d942f91cadd4892c",
   "part_of_speech": "conjunction",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:concepts-abstract",
     "register:neutral",
     "property:abstract"
@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "da",
-    "definition": "Eine Konjunktion, die einen Grund oder eine Ursache angibt, ähnlich wie 'weil' oder 'da ja'.",
+    "definition": "Eine Konjunktion, die einen Grund oder eine Ursache angibt, ähnlich wie „weil“.",
     "pronunciation": "/da/",
     "etymology": {
       "explanation": {
@@ -32,15 +32,15 @@
   },
   "target": {
     "lang": "ro",
-    "headword": "că",
-    "definition": "conjuncție care introduce o cauză: pentru că",
-    "pronunciation": "/kə/",
+    "headword": "fiindcă",
+    "definition": "conjuncție care introduce o cauză: pentru că, deoarece",
+    "pronunciation": "/fiˈind.kə/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „că“ stammt vom lateinischen Demonstrativpronomen 'ecce' ab, das sich zu einer Konjunktion entwickelte.",
-        "targetText": "Cuvântul românesc „că” derivă din pronumele demonstrativ latin 'ecce', care a evoluat într-o conjuncție."
+        "sourceText": "„fiindcă“ ist im Rumänischen aus „fiind“ (seiend) und „că“ (dass) gebildet.",
+        "targetText": "„Fiindcă” este format în română din „fiind” și „că”."
       },
-      "source": "Etymological Dictionaries, Linguistic Analysis"
+      "source": "DEX (dexonline.ro)"
     }
   },
   "senses": [],
@@ -66,37 +66,37 @@
   "examples": [
     {
       "sourceText": "Da es regnet, bleiben wir zu Hause.",
-      "targetText": "Că plouă, stăm acasă."
+      "targetText": "Fiindcă plouă, stăm acasă."
     },
     {
       "sourceText": "Ich kann nicht kommen, da ich krank bin.",
-      "targetText": "Nu pot veni, că sunt bolnav."
+      "targetText": "Nu pot veni, fiindcă sunt bolnav."
     },
     {
       "sourceText": "Da er müde war, ging er früh ins Bett.",
-      "targetText": "Că era obosit, s-a culcat devreme."
+      "targetText": "Fiindcă era obosit, s-a culcat devreme."
     },
     {
       "sourceText": "Da du gefragt hast, antworte ich dir.",
-      "targetText": "Că ai întrebat, îți răspund."
+      "targetText": "Fiindcă ai întrebat, îți răspund."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche „da“ und das rumänische „că“ sind beide kleine Wörter, die große Verbindungen zwischen Sätzen schaffen."
+      "text": "„fiindcă“ kann am Satzanfang stehen oder nach dem Hauptsatz, genau wie „da“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische „că“ klingt kurz und einfach – denk daran, dass es oft Gründe oder Ursachen einleitet, genau wie das deutsche „da“."
+      "text": "Es besteht aus „fiind“ (seiend, von „a fi“) und „că“ (dass)."
     },
     {
       "lang": "de",
-      "text": "Merke dir: „că“ ist die häufigste rumänische Konjunktion für Gründe, ähnlich wie „weil“ oder „da“ im Deutschen."
+      "text": "Dasselbe bedeuten „pentru că“ (weil) und das förmlichere „deoarece“."
     },
     {
       "lang": "de",
-      "text": "Stell dir vor, du sagst 'Käse' und denkst dabei an 'că' – so merkst du dir die rumänische Konjunktion leichter."
+      "text": "Umgangssprachlich reicht nach dem Hauptsatz auch „că“: „Nu vin, că sunt bolnav.“"
     }
   ],
   "media": {

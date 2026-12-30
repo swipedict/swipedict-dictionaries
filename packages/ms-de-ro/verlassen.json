@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,15 +54,15 @@
       },
       "examples": [
         {
-          "sourceText": "Ich nehme von meinen Freunden Abschied.",
-          "targetText": "Îmi iau rămas bun de la prietenii mei."
+          "sourceText": "Ich verlasse meine Freunde.",
+          "targetText": "Îmi părăsesc prietenii."
         }
       ]
     },
     {
-      "gloss": "verlassen / ablegen",
+      "gloss": "verlassen / aufgeben",
       "explanation": {
-        "sourceText": "Kann auch das Ablegen von etwas bedeuten.",
+        "sourceText": "Kann auch bedeuten, etwas aufzugeben.",
         "targetText": "Poate însemna și a renunța la ceva."
       },
       "examples": [
@@ -127,7 +127,7 @@
       "targetText": "Am părăsit casa."
     },
     {
-      "sourceText": "Sie haben den Job verlassen.",
+      "sourceText": "Sie haben die Stelle aufgegeben.",
       "targetText": "Ei au părăsit slujba."
     },
     {
@@ -147,8 +147,8 @@
       "targetText": "Ea o să părăsească întâlnirea."
     },
     {
-      "sourceText": "Ich würde das Angebot verlassen, wenn ich könnte.",
-      "targetText": "Aș părăsi oferta dacă aș putea."
+      "sourceText": "Ich würde die Firma verlassen, wenn ich könnte.",
+      "targetText": "Aș părăsi firma dacă aș putea."
     },
     {
       "sourceText": "Es ist notwendig, dass du das Treffen verlässt.",
@@ -171,14 +171,14 @@
       "targetText": "Camera este părăsită."
     },
     {
-      "sourceText": "Indem sie das Büro verließen, schlossen sie die Türen.",
+      "sourceText": "Als sie das Büro verließen, schlossen sie die Türen.",
       "targetText": "Părăsind biroul, au închis ușile."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Verlassen“ und „a părăsi“ sind Kognaten – beide bedeuten „etwas zurücklassen“ und sind leicht zu merken."
+      "text": "„Părăsit“ beschreibt auch Orte: „o casă părăsită“ ist ein verlassenes Haus."
     },
     {
       "lang": "de",
@@ -187,10 +187,6 @@
     {
       "lang": "de",
       "text": "Merke dir die Endung „-i“ bei „a părăsi“ – z.B. „părăsesc“ (ich verlasse), das hilft bei der Konjugation."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du lässt einen Ort oder eine Person hinter dir – so merkst du dir die Bedeutung von „a părăsi“."
     }
   ],
   "media": {

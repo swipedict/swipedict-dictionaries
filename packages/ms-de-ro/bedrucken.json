@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -46,23 +46,6 @@
     "additional": "Regelmäßiges Verb der 1. Konjugation (-a). Häufig im Kontext von Drucktechniken in der Industrie oder Kunst verwendet."
   },
   "senses": [
-    {
-      "gloss": "Drucken / Bedrucken",
-      "explanation": {
-        "sourceText": "Wie im Deutschen: für das Bedrucken von Unterlagen.",
-        "targetText": "Ca în germană: pentru imprimarea documentelor."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich bedrucke das Papier.",
-          "targetText": "Eu imprim hârtia."
-        },
-        {
-          "sourceText": "Der Drucker bedruckt das Etikett.",
-          "targetText": "Imprimanta imprimă eticheta."
-        }
-      ]
-    },
     {
       "gloss": "Textildruck",
       "explanation": {
@@ -108,7 +91,7 @@
     },
     {
       "sourceText": "Bedruckst du die T-Shirts?",
-      "targetText": "Imprimați tricourile?"
+      "targetText": "Imprimi tricourile?"
     },
     {
       "sourceText": "Der Drucker bedruckt das Etikett.",
@@ -124,7 +107,7 @@
     },
     {
       "sourceText": "Sie bedrucken die Karten.",
-      "targetText": "Ei imprimă cărțile."
+      "targetText": "Ei imprimă felicitările."
     },
     {
       "sourceText": "Ich habe das Etikett bedruckt.",
@@ -158,7 +141,7 @@
     },
     {
       "lang": "de",
-      "text": "Merke dir die Konjugation: -ez, -ezi, -ează, -ăm, -ați, -ează – so konjugierst du „a imprima“ richtig."
+      "text": "Ohne -ez: „eu imprim“, „tu imprimi“, „el imprimă“. „O imprimantă“ ist ein Drucker."
     }
   ],
   "media": {

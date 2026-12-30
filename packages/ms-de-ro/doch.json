@@ -4,7 +4,7 @@
   "part_of_speech": "adverb",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:concepts-abstract",
     "register:neutral",
     "property:quality"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -38,28 +38,13 @@
     "pronunciation": "/ˈto.tu.ʃi/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische „totuși“ setzt sich aus „tot“ (ganz, vollständig) und dem Suffix „-uși“ zusammen und wird verwendet, um einen Gegensatz oder Widerspruch auszudrücken.",
-        "targetText": "Cuvântul românesc „totuși“ provine din „tot“ („tot“) și sufixul „-uși“, exprimând opoziție sau contradicție."
+        "sourceText": "„totuși“ ist im Rumänischen aus „tot“ (alles) und „și“ (auch) gebildet.",
+        "targetText": "„Totuși” este format în română din „tot” și „și”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
-    },
-    "additional": "„Totuși“ kann auch in Fragen verwendet werden, um das Gegenteil auszudrücken."
-  },
-  "senses": [
-    {
-      "gloss": "doch",
-      "explanation": {
-        "sourceText": "In der Umgangssprache kann 'doch' auch leicht zustimmend verwendet werden.",
-        "targetText": "În limbajul colocvial, „doch“ poate exprima și o ușoară aprobare."
-      },
-      "examples": [
-        {
-          "sourceText": "Komm doch mit!",
-          "targetText": "Vino, totuși!"
-        }
-      ]
     }
-  ],
+  },
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "aber",
@@ -86,11 +71,11 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich mag kein Schokolade, doch ich esse sie trotzdem.",
+      "sourceText": "Ich mag keine Pralinen, doch ich esse sie trotzdem.",
       "targetText": "Nu-mi plac ciocolatele, totuși le mănânc."
     },
     {
-      "sourceText": "Das Wetter ist schlecht, doch wir gehen draußen.",
+      "sourceText": "Das Wetter ist schlecht, doch wir gehen raus.",
       "targetText": "Vremea este rea, totuși ieșim afară."
     },
     {
@@ -113,19 +98,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Eine Eselsbrücke: „Doch, ich will’s versuchen!“ – so verknüpfst du die Wörter spielerisch."
+      "text": "„totuși“ bedeutet „trotzdem, dennoch“: „Plouă, totuși ieșim.“"
     },
     {
       "lang": "de",
-      "text": "Merke dir: „doch“ ist wie ein „aber“, während „totuși“ eher „trotzdem“ in lockerer Sprache bedeutet."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir „totuși“ als das Wort in einem Widerspruchsspiel vor, bei dem du immer das Gegenteil beweist."
-    },
-    {
-      "lang": "de",
-      "text": "Verbinde „doch“ mit einer negativen Aussage und stelle dir vor, wie du mit „totuși“ widersprichst – so merkst du dir die Bedeutung."
+      "text": "Als Antwort auf eine Verneinung heißt „Doch!“ auf Rumänisch „Ba da!“, nicht „totuși“."
     }
   ],
   "media": {

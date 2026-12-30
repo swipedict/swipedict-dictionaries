@@ -14,13 +14,13 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
     "lang": "de",
     "headword": "absetzen",
-    "definition": "etwas abnehmen oder entfernen",
+    "definition": "jemanden an einem Ort aussteigen lassen oder etwas Getragenes abstellen",
     "pronunciation": "/ˈapˌzɛt͡sn̩/",
     "etymology": {
       "explanation": {
@@ -34,7 +34,7 @@
   "target": {
     "lang": "ro",
     "headword": "a lăsa",
-    "definition": "a lua deoparte sau a îndepărta ceva",
+    "definition": "a lăsa pe cineva într-un loc sau a pune jos un obiect",
     "pronunciation": "/a ləˈsa/",
     "etymology": {
       "explanation": {
@@ -47,15 +47,15 @@
   },
   "senses": [
     {
-      "gloss": "absetzen (entfernen)",
+      "gloss": "absetzen (abstellen)",
       "explanation": {
-        "sourceText": "Bezieht sich auf das Wegnehmen von etwas.",
-        "targetText": "Se referă la îndepărtarea a ceva."
+        "sourceText": "Etwas, das man trägt, hinstellen.",
+        "targetText": "A pune jos ceva ce duci în mână."
       },
       "examples": [
         {
-          "sourceText": "Setze das Buch ab!",
-          "targetText": "Lasă cartea!"
+          "sourceText": "Setz die Tasche ab!",
+          "targetText": "Lasă geanta!"
         }
       ]
     },
@@ -75,20 +75,20 @@
   ],
   "relatedWords": [
     {
-      "sourceText": "Abheben",
+      "sourceText": "abheben",
       "targetText": "a ridica"
     },
     {
-      "sourceText": "Entfernen",
+      "sourceText": "entfernen",
       "targetText": "a elimina"
     },
     {
-      "sourceText": "Legen",
+      "sourceText": "legen",
       "targetText": "a pune"
     },
     {
-      "sourceText": "Sitzen",
-      "targetText": "așeza"
+      "sourceText": "sitzen",
+      "targetText": "a sta jos"
     }
   ],
   "antonyms": [
@@ -119,7 +119,7 @@
       "targetText": "Lăsați voi copiii?"
     },
     {
-      "sourceText": "Sie (Pl.) setzen die Einkäufe ab.",
+      "sourceText": "Sie setzen die Einkäufe ab.",
       "targetText": "Ei lasă cumpărăturile."
     },
     {
@@ -128,25 +128,25 @@
     },
     {
       "sourceText": "Er setzte uns vor dem Hotel ab.",
-      "targetText": "El ne lăsa în fața hotelului."
+      "targetText": "El ne-a lăsat în fața hotelului."
     },
     {
       "sourceText": "Ich werde sie vor dem Haus absetzen.",
-      "targetText": "Voi lăsa înainte de casă."
+      "targetText": "O voi lăsa în fața casei."
     },
     {
-      "sourceText": "Setze das Buch ab!",
-      "targetText": "Lasă cartea!"
+      "sourceText": "Setz die Tasche ab!",
+      "targetText": "Lasă geanta!"
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Übe Sätze wie „Eu las ceva“ (Ich lasse etwas) – so verstehst du die Bedeutung von „a lăsa“ besser."
+      "text": "„A lăsa“ heißt vor allem „lassen“: „Lasă-mă în pace!“ bedeutet „Lass mich in Ruhe!“"
     },
     {
       "lang": "de",
-      "text": "Verwechsle nicht „absetzen“ mit „setzen“ – „absetzen“ heißt etwas zurücklassen, „setzen“ heißt etwas an einen Platz bringen."
+      "text": "Formen: „eu las, tu lași, el lasă“. „L-am lăsat la gară“ heißt „Ich habe ihn am Bahnhof abgesetzt“."
     }
   ],
   "media": {

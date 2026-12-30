@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -68,7 +68,7 @@
   "examples": [
     {
       "sourceText": "Im Notfall wähle den Notruf 112.",
-      "targetText": "În caz de urgență, sună la apelul de urgență 112."
+      "targetText": "În caz de urgență, fă un apel de urgență la 112."
     },
     {
       "sourceText": "Der Notruf wurde sofort abgesetzt.",
@@ -76,7 +76,7 @@
     },
     {
       "sourceText": "Sie rief den Notruf an, weil sie Hilfe brauchte.",
-      "targetText": "Ea a sunat la apelul de urgență pentru că avea nevoie de ajutor."
+      "targetText": "Ea a făcut un apel de urgență pentru că avea nevoie de ajutor."
     },
     {
       "sourceText": "Der Notruf ist für lebensbedrohliche Situationen gedacht.",
@@ -86,19 +86,15 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "„Urgență“ erinnert an das deutsche Wort „Urgent“, das ebenfalls 'dringend' bedeutet. So kannst du dir die Bedeutung leicht merken."
+      "text": "„Apel“ ist sächlich: „un apel de urgență“, „două apeluri de urgență“."
     },
     {
       "lang": "de",
-      "text": "Das rumänische Wort „apel“ klingt wie das englische „appeal“ – beide bedeuten 'Anruf' oder 'Appell'. So kannst du dir „apel de urgență“ als dringenden Anruf merken."
+      "text": "Die Notrufnummer heißt „numărul de urgență“: „Sună la 112!“"
     },
     {
       "lang": "de",
       "text": "Die Zahl 112 ist in ganz Europa der Notruf – verbinde „apel de urgență“ mit dieser wichtigen Nummer, um den Begriff schnell zu verinnerlichen."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du machst einen „Apell“ (ähnlich wie im Deutschen) an die Rettungskräfte – das hilft dir, „apel“ mit einem Hilferuf zu verbinden."
     }
   ],
   "media": {

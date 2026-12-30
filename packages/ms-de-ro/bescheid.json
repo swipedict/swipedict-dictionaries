@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:people-society",
     "register:neutral",
     "property:concrete"
@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -39,8 +39,8 @@
     "pronunciation": "/ɨnʃtʲinˈt͡sare/",
     "etymology": {
       "explanation": {
-        "sourceText": "Das rumänische Wort „înștiințare“ stammt vom Verb 'a înștiința' ab, das aus dem lateinischen 'instinctare' (anregen, ermahnen) über slawische Vermittlung entlehnt wurde.",
-        "targetText": "Cuvântul românesc „înștiințare” derivă din verbul 'a înștiința', împrumutat prin intermediul slavonului din latinescul 'instinctare' (a îndemna, a avertiza)."
+        "sourceText": "„înștiințare“ ist von „a înștiința“ gebildet, aus „în“ und „știință“ (Wissen).",
+        "targetText": "„Înștiințare” este format de la „a înștiința”, din „în” și „știință”."
       },
       "source": "Etymological Dictionaries, Linguistic Analysis"
     }
@@ -73,7 +73,7 @@
   "examples": [
     {
       "sourceText": "Ich gebe dir Bescheid, wenn ich mehr weiß.",
-      "targetText": "Îți dau înștiințare când știu mai multe."
+      "targetText": "Te voi înștiința când știu mai multe."
     },
     {
       "sourceText": "Wir haben noch keinen Bescheid erhalten.",
@@ -85,25 +85,21 @@
     },
     {
       "sourceText": "Bitte gib mir Bescheid, ob du kommst.",
-      "targetText": "Te rog să-mi dai înștiințare dacă vii."
+      "targetText": "Te rog să mă înștiințezi dacă vii."
     }
   ],
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das deutsche Wort endet auf '-cheid', was an 'Entscheidung' erinnert – oft ist ein Bescheid eine Entscheidung oder Mitteilung."
+      "text": "Darin steckt „a ști“ (wissen): „a înștiința“ heißt jemanden wissen lassen."
     },
     {
       "lang": "de",
-      "text": "Das rumänische 'înștiințare' hat die Vorsilbe 'în-' wie 'in', was an das Hereinbringen von Information erinnert."
+      "text": "Für „Sag mir Bescheid“ sagt man im Alltag „Anunță-mă“. „Înștiințare“ klingt amtlich."
     },
     {
       "lang": "de",
-      "text": "Das Wort 'Bescheid' klingt wie 'Bescheid wissen' – also informiert sein, was auch die Bedeutung von 'înștiințare' ist."
-    },
-    {
-      "lang": "de",
-      "text": "Stell dir vor, du bekommst eine 'Bescheid'-Nachricht, die dich 'in' etwas 'sticht' – also informiert."
+      "text": "Weiblich: „o înștiințare“, „înștiințarea“, Mehrzahl „înștiințări“."
     }
   ],
   "media": {

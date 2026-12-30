@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Wir testen unsere Hypothese mit einem Experiment.",
-          "targetText": "Testăm ipoteza noastră cu un experiment."
+          "sourceText": "Wir experimentieren, um unsere Hypothese zu testen.",
+          "targetText": "Experimentăm ca să testăm ipoteza."
         }
       ]
     },
@@ -67,7 +67,7 @@
       },
       "examples": [
         {
-          "sourceText": "Ich habe ein neues Rezept experimentiert.",
+          "sourceText": "Ich habe mit einem neuen Rezept experimentiert.",
           "targetText": "Am experimentat cu o rețetă nouă."
         }
       ]
@@ -123,8 +123,8 @@
       "targetText": "Ei experimentează regulat."
     },
     {
-      "sourceText": "Ich habe an einem neuen Experiment experimentiert.",
-      "targetText": "Am experimentat la un nou experiment."
+      "sourceText": "Ich habe mit einem neuen Gerät experimentiert.",
+      "targetText": "Am experimentat cu un nou dispozitiv."
     },
     {
       "sourceText": "Früher experimentierte ich mit Chemikalien.",
@@ -143,8 +143,8 @@
       "targetText": "Experimentează creativ!"
     },
     {
-      "sourceText": "Das experimentierte Projekt zeigt gute Ergebnisse.",
-      "targetText": "Proiectul experimentat arată rezultate bune."
+      "sourceText": "Das experimentelle Projekt zeigt gute Ergebnisse.",
+      "targetText": "Proiectul experimental arată rezultate bune."
     },
     {
       "sourceText": "Während ich im Labor experimentierte, erhielt ich neue Ideen.",
@@ -152,10 +152,6 @@
     }
   ],
   "learningTips": [
-    {
-      "lang": "de",
-      "text": "Das „-ment“ in „experimenta“ erinnert an das deutsche „Experiment“ – so kannst du dir die wissenschaftliche Bedeutung gut merken."
-    },
     {
       "lang": "de",
       "text": "Das rumänische „a experimenta“ klingt fast gleich wie das deutsche „experimentieren“ – beide stammen vom lateinischen „experiri“. Stell dir vor, wie du im Labor neue Dinge ausprobierst!"

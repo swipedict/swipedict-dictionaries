@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -54,8 +54,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich erkläre den Text für meine Leser.",
-          "targetText": "Explic textul pentru cititorii mei."
+          "sourceText": "Ich kommentiere den Text für meine Leser.",
+          "targetText": "Comentez textul pentru cititorii mei."
         }
       ]
     },
@@ -67,8 +67,8 @@
       },
       "examples": [
         {
-          "sourceText": "Ich äußere meine Meinung zu dem Thema.",
-          "targetText": "Îmi exprim opinia asupra subiectului."
+          "sourceText": "Er kommentiert gern alles, was passiert.",
+          "targetText": "Îi place să comenteze tot ce se întâmplă."
         }
       ]
     }
@@ -112,7 +112,7 @@
     },
     {
       "sourceText": "Wir kommentieren die Diskussion.",
-      "targetText": "Comentez discuția."
+      "targetText": "Comentăm discuția."
     },
     {
       "sourceText": "Kommentiert ihr die Beiträge?",
@@ -138,15 +138,11 @@
   "learningTips": [
     {
       "lang": "de",
-      "text": "Das rumänische „a comenta“ klingt ähnlich wie das deutsche „kommentieren“ – beide bedeuten, eine Meinung oder Erklärung zu geben."
+      "text": "Präsens mit „-ez“: „eu comentez, tu comentezi, el comentează“."
     },
     {
       "lang": "de",
-      "text": "Das Wort „comenta“ enthält „men“, wie in „mein(e) Meinung“ – so kannst du dich an die Bedeutung erinnern."
-    },
-    {
-      "lang": "de",
-      "text": "Stelle dir vor, du „kommentierst“ einen Text, indem du ihn „kommentierst“ – so bleibt „a comenta“ leicht im Gedächtnis."
+      "text": "„der Kommentar“ heißt „comentariu“, Mehrzahl „comentarii“."
     }
   ],
   "media": {

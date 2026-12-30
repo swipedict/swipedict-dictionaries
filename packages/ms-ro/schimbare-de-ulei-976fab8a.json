@@ -4,7 +4,7 @@
   "part_of_speech": "noun",
   "tags": [
     "level:b1",
-    "etymology:latin",
+    "etymology:internal",
     "topic:work-education",
     "register:neutral",
     "property:abstract"
@@ -12,31 +12,31 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-ms-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "data": {
-    "headword": "schimbare de ulei",
+    "headword": "schimb de ulei",
     "definition": "Procesul prin care uleiul vechi al unui motor este înlocuit cu ulei nou.",
-    "pronunciation": "/skimˈba.re de uˈlej/",
+    "pronunciation": "/skimb de uˈlej/",
     "etymology": {
-      "text": "Expresia românească „schimbare de ulei“ este formată din substantivul „schimbare“ (înlocuire, schimbare), derivat din latină 'cambiare' și „ulei“, provenit din latină 'oleum'.",
+      "text": "„Schimb” vine de la „a schimba”, iar „ulei” este de origine slavă.",
       "source": "Etymological Dictionaries, Linguistic Analysis"
     },
-    "genus": "feminine"
+    "genus": "neuter"
   },
   "examples": [
     {
-      "text": "Schimbarea de ulei trebuie făcută la fiecare 10.000 de kilometri."
+      "text": "Schimbul de ulei trebuie făcut la fiecare 10.000 de kilometri."
     },
     {
-      "text": "La schimbarea de ulei, uleiul vechi este scurs și se toarnă ulei nou."
+      "text": "La schimbul de ulei, uleiul vechi este scurs și se toarnă ulei nou."
     },
     {
-      "text": "Am făcut o programare pentru schimbarea de ulei la atelierul auto."
+      "text": "Am făcut o programare pentru schimbul de ulei la atelierul auto."
     },
     {
-      "text": "O schimbare regulată de ulei prelungește durata de viață a motorului."
+      "text": "Un schimb regulat de ulei prelungește durata de viață a motorului."
     }
   ],
   "relatedWords": [
@@ -44,7 +44,7 @@
       "text": "atelier auto"
     },
     {
-      "text": "schimbare de filtru"
+      "text": "schimb de filtru"
     },
     {
       "text": "ulei de motor"

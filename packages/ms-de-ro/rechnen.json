@@ -14,7 +14,7 @@
   "metadata": {
     "author": "mschwehl",
     "source": "swipedict-de-ro",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "schemaVersion": "1.0"
   },
   "source": {
@@ -45,34 +45,7 @@
     },
     "additional": "Weit verbreitet in mathematischen, wirtschaftlichen und wissenschaftlichen Zusammenhängen."
   },
-  "senses": [
-    {
-      "gloss": "Abrechnung",
-      "explanation": {
-        "sourceText": "Betrifft die Abrechnung von Kosten und Aufträgen.",
-        "targetText": "Se referă la calcularea costurilor și comenzilor."
-      },
-      "examples": [
-        {
-          "sourceText": "Die Abrechnung erfolgt am Monatsende.",
-          "targetText": "Calcularea se face la sfârșitul lunii."
-        }
-      ]
-    },
-    {
-      "gloss": "Rechnung / Rechnungserstellung",
-      "explanation": {
-        "sourceText": "Bezieht sich auf die Erstellung von Rechnungen.",
-        "targetText": "Se referă la întocmirea facturilor."
-      },
-      "examples": [
-        {
-          "sourceText": "Ich habe die Rechnung erstellt.",
-          "targetText": "Am creat factura."
-        }
-      ]
-    }
-  ],
+  "senses": [],
   "relatedWords": [
     {
       "sourceText": "Addition",
@@ -99,19 +72,19 @@
   ],
   "examples": [
     {
-      "sourceText": "Ich rechne die Kosten.",
+      "sourceText": "Ich berechne die Kosten.",
       "targetText": "Eu calculez costurile."
     },
     {
-      "sourceText": "Rechnest du den Gewinn?",
+      "sourceText": "Berechnest du den Gewinn?",
       "targetText": "Calculezi profitul?"
     },
     {
-      "sourceText": "Er rechnet die Gesamtsumme.",
+      "sourceText": "Er berechnet die Gesamtsumme.",
       "targetText": "El calculează suma totală."
     },
     {
-      "sourceText": "Wir rechnen jetzt nach.",
+      "sourceText": "Wir rechnen jetzt.",
       "targetText": "Noi calculăm acum."
     },
     {
@@ -123,11 +96,11 @@
       "targetText": "Ei calculează numerele."
     },
     {
-      "sourceText": "Ich habe die Aufgabe gerechnet.",
-      "targetText": "Am calculat sarcina."
+      "sourceText": "Ich habe die Summe ausgerechnet.",
+      "targetText": "Am calculat suma."
     },
     {
-      "sourceText": "Sie haben das Ergebnis gerechnet.",
+      "sourceText": "Sie haben das Ergebnis berechnet.",
       "targetText": "Ei au calculat rezultatul."
     },
     {
@@ -135,12 +108,12 @@
       "targetText": "El calcula zilnic."
     },
     {
-      "sourceText": "Ich hatte die Aufgabe schon gerechnet.",
-      "targetText": "Calculasem deja sarcina."
+      "sourceText": "Ich hatte die Summe schon ausgerechnet.",
+      "targetText": "Calculasem deja suma."
     },
     {
-      "sourceText": "Ich werde die Rechnung überprüfen.",
-      "targetText": "Voi verifica factura."
+      "sourceText": "Ich werde alles nachrechnen.",
+      "targetText": "Voi calcula totul din nou."
     },
     {
       "sourceText": "Sie werden die Kosten berechnen.",
@@ -155,15 +128,15 @@
       "targetText": "Este important să calculezi."
     },
     {
-      "sourceText": "Rechne die Lösung!",
+      "sourceText": "Berechne die Lösung!",
       "targetText": "Calculează soluția!"
     },
     {
-      "sourceText": "Rechnet die Aufgaben!",
-      "targetText": "Calculați sarcinile!"
+      "sourceText": "Rechnet die Summen aus!",
+      "targetText": "Calculați sumele!"
     },
     {
-      "sourceText": "Die gerechnete Summe ist deutlich.",
+      "sourceText": "Die berechnete Summe ist eindeutig.",
       "targetText": "Suma calculată este clară."
     },
     {
@@ -182,15 +155,11 @@
     },
     {
       "lang": "de",
-      "text": "Das Wort hat eine klare Verbindung zur Mathematik – nutze diese Assoziation für dein Gedächtnis."
+      "text": "„a calcula“ wird mit „-ez“ gebeugt: „eu calculez, tu calculezi, el calculează“."
     },
     {
       "lang": "de",
-      "text": "Denke beim Rechnen an alltägliche Situationen wie Einkaufen – so merkst du dir „a calcula“ besser."
-    },
-    {
-      "lang": "de",
-      "text": "Übe Sätze mit „a calcula“, um den Gebrauch im mathematischen Kontext zu verinnerlichen."
+      "text": "Verwandt ist „calculator“: Das ist der Taschenrechner und auch der Computer."
     }
   ],
   "media": {
